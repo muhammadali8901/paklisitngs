@@ -287,7 +287,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             )
           })}
         </nav>
-        <div className="p-3 lg:border-t border-white/10 flex lg:flex-col gap-1">
+        <div className="p-3 lg:border-t border-white/10 flex lg:flex-col gap-1 overflow-x-auto">
           <Link href="/dashboard" className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-300 hover:bg-white/10 hover:text-white whitespace-nowrap">
             <LayoutGrid className="w-4 h-4 shrink-0" /> My Dashboard
           </Link>

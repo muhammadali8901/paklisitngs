@@ -88,6 +88,13 @@ export default function RootLayout({
     <html lang="en" className={raleway.variable}>
       <head>
         <link rel="manifest" href="/manifest.webmanifest" />
+        {/* Capture beforeinstallprompt before React hydrates, so the
+            Install App button never misses the one-time event on mobile. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__deferredInstallPrompt=e;window.dispatchEvent(new Event('bip-ready'));});`,
+          }}
+        />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="help" href="/llms.txt" type="text/plain" title="LLM Context" />
         <script

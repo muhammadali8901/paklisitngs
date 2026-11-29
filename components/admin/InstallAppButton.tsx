@@ -19,6 +19,16 @@ export default function InstallAppButton() {
       return
     }
 
+    // The prompt fires once and may already have fired before React
+    // hydrated (common on slow mobile connections): the root layout
+    // captures it early into window.__deferredInstallPrompt.
+    const w = window as any
+    if (w.__deferredInstallPrompt) {
+      setDeferredPrompt(w.__deferredInstallPrompt)
+    }
+    const onBipReady = () => {
+      if (w.__deferredInstallPrompt) setDeferredPrompt(w.__deferredInstallPrompt)
+    }
     const onBeforeInstall = (e: Event) => {
       e.preventDefault()
       setDeferredPrompt(e as any)
@@ -27,9 +37,11 @@ export default function InstallAppButton() {
       setInstalled(true)
       setDeferredPrompt(null)
     }
+    window.addEventListener('bip-ready', onBipReady)
     window.addEventListener('beforeinstallprompt', onBeforeInstall)
     window.addEventListener('appinstalled', onInstalled)
     return () => {
+      window.removeEventListener('bip-ready', onBipReady)
       window.removeEventListener('beforeinstallprompt', onBeforeInstall)
       window.removeEventListener('appinstalled', onInstalled)
     }
@@ -44,6 +56,7 @@ export default function InstallAppButton() {
     if (choice?.outcome === 'accepted') {
       setDeferredPrompt(null)
     }
+    ;(window as any).__deferredInstallPrompt = undefined
   }
 
   return (
