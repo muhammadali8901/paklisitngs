@@ -42,7 +42,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/support',
     '/careers',
     '/advertise-with-us',
-    '/find-us',
     '/html-sitemap',
     '/docs',
   ]

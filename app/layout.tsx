@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Raleway } from 'next/font/google'
 import './globals.css'
 import ClientProviders from '@/components/client-providers'
+import ServiceWorkerRegister from '@/components/ServiceWorkerRegister'
 import AnalyticsConsent from '@/components/analytics-consent'
 import GtmConsent from '@/components/gtm-consent'
 import { founderPersonSchema, organizationSchema } from '@/lib/organization-schema'
@@ -86,6 +87,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={raleway.variable}>
       <head>
+        <link rel="manifest" href="/manifest.webmanifest" />
         <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
         <link rel="help" href="/llms.txt" type="text/plain" title="LLM Context" />
         <script
@@ -95,6 +97,7 @@ export default function RootLayout({
       </head>
       <body className="font-sans antialiased bg-[#FAFAFA] text-[#09090B] pb-16 md:pb-0 min-h-screen selection:bg-cyan-700 selection:text-white">
         {children}
+        <ServiceWorkerRegister />
         <ClientProviders />
         <AnalyticsConsent />
         <GtmConsent />

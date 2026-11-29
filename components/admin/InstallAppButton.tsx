@@ -1,0 +1,58 @@
+'use client'
+
+import { useEffect, useState } from 'react'
+
+// "Install App" button for the admin panel only. It captures the
+// beforeinstallprompt event, shows only when the app is installable, and
+// hides itself once the app is already installed (standalone mode).
+// The installed app opens directly at /admin (see manifest start_url).
+export default function InstallAppButton() {
+  const [deferredPrompt, setDeferredPrompt] = useState<any | null>(null)
+  const [installed, setInstalled] = useState(false)
+
+  useEffect(() => {
+    const isStandalone =
+      window.matchMedia('(display-mode: standalone)').matches ||
+      (window.navigator as any).standalone === true
+    if (isStandalone) {
+      setInstalled(true)
+      return
+    }
+
+    const onBeforeInstall = (e: Event) => {
+      e.preventDefault()
+      setDeferredPrompt(e as any)
+    }
+    const onInstalled = () => {
+      setInstalled(true)
+      setDeferredPrompt(null)
+    }
+    window.addEventListener('beforeinstallprompt', onBeforeInstall)
+    window.addEventListener('appinstalled', onInstalled)
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall)
+      window.removeEventListener('appinstalled', onInstalled)
+    }
+  }, [])
+
+  if (installed || !deferredPrompt) return null
+
+  const handleInstall = async () => {
+    if (!deferredPrompt) return
+    deferredPrompt.prompt()
+    const choice = await deferredPrompt.userChoice
+    if (choice?.outcome === 'accepted') {
+      setDeferredPrompt(null)
+    }
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={handleInstall}
+      className="flex w-full items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-white bg-cyan-700 hover:bg-cyan-800 whitespace-nowrap cursor-pointer transition-colors"
+    >
+      Install App
+    </button>
+  )
+}
