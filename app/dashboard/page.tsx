@@ -14,6 +14,7 @@ import { toast } from 'sonner'
 import { isReleased, releaseDateLabel } from '@/lib/release'
 import { notifyAdminNewPaymentProof, queueSubmissionEmails } from '@/lib/mail'
 import PaymentScreen from '@/components/payment-screen'
+import FeaturedOnBadgeBox from '@/components/featured-on-badge-box'
 import { safeErrorMessage } from '@/lib/user-error'
 import { tierLabel, tierPrice, formatPKR, canEditTier, projectLimitFor, blogLimitFor, LISTING_COLLECTION, isValidProject, type ListingTier, type Project } from '@/lib/tiers'
 import { EDITABLE_FIELDS, EDITABLE_FIELD_LABELS, sanitizeChanges } from '@/lib/edit-requests'
@@ -609,6 +610,7 @@ export default function DashboardPage() {
                   <ClipboardList className="w-5 h-5 text-cyan-700" />
                   My Listings
                 </h2>
+                {!listingsLoading && listings.length > 0 && <FeaturedOnBadgeBox />}
                 {listingsLoading ? (
                   <p className="text-sm text-slate-500">Loading your listings...</p>
                 ) : listings.length === 0 ? (

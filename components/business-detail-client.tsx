@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
 import FeaturedBadge from '@/components/featured-badge'
+import FeaturedOnBadgeBox from '@/components/featured-on-badge-box'
 import ShareButtons from '@/components/share-buttons'
 import { MapPin, Phone, MessageCircle, Globe, Facebook, Instagram, Youtube, ArrowLeft, Clock, Tag, Mail, Star, Send, Flag } from 'lucide-react'
 import { toast } from 'sonner'
@@ -566,6 +567,8 @@ export default function BusinessDetailPage({
                 Claim This Listing
               </Link>
             </section>
+
+            <FeaturedOnBadgeBox />
           </div>
         )}
       </main>
