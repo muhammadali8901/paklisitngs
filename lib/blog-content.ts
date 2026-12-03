@@ -856,4 +856,65 @@ export const NEW_BLOG_CONTENT: Record<string, BlogContentDocument> = {
       { label: 'PakListings universities overview', href: '/blog/universities-in-pakistan/' }
     ]
   },
+  'top-10-places-in-multan': {
+    intro: 'Multan is known as the City of Saints. It is one of the oldest living cities in Asia, a city of more than two million people on the east bank of the Chenab in southern Punjab, and its skyline is defined by the blue-tiled domes of Sufi shrines rising above the old walled city. This guide covers the ten places that matter most — the great shrines, the old fort, the clock tower, the bazaars, the mosques and the museum — in the order you should see them, so one day covers the top three and two days cover all ten.',
+    sections: [
+      {
+        heading: '1. Shrine of Shah Rukn-e-Alam',
+        paragraphs: ['The Shrine of Shah Rukn-e-Alam is the image most associated with Multan worldwide. Built between 1320 and 1324, it is an octagonal Tughluq-era tomb, about 35 metres tall, and one of the finest examples of medieval Islamic architecture in South Asia. Its dome is reputedly among the largest in South Asia, and the tomb is on UNESCO’s tentative list.', 'Shah Rukn-e-Alam was the grandson and successor of Bahauddin Zakariya. His shrine stands on a small hillock at the edge of Qasim Bagh, behind the old fort ruins, visible as soon as you enter the city. Come early in the morning, when the light is soft on the brick and tilework and the crowds are thinner.'],
+        links: [{ label: 'Browse Multan businesses', href: '/city/multan/' }]
+      },
+      {
+        heading: '2. Shrine of Bahauddin Zakariya',
+        paragraphs: ['Less than a kilometre from the Rukn-e-Alam shrine, and consistently less crowded, stands the shrine of the saint who shaped Multan’s spiritual identity. Bahauddin Zakariya settled in Multan in 1222 and died in 1267. A leading figure of the Suhrawardi order, his tomb — built in 1262, about six years before his death — became the prototype for the distinct architectural style followed by many of the later shrines in Multan. It was one of the very first to be decorated with the signature blue Multani tilework.', 'Visit the two shrines together: they are a short walk apart on the same hillock, and seeing them side by side shows how Multan’s shrine architecture developed from the 13th to the 14th century. The shrine is busiest during the annual urs, when qawwali fills the courtyards.']
+      },
+      {
+        heading: '3. Multan Fort & Qasim Bagh',
+        paragraphs: ['Multan Fort, also called Qila Kohna or Fort Kohna, is the ancient citadel on the hill in the middle of the city. The fort once had 46 bastions and four entrance gates — Hareiri, Sikki, Khizri and Qasim — of which only the Qasim Gate still stands. It was severely damaged during Sikh rule and demolished during British rule in the 1800s, after the siege of 1848–49.', 'Today the fort mound is Qasim Bagh, a park with a viewpoint over the city on its western side — the only place in Multan that gives you an aerial sense of how the old city is laid out. The two great shrines sit on the mound itself, and the grounds also hold a small cricket stadium and the memorial obelisk for Lieutenant Alexander Vans Agnew. Walk the mound at sunset for the best view across the walled city.']
+      },
+      {
+        heading: '4. Ghanta Ghar (Clock Tower)',
+        paragraphs: ['Ghanta Ghar is the colonial-era clock tower built in the late 1800s in the Indo-Saracenic style, at the heart of the old city bazaars. It is both a landmark and a navigation point: when you are lost in the lanes of the walled city, everyone will direct you back to the Ghanta Ghar. The street food stalls around it are busiest in the early morning, with chana, halwa and paratha sellers setting up before the shops open.']
+      },
+      {
+        heading: '5. Shrine of Shah Shams Sabzwari',
+        paragraphs: ['East of the fort stands the shrine of Shah Shams Sabzwari of Tabriz, built in 1330 by the saint’s grandson. It is a square tomb with a green dome, distinct from the blue-tiled shrines on the fort mound, and it hosts a well-attended urs of its own. It is one of the stops that turns a quick shrine visit into a real tour of the City of Saints.']
+      },
+      {
+        heading: '6. Shrine of Shah Yousuf Gardezi',
+        paragraphs: ['Shah Yousuf Gardezi is considered the founder of modern Multan: he restored the city after arriving here in the early 1000s, and he is buried on the southwest outskirts of the city. His shrine and its adjoining courtyard are quieter than the two great shrines on the mound, and they reward the short trip out — this is where Multan’s story as a living city restarts.']
+      },
+      {
+        heading: '7. Hussain Agahi Bazaar',
+        paragraphs: ['Hussain Agahi is the bazaar where Multan shops. Its narrow lanes hold textiles, Multani crafts, spice sellers and sweet shops, and it is the best-known market for the city’s famous blue pottery. Bargaining is expected, and the lanes are best explored on foot in the late afternoon, when the whole bazaar is open and the light is good for photographs.'],
+        links: [{ label: 'Explore Multan on PakListings', href: '/city/multan/' }, { label: 'Browse all cities', href: '/cities' }]
+      },
+      {
+        heading: '8. Tomb of Mai Maharban',
+        paragraphs: ['Near Chowk Fawara in the old city stands the tomb of Mai Maharban, said to be a thousand years old — one of the oldest surviving monuments in Multan. It is a small stop, easy to miss, and that is exactly why it belongs on this list: it shows how deep the city’s history runs, centuries before the great shrines were built.']
+      },
+      {
+        heading: '9. Eidgah Mosque',
+        paragraphs: ['The Eidgah Mosque is one of the old city’s historic mosques, and its open courtyard fills for Eid prayers and Friday gatherings. Visit outside prayer times, dress modestly, and take in the scale of the prayer ground — it is a reminder that Multan’s religious life is not only its shrines.']
+      },
+      {
+        heading: '10. Multan Museum',
+        paragraphs: ['Finish at the Multan Museum, which holds a large collection of coins, stamps, paintings, medals, documents and other artefacts from the city’s Islamic and pre-Islamic periods. It is the one stop on this list that puts the other nine in context: the shrines, the fort, the bazaars and the mosques all make more sense once you have seen what the city has kept.']
+      },
+      {
+        heading: 'Best time to visit Multan',
+        paragraphs: ['Come between November and February. Summers in Multan are among the hottest in Pakistan, while the winter months are mild and comfortable for walking the fort mound and the walled city. The main shrines are close together on the fort mound, and the walled city is best explored on foot — enter through gates such as Bohar, Haram, Delhi or Lohari into lanes of spice sellers, cloth merchants and craftsmen. At the shrines, dress modestly, remove your shoes before entering, and ask before taking photographs inside.']
+      },
+      {
+        heading: 'Plan your trip with PakListings',
+        paragraphs: ['Use PakListings to find what you need around these places — hotels, restaurants, transport and shops in Multan — and check opening hours and contact details before you go. If you run a business near any of these landmarks, you can add a free listing on PakListings so visitors can find you.'],
+        links: [{ label: 'Add your business free', href: '/add-business' }, { label: 'Search the directory', href: '/search' }]
+      }
+    ],
+    sources: [
+      { label: 'Trek.pk: Multan City Guide', href: 'https://trek.pk/places/multan' },
+      { label: 'Mosafir: What to Do in Multan 2026', href: 'https://mosafir.pk/blogs/what-to-do-in-multan-in-2026-a-guide-to-shrines-and-the-citys-best-kept-secrets' },
+      { label: 'Zameen Blog: Travel Guide to Multan', href: 'https://zameen.com/blog/travel-guide-multan.html' }
+    ]
+  }
 }

@@ -485,5 +485,46 @@ export const BLOG_POSTS: Record<string, BlogPost> = {
     authorUrl: 'https://www.paklistings.com/about/',
     content: NEW_BLOG_CONTENT['pakistan-jobs-by-city-and-category'],
     relatedSlugs: ['how-to-find-jobs-in-pakistan-2026', 'it-jobs-in-pakistan', 'remote-jobs-pakistan-fresh-graduates']
+  },
+  'top-10-places-in-multan': {
+    slug: 'top-10-places-in-multan',
+    title: 'Top 10 Places in Multan 2026: Shrines, Fort, Bazaars & Museums',
+    metaTitle: 'Top 10 Places in Multan 2026: Complete Guide',
+    metaDescription: 'Top 10 places in Multan: Sufi shrines, Multan Fort, Ghanta Ghar, bazaars and museums, plus the best time to visit and how to get around.',
+    focusKeyword: 'Top 10 places in Multan',
+    category: 'Multan Travel Guide',
+    date: 'December 3, 2026',
+    readTime: '11 min read',
+    excerpt: 'The top 10 places in Multan, from the great Sufi shrines and the old fort mound to the clock tower, the bazaars and the city museum.',
+    faqs: [
+      {
+        question: 'What are the top 10 places in Multan?',
+        answer: 'The Shrine of Shah Rukn-e-Alam, the Shrine of Bahauddin Zakariya, Multan Fort and Qasim Bagh, Ghanta Ghar, the Shrine of Shah Shams Sabzwari, the Shrine of Shah Yousuf Gardezi, Hussain Agahi Bazaar, the Tomb of Mai Maharban, Eidgah Mosque and the Multan Museum.'
+      },
+      {
+        question: 'How many days do I need to see Multan?',
+        answer: 'One full day covers the top three sights on the fort mound and the bazaars below. Give yourself two days to see all ten places without rushing.'
+      },
+      {
+        question: 'What is Multan famous for?',
+        answer: 'Multan is known as the City of Saints for its centuries-old Sufi shrines, and for blue pottery, sohan halwa, mangoes, and its walled-city bazaars.'
+      },
+      {
+        question: 'What is the best time to visit Multan?',
+        answer: 'November to February. Winters are mild and good for walking, while summers are among the hottest in Pakistan.'
+      },
+      {
+        question: 'Where can I buy blue pottery in Multan?',
+        answer: 'Hussain Agahi Bazaar, next to Ghanta Ghar in the old city, is the best-known market for Multan blue pottery. Bargaining is expected.'
+      },
+      {
+        question: 'How do I find hotels and restaurants in Multan?',
+        answer: 'Search PakListings by city and category for hotels, restaurants, transport and shops in Multan, with locations, contact details and opening hours.'
+      }
+    ],
+    authorName: 'PakListings Editorial Team',
+    authorUrl: 'https://www.paklistings.com/about/',
+    content: NEW_BLOG_CONTENT['top-10-places-in-multan'],
+    relatedSlugs: ['local-services-pakistan-by-city', 'businesses-in-lahore-by-category', 'top-business-directory-websites-pakistan']
   }
 }
