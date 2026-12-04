@@ -5,6 +5,7 @@ import ClientProviders from '@/components/client-providers'
 import ServiceWorkerRegister from '@/components/ServiceWorkerRegister'
 import AnalyticsConsent from '@/components/analytics-consent'
 import GtmConsent from '@/components/gtm-consent'
+import ClarityConsent from '@/components/clarity-consent'
 import { founderPersonSchema, organizationSchema } from '@/lib/organization-schema'
 
 // Font: Raleway for headings AND body — matches rehbar.pk (body{font-family:Raleway}),
@@ -108,6 +109,7 @@ export default function RootLayout({
         <ClientProviders />
         <AnalyticsConsent />
         <GtmConsent />
+        <ClarityConsent />
       </body>
     </html>
   )

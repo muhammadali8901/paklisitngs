@@ -47,7 +47,7 @@ export default function CookiePolicyPage() {
               <div className="border border-slate-200 rounded-xl p-4 bg-slate-50">
                 <h3 className="font-bold text-slate-900 mb-1">B. Performance &amp; Analytics Cookies</h3>
                 <p className="text-xs text-slate-600">
-                  We use Google Analytics and Vercel Analytics to measure engagement, monitor page speed and detect technical errors. These tools load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and they may set their own cookies or use other identifiers; we do not publish a fixed list of their cookie names because they are set by the vendors' scripts, not by PakListings code. Vercel Speed Insights measures page performance on every page; it sets no cookies and collects no personal data. Microsoft Clarity is not used on this site.
+                  We use Google Analytics, Vercel Analytics and Microsoft Clarity to measure engagement, monitor page speed and detect technical errors. These tools load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and they may set their own cookies or use other identifiers; we do not publish a fixed list of their cookie names because they are set by the vendors' scripts, not by PakListings code. Vercel Speed Insights measures page performance on every page; it sets no cookies and collects no personal data.
                 </p>
               </div>
 

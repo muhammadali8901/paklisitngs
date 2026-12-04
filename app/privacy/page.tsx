@@ -58,7 +58,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">3. Cookies</h2>
           <p>
-            PakListings uses essential session cookies and user preference cookies. Analytics tags (Google Analytics and Vercel Analytics) load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and set analytics cookies that those vendors process under their own terms. Vercel Speed Insights measures page performance without setting cookies. Microsoft Clarity is not used on this site. You can configure your web browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. For detailed technical information regarding the specific cookie categories utilized across our platform, please consult our dedicated <Link href="/cookie-policy" className="text-cyan-700 underline">Cookie Policy</Link>.
+            PakListings uses essential session cookies and user preference cookies. Analytics tags (Google Analytics, Vercel Analytics and Microsoft Clarity) load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and set analytics cookies that those vendors process under their own terms. Vercel Speed Insights measures page performance without setting cookies. You can configure your web browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. For detailed technical information regarding the specific cookie categories utilized across our platform, please consult our dedicated <Link href="/cookie-policy" className="text-cyan-700 underline">Cookie Policy</Link>.
           </p>
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">4. Advertising</h2>
