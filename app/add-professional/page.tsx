@@ -92,7 +92,7 @@ export default function AddProfessionalPage() {
   const [linkedin, setLinkedin] = useState('')
   const [facebook, setFacebook] = useState('')
   const [portfolioUrl, setPortfolioUrl] = useState('')
-  const [tier, setTier] = useState<ListingTier>('basic')
+  const [tier, setTier] = useState<ListingTier>('premium')
   // After the profile SAVES, the payment screen takes over this
   // page — the submission email goes out only once the proof is submitted.
   const [saved, setSaved] = useState<{ id: string; name: string } | null>(null)

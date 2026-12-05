@@ -136,7 +136,7 @@ export default function AddBusinessPage() {
   const [step, setStep] = useState(1)
   const [stepError, setStepError] = useState('')
   const [form, setForm] = useState<FormState>(initialForm)
-  const [tier, setTier] = useState<ListingTier>('basic')
+  const [tier, setTier] = useState<ListingTier>('premium')
   // After the listing SAVES, the payment screen takes over this page —
   // the submission email goes out only once the proof is submitted.
   const [saved, setSaved] = useState<{ id: string; name: string } | null>(null)

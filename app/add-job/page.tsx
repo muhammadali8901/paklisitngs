@@ -59,7 +59,7 @@ export default function AddJobPage() {
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null)
 
   const [title, setTitle] = useState('')
-  const [tier, setTier] = useState<ListingTier>('basic')
+  const [tier, setTier] = useState<ListingTier>('premium')
   // After the post SAVES, the payment screen takes over this page —
   // the submission email goes out only once the proof is submitted.
   const [saved, setSaved] = useState<{ id: string; name: string } | null>(null)

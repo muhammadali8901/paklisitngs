@@ -6,7 +6,10 @@ import { CheckCircle2 } from 'lucide-react'
 /**
  * Tier picker shared by all add-listing forms. The buyer picks a
  * tier before the listing is saved; the payment screen that
- * follows charges exactly that tier's price.
+ * follows charges exactly that tier's price. The selected plan's
+ * price is shown big and centered above the cards, so the buyer
+ * always sees what they will pay; tapping a different card
+ * updates it.
  */
 export default function TierSelect({
   value,
@@ -15,9 +18,19 @@ export default function TierSelect({
   value: ListingTier
   onChange: (tier: ListingTier) => void
 }) {
+  // The selected plan's price, big and centered above the cards —
+  // it updates the moment the buyer taps a different card.
+  const selectedDef = TIERS[value]
   return (
     <div className="space-y-3">
       <p className="block text-xs font-bold text-slate-700">Choose your listing plan *</p>
+      <div className="text-center rounded-2xl border-2 border-cyan-700 bg-cyan-50 py-4 px-3">
+        <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-800">
+          {selectedDef.label} plan
+        </p>
+        <p className="text-3xl font-extrabold text-cyan-800 mt-1">{formatPKR(selectedDef.price)}</p>
+        <p className="text-[11px] text-slate-600 font-semibold mt-0.5">{selectedDef.tagline}</p>
+      </div>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3" role="radiogroup" aria-label="Listing plan">
         {TIER_ORDER.map((tier) => {
           const def = TIERS[tier]
