@@ -39,8 +39,8 @@ export const metadata: Metadata = {
     'PakListings'
   ],
   icons: {
-    icon: [{ url: '/favicon.png', sizes: 'any' }],
-    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+    icon: [{ url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' }],
+    apple: [{ url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' }],
   },
   openGraph: {
     title: "PakListings – Pakistan Business Directory & Yellow Pages",

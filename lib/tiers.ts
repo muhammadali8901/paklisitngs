@@ -12,9 +12,8 @@
 // - Basic listings can never be edited. The owner can delete
 //   the listing and submit a new one instead.
 // - Premium / Featured owners request edits from their
-//   dashboard. An approved edit goes live at the next weekly
-//   release boundary (lib/release.ts) — the same 7-day batch
-//   rhythm as newly approved businesses.
+//   dashboard. An approved edit goes live immediately once
+//   approved — the 7-day release cycle is paused (lib/release.ts).
 // - Projects live on the listing document itself (an array),
 //   so they need no extra collection. Blog posts are their own
 //   collection (blog_posts) and need admin approval.

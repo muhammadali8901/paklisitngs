@@ -87,7 +87,7 @@ const nextConfig = {
         ],
       },
       {
-        source: '/:path*.(png|jpg|jpeg|webp|avif|svg|ico|woff|woff2|ttf|otf)',
+        source: '/:path*.(png|jpg|jpeg|webp|avif|svg|ico|woff|woff2|ttf|otf|webmanifest)',
         headers: [
           {
             key: 'Cache-Control',

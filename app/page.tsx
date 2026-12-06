@@ -3,8 +3,8 @@ import Footer from '@/components/footer'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import {
-  Search, MapPin, ChevronRight, ArrowRight, ShieldCheck, Globe,
-  BookOpen, Sparkles, LayoutGrid, Compass, Building2, MessageCircle, ListChecks, Phone
+  Search, MapPin, ArrowRight, ShieldCheck, Globe,
+  BookOpen, Sparkles, Compass, Building2, MessageCircle, ListChecks, Phone
 } from 'lucide-react'
 import { CATEGORIES, CITIES, TOP_CITIES } from '@/lib/data'
 import ListBusinessCta from '@/components/list-business-cta'
@@ -91,6 +91,31 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <main id="main-content">
+        {/* Icon sprite: MapPin / ChevronRight / LayoutGrid repeat 183x /
+            183x / 12x on this page (city + category grids). One <symbol>
+            each plus a short <use> replaces ~380 copies of the same inline
+            SVG markup — in the HTML and again in the RSC flight payload.
+            Same paths, same classes, same pixels; far fewer bytes to parse
+            on a slow phone. Icons used once or twice stay as lucide
+            components. */}
+        <svg aria-hidden="true" className="hidden">
+          <defs>
+            <symbol id="pl-icon-map-pin" viewBox="0 0 24 24">
+              <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+              <circle cx="12" cy="10" r="3" />
+            </symbol>
+            <symbol id="pl-icon-chevron-right" viewBox="0 0 24 24">
+              <path d="m9 18 6-6-6-6" />
+            </symbol>
+            <symbol id="pl-icon-layout-grid" viewBox="0 0 24 24">
+              <rect width="7" height="7" x="3" y="3" rx="1" />
+              <rect width="7" height="7" x="14" y="3" rx="1" />
+              <rect width="7" height="7" x="14" y="14" rx="1" />
+              <rect width="7" height="7" x="3" y="14" rx="1" />
+            </symbol>
+          </defs>
+        </svg>
+
         {/* HERO */}
         <section className="bg-slate-50 text-slate-900 pt-16 pb-20 px-4 sm:px-6 lg:px-8 border-b border-slate-200/80">
           <div className="max-w-7xl mx-auto space-y-8 text-center">
@@ -290,7 +315,7 @@ export default async function HomePage() {
                 className="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs hover:shadow-lg transition-all text-center space-y-2 group"
               >
                 <div className="w-12 h-12 rounded-xl bg-cyan-50 text-cyan-700 flex items-center justify-center mx-auto group-hover:bg-cyan-700 group-hover:text-white transition-colors">
-                  <LayoutGrid className="w-6 h-6" />
+                  <svg aria-hidden="true" className="w-6 h-6" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><use href="#pl-icon-layout-grid" /></svg>
                 </div>
                 <h3 className="font-bold text-slate-900 text-xs line-clamp-1 group-hover:text-cyan-700">
                   {cat.name}
@@ -328,10 +353,10 @@ export default async function HomePage() {
                   className="p-3.5 bg-slate-800/80 hover:bg-cyan-700 rounded-xl border border-slate-700 text-slate-200 hover:text-white transition-all flex items-center justify-between font-semibold group"
                 >
                   <div className="flex items-center gap-2">
-                    <MapPin className="w-3.5 h-3.5 text-cyan-400 group-hover:text-white" />
+                    <svg aria-hidden="true" className="w-3.5 h-3.5 text-cyan-400 group-hover:text-white" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><use href="#pl-icon-map-pin" /></svg>
                     <span>{city}</span>
                   </div>
-                  <ChevronRight className="w-3 h-3 text-slate-500 group-hover:text-white group-hover:translate-x-0.5 transition-transform" />
+                  <svg aria-hidden="true" className="w-3 h-3 text-slate-500 group-hover:text-white group-hover:translate-x-0.5 transition-transform" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><use href="#pl-icon-chevron-right" /></svg>
                 </Link>
               ))}
             </div>

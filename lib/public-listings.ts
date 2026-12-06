@@ -358,21 +358,35 @@ export async function getMergedBusinessCards(): Promise<PublicBusinessCard[]> {
  * Single source of truth: doc.featured == true (set by a Featured-tier
  * payment approval or the admin Feature toggle) with doc.featuredAt
  * stamped at the same time. Newest featured first, capped at 8.
- * In-memory filter/sort over the approved-status query — no composite
- * index needed. The release cycle is paused (lib/release.ts), so
+ * Targeted query (status + featured) instead of reading every approved
+ * business and filtering in memory — two equality filters need no
+ * composite index; featuredAt sorting stays in memory for the same
+ * reason. The release cycle is paused (lib/release.ts), so
  * approved is public; if it is ever un-paused, add the same
  * isReleased filter used by getMergedBusinessCards here.
  * Fail-soft: empty array when Firestore is unreachable or denies.
  */
 export async function getFeaturedBusinessCards(limit = 8): Promise<PublicBusinessCard[]> {
-  const rows = await fetchApprovedBusinesses()
-  const featuredAtOf = (r: ListingDoc): number =>
-    typeof r.data?.featuredAt === 'number' ? r.data.featuredAt : 0
-  return rows
-    .filter((r) => r.data?.featured === true)
-    .sort((a, b) => featuredAtOf(b) - featuredAtOf(a))
-    .slice(0, limit)
-    .map(toBusinessCard)
+  if (isDummyFirebase) return []
+  try {
+    const snap = await getDocs(
+      query(
+        collection(db, 'businesses'),
+        where('status', '==', 'approved'),
+        where('featured', '==', true)
+      )
+    )
+    const rows: ListingDoc[] = []
+    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
+    const featuredAtOf = (r: ListingDoc): number =>
+      typeof r.data?.featuredAt === 'number' ? r.data.featuredAt : 0
+    return rows
+      .sort((a, b) => featuredAtOf(b) - featuredAtOf(a))
+      .slice(0, limit)
+      .map(toBusinessCard)
+  } catch {
+    return []
+  }
 }
 
 function slugify(value: string): string {

@@ -64,7 +64,7 @@ function slugify(value: string): string {
     .replace(/^-+|-+$/g, '')
 }
 
-export function cityToSlug(name: string): string {
+function cityToSlug(name: string): string {
   return name.toLowerCase().replace(/\s+/g, '-')
 }
 

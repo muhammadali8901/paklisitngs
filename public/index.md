@@ -17,7 +17,7 @@
 
 ## What PakListings is
 
-PakListings (https://www.paklistings.com) is a free business directory for Pakistan, founded in 2026.
+PakListings (https://www.paklistings.com) is a business directory for Pakistan, founded in 2026.
 It helps people discover local businesses, companies and services by
 city and category, and it helps businesses get found online with their
 own public profile page that search engines can index.

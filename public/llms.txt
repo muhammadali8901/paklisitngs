@@ -1,12 +1,12 @@
 # PakListings
 
-> PakListings is Pakistan's free business directory. Businesses across 183 cities and 24 categories can create a free listing and get their own individual profile page that can be found and ranked on Google. PakListings also features company profiles, a jobs board and customer reviews.
+> PakListings is Pakistan's business directory. Businesses across 183 cities and 24 categories can list from PKR 99 one-time and get their own individual profile page that can be found and ranked on Google. PakListings also features company profiles, a jobs board and customer reviews.
 
 ## About PakListings
 
-PakListings (https://www.paklistings.com) is a free business directory for Pakistan, founded in 2026. It helps people discover local businesses, companies and services by city and category, and it helps businesses get found online without paying listing fees or hiding their contact details behind paywalls.
+PakListings (https://www.paklistings.com) is a business directory for Pakistan, founded in 2026. It helps people discover local businesses, companies and services by city and category, and it helps businesses get found online. Listings cost a one-time fee from PKR 99 (Basic PKR 99, Premium PKR 199, Featured PKR 299); browsing the directory is free, and contact details are never hidden behind paywalls.
 
-Every approved business gets its own single page on PakListings — an individual profile page with its details, services and customer reviews — which search engines can index, so the business can be found and ranked on Google. New approved business listings are published in weekly batches.
+Every approved business gets its own single page on PakListings — an individual profile page with its details, services and customer reviews — which search engines can index, so the business can be found and ranked on Google. New approved business listings go live immediately once approved.
 
 ## Founder, Owner & CEO
 
@@ -33,7 +33,7 @@ PakListings was founded and is led by Muhammad Imran, its Founder, Owner & CEO. 
 
 ## Key Pages
 
-- [Home](https://www.paklistings.com/): Pakistan's free business directory
+- [Home](https://www.paklistings.com/): Pakistan's business directory
 - [Businesses](https://www.paklistings.com/businesses): browse listed businesses
 - [Companies](https://www.paklistings.com/companies): browse company profiles
 - [Cities](https://www.paklistings.com/cities): all 183 cities covered by PakListings
