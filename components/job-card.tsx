@@ -14,7 +14,7 @@ export default function JobCard({ job }: { job: PublicJobCard }) {
   return (
     <article className="bg-white rounded-3xl border border-slate-200 p-6 shadow-xs hover:shadow-lg transition-all flex flex-col gap-3">
       <div className="flex items-start gap-3">
-        <span className="shrink-0 w-12 h-12 rounded-2xl bg-cyan-700 text-white flex items-center justify-center font-extrabold text-sm">
+        <span className="shrink-0 w-12 h-12 rounded-2xl bg-brand-700 text-white flex items-center justify-center font-extrabold text-sm">
           <Briefcase className="w-5 h-5" />
         </span>
         <div className="flex-1 min-w-0">
@@ -25,7 +25,7 @@ export default function JobCard({ job }: { job: PublicJobCard }) {
           {(job.jobType || job.featured) && (
             <span className="mt-1 flex flex-wrap items-center gap-1.5">
               {job.jobType && (
-                <span className="inline-block px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                <span className="inline-block px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                   {job.jobType}
                 </span>
               )}
@@ -36,12 +36,12 @@ export default function JobCard({ job }: { job: PublicJobCard }) {
       </div>
       {job.city && (
         <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-          <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {job.city}
+          <MapPin className="w-3.5 h-3.5 text-brand-700" /> {job.city}
         </p>
       )}
       {job.salaryRange && (
         <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-          <Banknote className="w-3.5 h-3.5 text-cyan-700" /> {job.salaryRange}
+          <Banknote className="w-3.5 h-3.5 text-brand-700" /> {job.salaryRange}
         </p>
       )}
       {snippet && (
@@ -50,7 +50,7 @@ export default function JobCard({ job }: { job: PublicJobCard }) {
       <Link
         href={`/job/${job.slug}`}
         prefetch={false}
-        className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-800 hover:text-cyan-900"
+        className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-800 hover:text-brand-900"
       >
         View Job <ArrowRight className="w-4 h-4" />
       </Link>

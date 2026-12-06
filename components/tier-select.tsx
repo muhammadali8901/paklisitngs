@@ -24,11 +24,11 @@ export default function TierSelect({
   return (
     <div className="space-y-3">
       <p className="block text-xs font-bold text-slate-700">Choose your listing plan *</p>
-      <div className="text-center rounded-2xl border-2 border-cyan-700 bg-cyan-50 py-4 px-3">
-        <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-800">
+      <div className="text-center rounded-2xl border-2 border-brand-700 bg-brand-50 py-4 px-3">
+        <p className="text-[11px] font-bold uppercase tracking-wider text-brand-800">
           {selectedDef.label} plan
         </p>
-        <p className="text-3xl font-extrabold text-cyan-800 mt-1">{formatPKR(selectedDef.price)}</p>
+        <p className="text-3xl font-extrabold text-brand-800 mt-1">{formatPKR(selectedDef.price)}</p>
         <p className="text-[11px] text-slate-600 font-semibold mt-0.5">{selectedDef.tagline}</p>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3" role="radiogroup" aria-label="Listing plan">
@@ -44,15 +44,15 @@ export default function TierSelect({
               onClick={() => onChange(tier)}
               className={`text-left rounded-2xl border-2 p-4 transition-all cursor-pointer ${
                 selected
-                  ? 'border-cyan-700 bg-cyan-50 shadow-md'
-                  : 'border-slate-200 bg-white hover:border-cyan-300'
+                  ? 'border-brand-700 bg-brand-50 shadow-md'
+                  : 'border-slate-200 bg-white hover:border-brand-300'
               }`}
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="font-extrabold text-slate-900 text-sm">{def.label}</span>
-                {selected && <CheckCircle2 className="w-4 h-4 text-cyan-700 shrink-0" />}
+                {selected && <CheckCircle2 className="w-4 h-4 text-brand-700 shrink-0" />}
               </div>
-              <p className="font-extrabold text-cyan-800 text-base mt-1">{formatPKR(def.price)}</p>
+              <p className="font-extrabold text-brand-800 text-base mt-1">{formatPKR(def.price)}</p>
               <p className="text-[11px] text-slate-500 font-semibold mt-0.5">{def.tagline}</p>
               <ul className="mt-2 space-y-1">
                 {def.features.map((f) => (

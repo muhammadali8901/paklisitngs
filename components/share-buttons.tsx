@@ -32,7 +32,7 @@ export default function ShareButtons({ url, title }: { url: string; title: strin
   }
 
   const linkClass =
-    'inline-flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 hover:border-cyan-500 text-slate-700 font-bold text-xs rounded-xl transition-colors'
+    'inline-flex items-center gap-1.5 px-3 py-2 bg-white border border-slate-200 hover:border-brand-500 text-slate-700 font-bold text-xs rounded-xl transition-colors'
 
   return (
     <div className="flex flex-wrap items-center gap-2 pt-1">
@@ -67,7 +67,7 @@ export default function ShareButtons({ url, title }: { url: string; title: strin
         Facebook
       </a>
       <button type="button" onClick={copyLink} className={linkClass} aria-label="Copy link to this listing">
-        {copied ? <Check className="w-3.5 h-3.5 text-cyan-700" /> : <Link2 className="w-3.5 h-3.5" />}
+        {copied ? <Check className="w-3.5 h-3.5 text-brand-700" /> : <Link2 className="w-3.5 h-3.5" />}
         {copied ? 'Copied' : 'Copy link'}
       </button>
     </div>

@@ -14,7 +14,7 @@ export default function ProfessionalCard({ pro }: { pro: PublicProfessionalCard 
   return (
     <article className="bg-white rounded-3xl border border-slate-200 p-6 shadow-xs hover:shadow-lg transition-all flex flex-col gap-3">
       <div className="flex items-start gap-3">
-        <span className="shrink-0 w-12 h-12 rounded-2xl bg-violet-600 text-white flex items-center justify-center font-extrabold text-sm">
+        <span className="shrink-0 w-12 h-12 rounded-2xl bg-brand-600 text-white flex items-center justify-center font-extrabold text-sm">
           <UserRound className="w-5 h-5" />
         </span>
         <div className="flex-1 min-w-0">
@@ -25,7 +25,7 @@ export default function ProfessionalCard({ pro }: { pro: PublicProfessionalCard 
           {(pro.profession || pro.featured) && (
             <span className="mt-1 flex flex-wrap items-center gap-1.5">
               {pro.profession && (
-                <span className="inline-block px-2.5 py-1 rounded-full bg-violet-50 text-violet-800 border border-violet-100 text-[11px] font-bold">
+                <span className="inline-block px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                   {pro.profession}
                 </span>
               )}
@@ -37,12 +37,12 @@ export default function ProfessionalCard({ pro }: { pro: PublicProfessionalCard 
       <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-500 font-medium">
         {pro.city && (
           <span className="flex items-center gap-1.5">
-            <MapPin className="w-3.5 h-3.5 text-violet-600" /> {pro.city}
+            <MapPin className="w-3.5 h-3.5 text-brand-600" /> {pro.city}
           </span>
         )}
         {pro.experience && (
           <span className="flex items-center gap-1.5">
-            <Clock className="w-3.5 h-3.5 text-violet-600" /> {pro.experience} experience
+            <Clock className="w-3.5 h-3.5 text-brand-600" /> {pro.experience} experience
           </span>
         )}
       </div>
@@ -52,7 +52,7 @@ export default function ProfessionalCard({ pro }: { pro: PublicProfessionalCard 
       <Link
         href={`/professional/${pro.slug}`}
         prefetch={false}
-        className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-violet-800 hover:text-violet-900"
+        className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-800 hover:text-brand-900"
       >
         View Profile <ArrowRight className="w-4 h-4" />
       </Link>

@@ -39,8 +39,8 @@ export default function ReportAbusePage() {
                 <p className="mt-1">DMCA notices regarding unauthorized brand logos, photos, or text assets.</p>
               </div>
 
-              <div className="p-4 bg-violet-50/50 rounded-xl border border-violet-100">
-                <h3 className="font-bold text-violet-900">Spam & Automated Harassment</h3>
+              <div className="p-4 bg-brand-50/50 rounded-xl border border-brand-100">
+                <h3 className="font-bold text-brand-900">Spam & Automated Harassment</h3>
                 <p className="mt-1">Deceptive messaging, phishing links, or artificial bot listings.</p>
               </div>
             </div>

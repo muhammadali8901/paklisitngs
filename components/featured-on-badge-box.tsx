@@ -34,7 +34,7 @@ export default function FeaturedOnBadgeBox() {
   return (
     <section className="bg-white rounded-3xl border border-slate-200 p-6 space-y-4">
       <div className="flex items-start gap-3">
-        <Award className="w-6 h-6 text-cyan-700 shrink-0" />
+        <Award className="w-6 h-6 text-brand-700 shrink-0" />
         <div className="space-y-1">
           <h2 className="font-bold text-slate-900 text-sm">Show your listing — get the Featured badge</h2>
           <p className="text-xs text-slate-500 leading-relaxed">
@@ -48,7 +48,7 @@ export default function FeaturedOnBadgeBox() {
       <button
         type="button"
         onClick={copySnippet}
-        className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer"
+        className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer"
       >
         {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
         {copied ? 'Copied!' : 'Copy badge code'}

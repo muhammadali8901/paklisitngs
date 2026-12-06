@@ -160,20 +160,20 @@ export default async function CityCategoryPage(props: {
         {/* Hero */}
         <section className="bg-slate-900 text-white py-14 px-4 sm:px-6 lg:px-8">
           <div className="max-w-5xl mx-auto space-y-4">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold border border-cyan-500/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-300 text-xs font-bold border border-brand-500/30">
               <Building2 className="w-3.5 h-3.5" />
               {city} · {info ? info.province : 'Pakistan'}
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
-              {cat.name} <span className="text-cyan-400">in {city}</span>
+              {cat.name} <span className="text-brand-400">in {city}</span>
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
               {cat.desc}. Browse the approved {cat.name.toLowerCase()} businesses listed in {city} so far,
               read our local guide, and contact providers directly by phone or WhatsApp.
             </p>
             <p className="text-xs text-slate-400 flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-cyan-400" />
-              <Link href={`/city/${citySlug}`} className="hover:text-cyan-300 font-semibold">
+              <MapPin className="w-3.5 h-3.5 text-brand-400" />
+              <Link href={`/city/${citySlug}`} className="hover:text-brand-300 font-semibold">
                 See all businesses and categories in {city}
               </Link>
             </p>
@@ -209,12 +209,12 @@ export default async function CityCategoryPage(props: {
                   </div>
                   {biz.city && (
                     <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {biz.city}
+                      <MapPin className="w-3.5 h-3.5 text-brand-700" /> {biz.city}
                     </p>
                   )}
                   {biz.phone && (
                     <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                      <Phone className="w-3.5 h-3.5 text-cyan-700" /> {biz.phone}
+                      <Phone className="w-3.5 h-3.5 text-brand-700" /> {biz.phone}
                     </p>
                   )}
                   {biz.description && (
@@ -223,7 +223,7 @@ export default async function CityCategoryPage(props: {
                   <Link
                     href={`/business/${biz.slug}`}
                     prefetch={false}
-                    className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800"
+                    className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800"
                   >
                     View Business <ArrowRight className="w-4 h-4" />
                   </Link>
@@ -250,10 +250,10 @@ export default async function CityCategoryPage(props: {
               <Link
                 key={c.id}
                 href={`/city/${citySlug}/${c.id}`}
-                className="bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-cyan-500 hover:shadow-md transition-all group"
+                className="bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition-all group"
               >
-                <Building2 className="w-6 h-6 text-cyan-700 mb-2" />
-                <h3 className="font-bold text-slate-900 text-sm group-hover:text-cyan-700">{c.name} in {city}</h3>
+                <Building2 className="w-6 h-6 text-brand-700 mb-2" />
+                <h3 className="font-bold text-slate-900 text-sm group-hover:text-brand-700">{c.name} in {city}</h3>
                 <p className="text-[11px] text-slate-500 mt-1 line-clamp-2">{c.desc}</p>
               </Link>
             ))}
@@ -270,13 +270,13 @@ export default async function CityCategoryPage(props: {
               <Link
                 key={c}
                 href={`/city/${cityToSlug(c)}/${cat.id}`}
-                className="px-3.5 py-2 bg-white border border-slate-200 rounded-xl hover:border-cyan-500 text-xs font-medium inline-flex items-center gap-1"
+                className="px-3.5 py-2 bg-white border border-slate-200 rounded-xl hover:border-brand-500 text-xs font-medium inline-flex items-center gap-1"
               >
                 {cat.name} in {c}
                 <ArrowRight className="w-3 h-3" />
               </Link>
             ))}
-            <Link href={`/category/${cat.id}`} className="px-3.5 py-2 bg-cyan-700 text-white rounded-xl hover:bg-cyan-800 text-xs font-bold">
+            <Link href={`/category/${cat.id}`} className="px-3.5 py-2 bg-brand-700 text-white rounded-xl hover:bg-brand-800 text-xs font-bold">
               {cat.name} Across Pakistan
             </Link>
           </div>

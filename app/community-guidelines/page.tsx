@@ -40,7 +40,7 @@ export default function CommunityGuidelinesPage() {
 
             <h2 className="text-xl font-bold text-slate-900 pt-4">3. Reporting Violations</h2>
             <p>
-              To report suspicious behavior or policy violations, please use our <a href="/report-abuse" className="text-cyan-700 underline">Report Abuse Portal</a>.
+              To report suspicious behavior or policy violations, please use our <a href="/report-abuse" className="text-brand-700 underline">Report Abuse Portal</a>.
             </p>
           </div>
         </div>

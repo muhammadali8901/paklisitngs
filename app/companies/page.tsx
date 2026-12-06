@@ -41,7 +41,7 @@ export default async function CompaniesPage() {
 
       <section className="bg-[#0F172A] text-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-bold border border-cyan-500/30">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold border border-brand-500/30">
             <Factory className="w-3.5 h-3.5" />
             <span>Approved Companies</span>
           </span>
@@ -50,7 +50,7 @@ export default async function CompaniesPage() {
             Find a manufacturer, supplier or exporter by industry and city. Each profile says what the
             firm makes or supplies, where it is based, and how to reach it for a quote.
           </p>
-          <Link href="/add-company" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md">
+          <Link href="/add-company" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md">
             Add Your Company <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
@@ -62,7 +62,7 @@ export default async function CompaniesPage() {
           and city, open the profiles that match, and contact the firm directly — the phone number and
           email on each profile go straight to the company, not through an agent. Firms in the
           manufacturing sector are also listed under{' '}
-          <Link href="/category/manufacturing" className="font-bold text-cyan-700 hover:text-cyan-800">
+          <Link href="/category/manufacturing" className="font-bold text-brand-700 hover:text-brand-800">
             Manufacturing &amp; Industrial
           </Link>
           .
@@ -74,7 +74,7 @@ export default async function CompaniesPage() {
             <p className="text-sm text-slate-500 max-w-sm mx-auto">
               Create an account and add your company profile — listings start at PKR 99 one-time.
             </p>
-            <Link href="/register" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+            <Link href="/register" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
               Add Your Company <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -86,19 +86,19 @@ export default async function CompaniesPage() {
                   <h2 className="font-extrabold text-slate-900 leading-snug">{company.name}</h2>
                   <span className="flex shrink-0 items-center gap-1.5">
                     {company.featured && <FeaturedBadge />}
-                    <span className="px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                    <span className="px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                       {company.industry}
                     </span>
                   </span>
                 </div>
                 {company.city && (
                   <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                    <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {company.city}
+                    <MapPin className="w-3.5 h-3.5 text-brand-700" /> {company.city}
                   </p>
                 )}
                 {company.phone && (
                   <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                    <Phone className="w-3.5 h-3.5 text-cyan-700" /> {company.phone}
+                    <Phone className="w-3.5 h-3.5 text-brand-700" /> {company.phone}
                   </p>
                 )}
                 {company.description && (
@@ -106,7 +106,7 @@ export default async function CompaniesPage() {
                 )}
                 <Link
                   href={`/company/${company.slug}`}
-                  className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800"
+                  className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800"
                 >
                   View Company <ArrowRight className="w-4 h-4" />
                 </Link>
@@ -147,7 +147,7 @@ export default async function CompaniesPage() {
               <h3 className="font-bold text-slate-900 text-sm">Hiring? Check the jobs board too</h3>
               <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                 Companies that are hiring post their open roles on our{' '}
-                <Link href="/jobs" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">
+                <Link href="/jobs" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">
                   jobs page
                 </Link>
                 , with salary ranges and a direct contact to apply to. If a firm you like is not

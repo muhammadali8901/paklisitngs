@@ -44,7 +44,7 @@ export default async function JobsPage() {
 
       <section className="bg-[#0F172A] text-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-bold border border-cyan-500/30">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold border border-brand-500/30">
             <Briefcase className="w-3.5 h-3.5" />
             <span>Open Roles</span>
           </span>
@@ -69,7 +69,7 @@ export default async function JobsPage() {
             <Link
               href="/add-job"
               prefetch={false}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
             >
               Post a Job <ArrowRight className="w-4 h-4" />
             </Link>
@@ -113,10 +113,10 @@ export default async function JobsPage() {
               <h3 className="font-bold text-slate-900 text-sm">Jobs by city</h3>
               <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                 Most posts come from the big hiring cities. Start with{' '}
-                <Link href="/city/lahore" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Lahore</Link>,{' '}
-                <Link href="/city/karachi" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Karachi</Link>{' '}
+                <Link href="/city/lahore" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Lahore</Link>,{' '}
+                <Link href="/city/karachi" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Karachi</Link>{' '}
                 or{' '}
-                <Link href="/city/islamabad" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Islamabad</Link>{' '}
+                <Link href="/city/islamabad" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Islamabad</Link>{' '}
                 if you are open to relocating, or check the companies list to see which firms are
                 hiring in your own city.
               </p>

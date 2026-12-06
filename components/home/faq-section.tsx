@@ -29,14 +29,14 @@ export default function FAQSection() {
     <section className="py-20 bg-white" id="faq">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-[#155E75] mb-4">Frequently Asked Questions</h2>
+          <h2 className="text-3xl font-bold text-[#991B1B] mb-4">Frequently Asked Questions</h2>
           <p className="text-gray-600">Straight answers about listing, searching and contacting businesses on PakListings.</p>
         </div>
         
         <Accordion type="single" collapsible className="w-full">
           {faqs.map((faq, index) => (
             <AccordionItem key={index} value={`item-${index}`} className="border-b border-gray-100">
-              <AccordionTrigger className="text-left text-lg font-semibold text-[#155E75] hover:text-[#22D3EE] transition-colors py-4">
+              <AccordionTrigger className="text-left text-lg font-semibold text-[#991B1B] hover:text-[#D32323] transition-colors py-4">
                 {faq.question}
               </AccordionTrigger>
               <AccordionContent className="text-gray-600 leading-relaxed pb-4">

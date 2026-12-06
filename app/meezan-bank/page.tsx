@@ -114,11 +114,11 @@ export default function MeezanBankPage() {
         <section className="relative overflow-hidden bg-[#0F172A] text-white">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-cyan-700/20 blur-3xl"
+            className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-brand-700/20 blur-3xl"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-violet-600/20 blur-3xl"
+            className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-brand-600/20 blur-3xl"
           />
           <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
             <nav aria-label="Breadcrumb" className="mb-8">
@@ -133,7 +133,7 @@ export default function MeezanBankPage() {
               </ol>
             </nav>
             <div className="max-w-4xl">
-              <span className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-cyan-200">
+              <span className="inline-flex items-center gap-2 rounded-full border border-brand-400/30 bg-brand-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-brand-200">
                 <Headphones className="h-3.5 w-3.5" />
                 24/7 Helpline
               </span>
@@ -145,14 +145,14 @@ export default function MeezanBankPage() {
                 with 1000+ branches in 320+ cities. Call the 24/7 helpline{' '}
                 <a
                   href="tel:+9221111331331"
-                  className="font-bold text-white underline decoration-cyan-400 underline-offset-2"
+                  className="font-bold text-white underline decoration-brand-400 underline-offset-2"
                 >
                   111-331-331
                 </a>{' '}
                 for account help, cards, and complaints — or email{' '}
                 <a
                   href="mailto:info@meezanbank.com"
-                  className="font-bold text-white underline decoration-cyan-400 underline-offset-2"
+                  className="font-bold text-white underline decoration-brand-400 underline-offset-2"
                 >
                   info@meezanbank.com
                 </a>
@@ -161,7 +161,7 @@ export default function MeezanBankPage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href="tel:+9221111331331"
-                  className="inline-flex items-center gap-2 rounded-xl bg-cyan-700 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-cyan-950/30 transition-colors hover:bg-cyan-600"
+                  className="inline-flex items-center gap-2 rounded-xl bg-brand-700 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-brand-950/30 transition-colors hover:bg-brand-600"
                 >
                   <Phone className="h-4 w-4" />
                   Call 111-331-331
@@ -181,7 +181,7 @@ export default function MeezanBankPage() {
         {/* Contact details */}
         <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyan-700">
+            <span className="text-xs font-bold uppercase tracking-wider text-brand-700">
               Contact details
             </span>
             <h2 className="mt-1 text-2xl font-extrabold text-[#0F172A] sm:text-3xl">
@@ -195,7 +195,7 @@ export default function MeezanBankPage() {
 
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
                 <Phone className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -206,11 +206,11 @@ export default function MeezanBankPage() {
                 support.
               </p>
               <p className="mt-3 text-lg font-extrabold text-[#0F172A]">
-                <a href="tel:+9221111331331" className="hover:text-cyan-700">
+                <a href="tel:+9221111331331" className="hover:text-brand-700">
                   111-331-331
                 </a>
                 {' · '}
-                <a href="tel:+9221111331332" className="hover:text-cyan-700">
+                <a href="tel:+9221111331332" className="hover:text-brand-700">
                   111-331-332
                 </a>
               </p>
@@ -220,7 +220,7 @@ export default function MeezanBankPage() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
                 <Mail className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -232,7 +232,7 @@ export default function MeezanBankPage() {
               <p className="mt-3 text-lg font-extrabold text-[#0F172A]">
                 <a
                   href="mailto:info@meezanbank.com"
-                  className="break-all hover:text-cyan-700"
+                  className="break-all hover:text-brand-700"
                 >
                   info@meezanbank.com
                 </a>
@@ -244,7 +244,7 @@ export default function MeezanBankPage() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
                 <MapPin className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -256,18 +256,18 @@ export default function MeezanBankPage() {
               </p>
               <p className="mt-3 text-sm font-bold text-[#0F172A]">
                 Head office PABX:{' '}
-                <a href="tel:+922138103500" className="hover:text-cyan-700">
+                <a href="tel:+922138103500" className="hover:text-brand-700">
                   +92 21 38103500
                 </a>
                 {', '}
-                <a href="tel:+922137133500" className="hover:text-cyan-700">
+                <a href="tel:+922137133500" className="hover:text-brand-700">
                   +92 21 37133500
                 </a>
               </p>
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-violet-50 text-violet-600">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-600">
                 <MessageSquare className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -285,7 +285,7 @@ export default function MeezanBankPage() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
                 <Building2 className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -300,7 +300,7 @@ export default function MeezanBankPage() {
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-700">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-700">
                 <Globe className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
@@ -315,7 +315,7 @@ export default function MeezanBankPage() {
                   href="https://www.meezanbank.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-lg font-extrabold text-cyan-700 hover:text-cyan-600"
+                  className="inline-flex items-center gap-1.5 text-lg font-extrabold text-brand-700 hover:text-brand-600"
                 >
                   meezanbank.com
                   <ExternalLink className="h-4 w-4" />
@@ -330,7 +330,7 @@ export default function MeezanBankPage() {
           <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
             <div className="flex flex-col items-start gap-6 md:flex-row md:items-center md:justify-between">
               <div className="max-w-2xl">
-                <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-700">
+                <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-700">
                   <Search className="h-3.5 w-3.5" />
                   Meezan Bank near me
                 </span>
@@ -348,7 +348,7 @@ export default function MeezanBankPage() {
                 href="https://www.meezanbank.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-cyan-700 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition-colors hover:bg-cyan-600"
+                className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-brand-700 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition-colors hover:bg-brand-600"
               >
                 <MapPin className="h-4 w-4" />
                 Branch locator on meezanbank.com
@@ -361,7 +361,7 @@ export default function MeezanBankPage() {
         {/* FAQ */}
         <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <div className="mb-8">
-            <span className="text-xs font-bold uppercase tracking-wider text-cyan-700">
+            <span className="text-xs font-bold uppercase tracking-wider text-brand-700">
               Frequently asked questions
             </span>
             <h2 className="mt-1 text-2xl font-extrabold text-[#0F172A] sm:text-3xl">

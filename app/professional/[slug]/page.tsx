@@ -127,14 +127,14 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
     <div className="min-h-screen bg-slate-50">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }} />
       <main className="max-w-4xl mx-auto px-4 py-10">
-        <Link href="/professionals" className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-800 hover:text-cyan-900 mb-6">
+        <Link href="/professionals" className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-800 hover:text-brand-900 mb-6">
           <ArrowLeft className="w-4 h-4" /> All Professionals
         </Link>
 
         {/* Header card */}
         <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
           <div className="flex flex-col sm:flex-row sm:items-start gap-5">
-            <span className="shrink-0 w-16 h-16 rounded-3xl bg-violet-600 text-white flex items-center justify-center">
+            <span className="shrink-0 w-16 h-16 rounded-3xl bg-brand-600 text-white flex items-center justify-center">
               <UserRound className="w-8 h-8" />
             </span>
             <div className="flex-1 min-w-0">
@@ -149,23 +149,23 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
               {headline && <p className="mt-2 text-base text-slate-600 leading-relaxed">{headline}</p>}
               <div className="mt-3 flex flex-wrap gap-2">
                 {profession && (
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-violet-50 text-violet-800 border border-violet-100 text-xs font-bold">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-xs font-bold">
                     <Briefcase className="w-3.5 h-3.5" /> {profession}
                   </span>
                 )}
                 {specialization && (
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-teal-50 text-teal-800 border border-teal-100 text-xs font-bold">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-xs font-bold">
                     {specialization}
                   </span>
                 )}
                 {city && (
                   <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
-                    <MapPin className="w-3.5 h-3.5 text-violet-600" /> {city}
+                    <MapPin className="w-3.5 h-3.5 text-brand-600" /> {city}
                   </span>
                 )}
                 {experience && (
                   <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
-                    <Clock className="w-3.5 h-3.5 text-violet-600" /> {experience}
+                    <Clock className="w-3.5 h-3.5 text-brand-600" /> {experience}
                   </span>
                 )}
               </div>
@@ -175,7 +175,7 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
           {/* Contact actions */}
           <div className="mt-6 flex flex-wrap gap-3">
             {phone && (
-              <a href={`tel:${phone.replace(/[\s-]/g, '')}`} className="inline-flex items-center gap-2 bg-violet-600 text-white font-bold px-5 py-3 rounded-full hover:bg-violet-700 transition-colors shadow">
+              <a href={`tel:${phone.replace(/[\s-]/g, '')}`} className="inline-flex items-center gap-2 bg-brand-600 text-white font-bold px-5 py-3 rounded-full hover:bg-brand-700 transition-colors shadow">
                 <Phone className="w-4 h-4" /> Call {phone}
               </a>
             )}
@@ -186,12 +186,12 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
             )}
             {email && (
               <a href={`mailto:${email}`} className="inline-flex items-center gap-2 bg-white border border-slate-300 text-slate-800 font-bold px-5 py-3 rounded-full hover:bg-slate-50 transition-colors">
-                <Mail className="w-4 h-4 text-violet-600" /> Email
+                <Mail className="w-4 h-4 text-brand-600" /> Email
               </a>
             )}
             {website && (
               <a href={website} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white border border-slate-300 text-slate-800 font-bold px-5 py-3 rounded-full hover:bg-slate-50 transition-colors">
-                <Globe className="w-4 h-4 text-violet-600" /> Website <ExternalLink className="w-3.5 h-3.5" />
+                <Globe className="w-4 h-4 text-brand-600" /> Website <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}
           </div>
@@ -211,12 +211,12 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
             {services.length > 0 && (
               <div>
                 <h2 className="font-display text-xl font-bold text-slate-900 mb-3 flex items-center gap-2">
-                  <Wrench className="w-5 h-5 text-violet-600" /> Services Offered
+                  <Wrench className="w-5 h-5 text-brand-600" /> Services Offered
                 </h2>
                 <ul className="space-y-2">
                   {services.map((s, i) => (
                     <li key={i} className="flex items-start gap-2.5 text-slate-600 leading-relaxed">
-                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-violet-600 shrink-0" /> {s}
+                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0" /> {s}
                     </li>
                   ))}
                 </ul>
@@ -227,7 +227,7 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
                 <h2 className="font-display text-xl font-bold text-slate-900 mb-3">Skills</h2>
                 <div className="flex flex-wrap gap-2">
                   {skills.map((s, i) => (
-                    <span key={i} className="px-3 py-1.5 rounded-full bg-violet-50 text-violet-800 border border-violet-100 text-xs font-bold">{s}</span>
+                    <span key={i} className="px-3 py-1.5 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-xs font-bold">{s}</span>
                   ))}
                 </div>
               </div>
@@ -242,19 +242,19 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
             <dl className="space-y-3 text-sm">
               {education && (
                 <div className="flex gap-3">
-                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><GraduationCap className="w-4 h-4 text-violet-600" /> Education</dt>
+                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><GraduationCap className="w-4 h-4 text-brand-600" /> Education</dt>
                   <dd className="text-slate-600 leading-relaxed">{education}</dd>
                 </div>
               )}
               {languages && (
                 <div className="flex gap-3">
-                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><Languages className="w-4 h-4 text-violet-600" /> Languages</dt>
+                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><Languages className="w-4 h-4 text-brand-600" /> Languages</dt>
                   <dd className="text-slate-600 leading-relaxed">{languages}</dd>
                 </div>
               )}
               {address && (
                 <div className="flex gap-3">
-                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><MapPin className="w-4 h-4 text-violet-600" /> Address</dt>
+                  <dt className="w-32 shrink-0 font-bold text-slate-900 flex items-center gap-1.5"><MapPin className="w-4 h-4 text-brand-600" /> Address</dt>
                   <dd className="text-slate-600 leading-relaxed">{address}</dd>
                 </div>
               )}
@@ -269,7 +269,7 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
             <ul className="space-y-2">
               {projects.map((p, i) => (
                 <li key={i} className="flex items-start gap-2.5 text-slate-600 leading-relaxed">
-                  <span className="mt-2 w-1.5 h-1.5 rounded-full bg-violet-600 shrink-0" /> {p}
+                  <span className="mt-2 w-1.5 h-1.5 rounded-full bg-brand-600 shrink-0" /> {p}
                 </li>
               ))}
             </ul>
@@ -298,7 +298,7 @@ export default async function ProfessionalDetailPage({ params }: { params: Promi
               )}
               {portfolioUrl && (
                 <a href={portfolioUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white border border-slate-300 text-slate-800 font-bold px-4 py-2.5 rounded-full hover:bg-slate-50 transition-colors text-sm">
-                  <ExternalLink className="w-4 h-4 text-violet-600" /> Portfolio
+                  <ExternalLink className="w-4 h-4 text-brand-600" /> Portfolio
                 </a>
               )}
             </div>

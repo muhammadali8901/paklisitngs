@@ -33,8 +33,8 @@ export default function AboutSection() {
           </div>
           
           <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-primary/20 transition-all">
-            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center">
-              <Users className="w-5 h-5 text-cyan-500" />
+            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center">
+              <Users className="w-5 h-5 text-brand-500" />
             </div>
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">One-Time Listing Fee</h3>
@@ -43,8 +43,8 @@ export default function AboutSection() {
           </div>
           
           <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-primary/20 transition-all">
-            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-cyan-500/10 flex items-center justify-center">
-              <MapPin className="w-5 h-5 text-cyan-500" />
+            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center">
+              <MapPin className="w-5 h-5 text-brand-500" />
             </div>
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">Pakistan Wide</h3>
@@ -53,8 +53,8 @@ export default function AboutSection() {
           </div>
           
           <div className="flex items-start gap-4 p-4 sm:p-5 rounded-xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-primary/20 transition-all">
-            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-purple-500/10 flex items-center justify-center">
-              <TrendingUp className="w-5 h-5 text-purple-500" />
+            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-brand-500/10 flex items-center justify-center">
+              <TrendingUp className="w-5 h-5 text-brand-500" />
             </div>
             <div>
               <h3 className="font-semibold text-gray-900 mb-1">Verified Info</h3>
@@ -68,11 +68,11 @@ export default function AboutSection() {
             <a 
               href="/add-business/"
               title="Add your business listing on PakListings — from PKR 99 one-time"
-              className="relative overflow-visible inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-semibold bg-cyan-700 hover:bg-cyan-800 text-white h-12 px-6 py-4 sm:py-5 md:py-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 transition-colors"
+              className="relative overflow-visible inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-semibold bg-brand-700 hover:bg-brand-800 text-white h-12 px-6 py-4 sm:py-5 md:py-6 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 transition-colors"
             >
               <span className="relative z-10 inline-flex items-center">
                 <span>Add Your Business</span>
-                <span className="ml-2 underline underline-offset-4 decoration-cyan-300">from PKR 99</span>
+                <span className="ml-2 underline underline-offset-4 decoration-brand-300">from PKR 99</span>
               </span>
             </a>
             <p className="text-xs sm:text-sm text-gray-500 mt-2">Be among the first businesses listed</p>

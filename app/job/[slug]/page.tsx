@@ -187,25 +187,25 @@ export default async function JobDetailPage({
         <Link
           href="/jobs"
           prefetch={false}
-          className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-800 hover:text-cyan-900 mb-6"
+          className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-800 hover:text-brand-900 mb-6"
         >
           <ArrowLeft className="w-4 h-4" /> All Jobs
         </Link>
 
         <article className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-5">
           <div className="flex items-start gap-4">
-            <span className="shrink-0 w-14 h-14 rounded-2xl bg-cyan-700 text-white flex items-center justify-center">
+            <span className="shrink-0 w-14 h-14 rounded-2xl bg-brand-700 text-white flex items-center justify-center">
               <Briefcase className="w-6 h-6" />
             </span>
             <div className="min-w-0">
               <h1 className="text-2xl font-extrabold text-slate-900 leading-tight">{job.title}</h1>
               {job.companyName && (
                 <p className="text-sm text-slate-500 font-semibold mt-1 flex items-center gap-1.5">
-                  <Building2 className="w-4 h-4 text-cyan-700" /> {job.companyName}
+                  <Building2 className="w-4 h-4 text-brand-700" /> {job.companyName}
                 </p>
               )}
               {job.jobType && (
-                <span className="inline-block mt-2 px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                <span className="inline-block mt-2 px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                   {job.jobType}
                 </span>
               )}
@@ -215,12 +215,12 @@ export default async function JobDetailPage({
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600 font-medium">
             {job.city && (
               <span className="flex items-center gap-1.5">
-                <MapPin className="w-4 h-4 text-cyan-700" /> {job.city}
+                <MapPin className="w-4 h-4 text-brand-700" /> {job.city}
               </span>
             )}
             {job.salaryRange && (
               <span className="flex items-center gap-1.5">
-                <Banknote className="w-4 h-4 text-cyan-700" /> {job.salaryRange}
+                <Banknote className="w-4 h-4 text-brand-700" /> {job.salaryRange}
               </span>
             )}
           </div>
@@ -236,8 +236,8 @@ export default async function JobDetailPage({
           )}
 
           {job.contact && (
-            <div className="rounded-2xl bg-cyan-50 border border-cyan-100 p-4">
-              <p className="text-xs font-extrabold uppercase tracking-wider text-cyan-800 mb-1">
+            <div className="rounded-2xl bg-brand-50 border border-brand-100 p-4">
+              <p className="text-xs font-extrabold uppercase tracking-wider text-brand-800 mb-1">
                 How to apply
               </p>
               <p className="text-sm text-slate-800 font-semibold break-words">{job.contact}</p>

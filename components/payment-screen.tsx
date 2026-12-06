@@ -128,7 +128,7 @@ export default function PaymentScreen({
   return (
     <div className="space-y-6">
       <div className="text-center space-y-1">
-        <div className="inline-flex p-3 rounded-2xl bg-cyan-50 text-cyan-700">
+        <div className="inline-flex p-3 rounded-2xl bg-brand-50 text-brand-700">
           <Wallet className="w-7 h-7" />
         </div>
         <h2 className="text-xl font-extrabold text-slate-900">Complete Your Payment</h2>
@@ -138,12 +138,12 @@ export default function PaymentScreen({
         </p>
       </div>
 
-      <div className="bg-cyan-50 border border-cyan-100 rounded-2xl p-4 flex items-center justify-between gap-3">
+      <div className="bg-brand-50 border border-brand-100 rounded-2xl p-4 flex items-center justify-between gap-3">
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-wider text-cyan-800">{def.label} listing</p>
+          <p className="text-[11px] font-bold uppercase tracking-wider text-brand-800">{def.label} listing</p>
           <p className="text-xs text-slate-600 mt-0.5">{def.tagline}</p>
         </div>
-        <p className="font-extrabold text-cyan-800 text-lg whitespace-nowrap">{formatPKR(def.price)}</p>
+        <p className="font-extrabold text-brand-800 text-lg whitespace-nowrap">{formatPKR(def.price)}</p>
       </div>
 
       <form onSubmit={handleSubmit} className="space-y-5">
@@ -160,7 +160,7 @@ export default function PaymentScreen({
                   aria-checked={active}
                   onClick={() => setMethod(m.id)}
                   className={`text-left rounded-2xl border-2 p-4 transition-all cursor-pointer ${
-                    active ? 'border-cyan-700 bg-cyan-50' : 'border-slate-200 bg-white hover:border-cyan-300'
+                    active ? 'border-brand-700 bg-brand-50' : 'border-slate-200 bg-white hover:border-brand-300'
                   }`}
                 >
                   <span className="font-extrabold text-slate-900 text-sm">{m.label}</span>
@@ -182,7 +182,7 @@ export default function PaymentScreen({
                           void copyNumber(m.accountNumber)
                         }
                       }}
-                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-bold text-cyan-800 hover:border-cyan-400 cursor-pointer"
+                      className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-bold text-brand-800 hover:border-brand-400 cursor-pointer"
                     >
                       {copied === m.accountNumber ? (
                         <>
@@ -202,7 +202,7 @@ export default function PaymentScreen({
           <p className="text-xs text-slate-500 leading-relaxed">{selected.hint}</p>
         </div>
 
-        <div className="rounded-2xl border-2 border-cyan-700 bg-cyan-50/60 p-4 space-y-3">
+        <div className="rounded-2xl border-2 border-brand-700 bg-brand-50/60 p-4 space-y-3">
           <p className="text-base font-extrabold text-slate-900">
             Upload payment proof screenshot *
           </p>
@@ -220,14 +220,14 @@ export default function PaymentScreen({
           {!file ? (
             <label
               htmlFor="tier-payment-proof"
-              className="flex flex-col items-center justify-center gap-2 w-full min-h-[120px] rounded-xl border-2 border-dashed border-cyan-500 bg-white px-4 py-6 text-center cursor-pointer hover:border-cyan-700 hover:bg-cyan-50 transition-colors"
+              className="flex flex-col items-center justify-center gap-2 w-full min-h-[120px] rounded-xl border-2 border-dashed border-brand-500 bg-white px-4 py-6 text-center cursor-pointer hover:border-brand-700 hover:bg-brand-50 transition-colors"
             >
-              <ImagePlus className="w-10 h-10 text-cyan-700" />
-              <span className="text-base font-extrabold text-cyan-800">Tap to choose your screenshot</span>
+              <ImagePlus className="w-10 h-10 text-brand-700" />
+              <span className="text-base font-extrabold text-brand-800">Tap to choose your screenshot</span>
               <span className="text-xs font-bold text-slate-500">JPG, PNG or any image — compressed automatically</span>
             </label>
           ) : (
-            <div className="rounded-xl border-2 border-cyan-700 bg-white p-3 space-y-3">
+            <div className="rounded-xl border-2 border-brand-700 bg-white p-3 space-y-3">
               <div className="flex items-start gap-3">
                 {previewUrl ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -238,7 +238,7 @@ export default function PaymentScreen({
                   />
                 ) : null}
                 <div className="min-w-0 flex-1">
-                  <p className="flex items-center gap-1.5 text-sm font-extrabold text-cyan-800">
+                  <p className="flex items-center gap-1.5 text-sm font-extrabold text-brand-800">
                     <Check className="w-4 h-4 shrink-0" /> Screenshot selected
                   </p>
                   <p className="text-base font-extrabold text-slate-900 break-all mt-1">{file.name}</p>
@@ -257,7 +257,7 @@ export default function PaymentScreen({
               </div>
               <label
                 htmlFor="tier-payment-proof"
-                className="block text-center text-sm font-extrabold text-cyan-800 underline underline-offset-2 cursor-pointer"
+                className="block text-center text-sm font-extrabold text-brand-800 underline underline-offset-2 cursor-pointer"
               >
                 Tap here to pick a different screenshot
               </label>
@@ -266,7 +266,7 @@ export default function PaymentScreen({
         </div>
 
         <div className="flex gap-2.5 p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600">
-          <ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" />
+          <ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
           <span>
             Send exactly {formatPKR(def.price)} via {selected.label}, then upload the screenshot. Our team verifies
             every payment by hand — once approved, your listing goes live immediately.
@@ -277,7 +277,7 @@ export default function PaymentScreen({
         <button
           type="submit"
           disabled={uploading || !file}
-          className="w-full py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+          className="w-full py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
         >
           <Upload className="w-4 h-4" />
           <span>{uploading ? 'Uploading...' : 'Submit Payment Proof'}</span>

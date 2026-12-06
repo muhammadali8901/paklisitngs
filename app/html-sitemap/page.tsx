@@ -60,7 +60,7 @@ function LinkList({ items }: { items: { label: string; href: string }[] }) {
     <ul className="space-y-2">
       {items.map(item => (
         <li key={item.href}>
-          <Link href={item.href} className="text-sm text-cyan-800 hover:underline font-medium">
+          <Link href={item.href} className="text-sm text-brand-800 hover:underline font-medium">
             {item.label}
           </Link>
         </li>

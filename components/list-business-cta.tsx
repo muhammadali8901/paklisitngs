@@ -11,7 +11,7 @@ export default function ListBusinessCta() {
     <div className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-slate-900/95 backdrop-blur border-t border-slate-700 px-4 py-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))]">
       <Link
         href="/add-business" prefetch={false}
-        className="flex items-center justify-center gap-2 w-full py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+        className="flex items-center justify-center gap-2 w-full py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
         aria-label="List your business on PakListings"
       >
         <Building2 className="w-4 h-4" />

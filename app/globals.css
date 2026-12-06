@@ -6,8 +6,8 @@
 :root {
   --brand-navy: #09090b;
   --brand-black: #09090b;
-  --brand-cyan: #0891b2;
-  --brand-violet: #7c3aed;
+  --brand-red: #D32323;
+  --brand-red-dark: #A91D1D;
 
   --background: #fafafa;
   --foreground: #09090b;
@@ -15,7 +15,7 @@
   --card: #ffffff;
   --card-foreground: #09090b;
 
-  --primary: #0E7490;
+  --primary: #D32323;
   --primary-foreground: #ffffff;
 
   --secondary: #09090b;
@@ -24,12 +24,12 @@
   --muted: #f4f4f5;
   --muted-foreground: #71717a;
 
-  --accent: #ECFEFF;
-  --accent-foreground: #155E75;
+  --accent: #FDECEC;
+  --accent-foreground: #7F1D1D;
 
   --border: #e4e4e7;
   --input: #e4e4e7;
-  --ring: #0E7490;
+  --ring: #D32323;
 
   --radius: 0.75rem;
 
@@ -57,6 +57,20 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+
+  /* Yelp red scale (brand-*) — primary #D32323, dark hover #A91D1D.
+     Replaces the old teal/violet/cyan palette site-wide. */
+  --color-brand-50: #FEF2F2;
+  --color-brand-100: #FEE2E2;
+  --color-brand-200: #FECACA;
+  --color-brand-300: #FCA5A5;
+  --color-brand-400: #F87171;
+  --color-brand-500: #EF4444;
+  --color-brand-600: #D32323;
+  --color-brand-700: #A91D1D;
+  --color-brand-800: #991B1B;
+  --color-brand-900: #7F1D1D;
+  --color-brand-950: #450A0A;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);

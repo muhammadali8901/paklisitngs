@@ -28,19 +28,19 @@ export interface BlogContentDocument {
 function ArticleLink({ link }: { link: BlogContentLink }) {
   if (link.external) {
     return (
-      <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-cyan-800 font-bold underline">
+      <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-brand-800 font-bold underline">
         {link.label}
       </a>
     )
   }
 
-  return <Link href={link.href} className="text-cyan-800 font-bold underline">{link.label}</Link>
+  return <Link href={link.href} className="text-brand-800 font-bold underline">{link.label}</Link>
 }
 
 export default function ArticleContent({ content }: { content: BlogContentDocument }) {
   return (
     <>
-      <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-cyan-50 to-violet-50/60 p-6 rounded-2xl border border-cyan-100/80 shadow-xs">
+      <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-brand-50 to-brand-50/60 p-6 rounded-2xl border border-brand-100/80 shadow-xs">
         {content.intro}
       </p>
 
@@ -53,12 +53,12 @@ export default function ArticleContent({ content }: { content: BlogContentDocume
             <p key={`${section.heading}-paragraph-${index}`}>{paragraph}</p>
           ))}
           {section.callout && (
-            <div className="p-5 bg-violet-50 border border-violet-200 rounded-2xl text-sm text-violet-950">
+            <div className="p-5 bg-brand-50 border border-brand-200 rounded-2xl text-sm text-brand-950">
               <strong>Practical note: </strong>{section.callout}
             </div>
           )}
           {section.bullets && (
-            <ul className="space-y-2 text-sm text-slate-700 pl-5 border-l-4 border-cyan-500">
+            <ul className="space-y-2 text-sm text-slate-700 pl-5 border-l-4 border-brand-500">
               {section.bullets.map((bullet) => <li key={bullet}>• {bullet}</li>)}
             </ul>
           )}
@@ -76,7 +76,7 @@ export default function ArticleContent({ content }: { content: BlogContentDocume
           <p className="text-sm text-slate-600">The sources below support the factual and methodological parts of this guide. Readers should check the linked pages for the latest updates.</p>
           <ol className="space-y-2 text-sm text-slate-700 list-decimal pl-5">
             {content.sources.map((source) => (
-              <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="text-cyan-800 underline">{source.label}</a></li>
+              <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer" className="text-brand-800 underline">{source.label}</a></li>
             ))}
           </ol>
         </section>

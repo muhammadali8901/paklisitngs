@@ -4,22 +4,22 @@ const features = [
   {
     title: "Verified Listings",
     description: "Nothing goes public unchecked — our team reviews each submission's contact details and address before it appears.",
-    icon: <CheckCircle2 className="w-8 h-8 text-cyan-500" />
+    icon: <CheckCircle2 className="w-8 h-8 text-brand-500" />
   },
   {
     title: "Nationwide Reach",
     description: "Businesses, professionals and jobs from 150+ Pakistani cities, all in one searchable place.",
-    icon: <Users className="w-8 h-8 text-cyan-500" />
+    icon: <Users className="w-8 h-8 text-brand-500" />
   },
   {
     title: "Direct Contact",
     description: "Phone, WhatsApp and email sit on the public profile — talk to the business, not to a login screen.",
-    icon: <ShieldCheck className="w-8 h-8 text-purple-500" />
+    icon: <ShieldCheck className="w-8 h-8 text-brand-500" />
   },
   {
     title: "Fast & Mobile First",
     description: "Built mobile-first, so finding a nearby business takes seconds even on a slow connection.",
-    icon: <Zap className="w-8 h-8 text-violet-500" />
+    icon: <Zap className="w-8 h-8 text-brand-500" />
   }
 ]
 

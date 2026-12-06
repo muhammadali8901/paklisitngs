@@ -73,16 +73,16 @@ export default function AdminMessagesPage() {
       ) : (
         <div className="space-y-3">
           {items.map(({ id, data }) => (
-            <article key={id} className={`bg-white rounded-2xl border p-5 space-y-2 ${data.read ? 'border-slate-200' : 'border-cyan-300 bg-cyan-50/30'}`}>
+            <article key={id} className={`bg-white rounded-2xl border p-5 space-y-2 ${data.read ? 'border-slate-200' : 'border-brand-300 bg-brand-50/30'}`}>
               <div className="flex flex-wrap items-center gap-2">
                 <h2 className="font-extrabold text-slate-900 text-sm">{data.name || 'No name'}</h2>
                 {data.email && (
-                  <a href={`mailto:${data.email}`} className="text-xs text-cyan-700 font-semibold hover:underline">
+                  <a href={`mailto:${data.email}`} className="text-xs text-brand-700 font-semibold hover:underline">
                     {data.email}
                   </a>
                 )}
                 {!data.read && (
-                  <span className="px-2 py-0.5 rounded-full bg-cyan-700 text-white text-[10px] font-bold">Unread</span>
+                  <span className="px-2 py-0.5 rounded-full bg-brand-700 text-white text-[10px] font-bold">Unread</span>
                 )}
                 <span className="text-[11px] text-slate-400 ml-auto">{formatDate(data.createdAt)}</span>
               </div>

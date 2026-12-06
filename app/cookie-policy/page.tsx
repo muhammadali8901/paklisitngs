@@ -27,7 +27,7 @@ export default function CookiePolicyPage() {
 
           <div className="space-y-6 text-sm text-slate-600 leading-relaxed">
             <p>
-              This Cookie Policy explains how <strong>PakListings</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) uses cookies and local browser storage when you visit our website at <a href="https://www.paklistings.com/" className="text-cyan-700 underline">https://www.paklistings.com/</a>. It outlines the specific types of cookies used, why they are deployed, and how you can manage your preferences at any time.
+              This Cookie Policy explains how <strong>PakListings</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) uses cookies and local browser storage when you visit our website at <a href="https://www.paklistings.com/" className="text-brand-700 underline">https://www.paklistings.com/</a>. It outlines the specific types of cookies used, why they are deployed, and how you can manage your preferences at any time.
             </p>
 
             <h2 className="text-xl font-bold text-slate-900 pt-4">1. What Are Cookies?</h2>
@@ -80,7 +80,7 @@ export default function CookiePolicyPage() {
 
             <h2 className="text-xl font-bold text-slate-900 pt-4">5. Contact Our Data Desk</h2>
             <p>
-              If you have any questions or require further clarification regarding our use of cookies or tracking technologies, please consult our <Link href="/privacy" className="text-cyan-700 underline">Privacy Policy</Link> or email our support desk directly at <a href="mailto:admin@paklistings.com" className="text-cyan-700 underline">admin@paklistings.com</a>.
+              If you have any questions or require further clarification regarding our use of cookies or tracking technologies, please consult our <Link href="/privacy" className="text-brand-700 underline">Privacy Policy</Link> or email our support desk directly at <a href="mailto:admin@paklistings.com" className="text-brand-700 underline">admin@paklistings.com</a>.
             </p>
           </div>
         </div>

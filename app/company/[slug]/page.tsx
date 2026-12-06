@@ -142,7 +142,7 @@ export default async function CompanyDetailPage({
       )}
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full">
-        <Link href="/companies" className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800 mb-6">
+        <Link href="/companies" className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800 mb-6">
           <ArrowLeft className="w-4 h-4" /> Back to Companies
         </Link>
 
@@ -150,7 +150,7 @@ export default async function CompanyDetailPage({
           <section className="bg-white rounded-3xl border border-slate-200 p-8 space-y-5">
             <div className="flex flex-wrap items-center gap-2">
               {(company.industry || company.category) && (
-                <span className="px-3 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                <span className="px-3 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                   {company.industry || company.category}
                 </span>
               )}
@@ -159,12 +159,12 @@ export default async function CompanyDetailPage({
             <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-500 font-medium">
               {company.city && (
                 <span className="flex items-center gap-1.5">
-                  <MapPin className="w-4 h-4 text-cyan-700" /> {company.city}
+                  <MapPin className="w-4 h-4 text-brand-700" /> {company.city}
                 </span>
               )}
               {company.phone && (
                 <span className="flex items-center gap-1.5">
-                  <Phone className="w-4 h-4 text-cyan-700" /> {company.phone}
+                  <Phone className="w-4 h-4 text-brand-700" /> {company.phone}
                 </span>
               )}
               {company.email && (
@@ -189,7 +189,7 @@ export default async function CompanyDetailPage({
               {company.phone && (
                 <a
                   href={`tel:${company.phone}`}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
                 >
                   <Phone className="w-4 h-4" /> Call Now
                 </a>
@@ -197,7 +197,7 @@ export default async function CompanyDetailPage({
               {company.email && (
                 <a
                   href={`mailto:${company.email}`}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
                 >
                   <Mail className="w-4 h-4" /> Send Email
                 </a>
@@ -207,7 +207,7 @@ export default async function CompanyDetailPage({
                   href={company.website}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 hover:border-cyan-500 text-slate-700 font-bold text-sm rounded-xl transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-white border border-slate-200 hover:border-brand-500 text-slate-700 font-bold text-sm rounded-xl transition-colors"
                 >
                   <Globe className="w-4 h-4" /> Visit Website
                 </a>

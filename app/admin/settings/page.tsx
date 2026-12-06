@@ -71,7 +71,7 @@ export default function AdminSettingsPage() {
       <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 space-y-4">
         <div className="flex items-start gap-3">
           {protection ? (
-            <ShieldCheck className="w-6 h-6 text-cyan-700 shrink-0 mt-0.5" />
+            <ShieldCheck className="w-6 h-6 text-brand-700 shrink-0 mt-0.5" />
           ) : (
             <ShieldOff className="w-6 h-6 text-red-500 shrink-0 mt-0.5" />
           )}
@@ -102,7 +102,7 @@ export default function AdminSettingsPage() {
               disabled={saving}
               onClick={() => setProtectionValue(!protection)}
               className={`relative w-14 h-8 rounded-full transition-colors shrink-0 cursor-pointer disabled:opacity-60 ${
-                protection ? 'bg-cyan-700' : 'bg-slate-300'
+                protection ? 'bg-brand-700' : 'bg-slate-300'
               }`}
             >
               <span

@@ -21,7 +21,7 @@ export default async function ProfessionalsPage() {
   if (pros.length === 0) {
     return (
       <div className="min-h-screen bg-slate-50">
-        <section className="bg-gradient-to-br from-teal-800 via-cyan-800 to-violet-900 text-white">
+        <section className="bg-gradient-to-br from-brand-800 via-brand-800 to-brand-900 text-white">
           <div className="max-w-6xl mx-auto px-4 py-16 sm:py-20 text-center">
             <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur rounded-full px-4 py-2 text-xs font-bold tracking-wide">
               <UserRound className="w-4 h-4" /> Pakistan&apos;s Professional Profiles
@@ -29,12 +29,12 @@ export default async function ProfessionalsPage() {
             <h1 className="font-display text-3xl sm:text-5xl font-bold mt-6 leading-tight">
               Find the right professional for the job
             </h1>
-            <p className="mt-4 text-teal-100 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
+            <p className="mt-4 text-brand-100 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
               Doctors, lawyers, accountants, designers, engineers, teachers, plumbers, electricians and more — every profile shows real experience, services and contact details, so you can reach the right person directly.
             </p>
             <Link
               href="/add-professional"
-              className="mt-8 inline-flex items-center gap-2 bg-white text-cyan-800 font-bold px-6 py-3.5 rounded-full hover:bg-teal-50 transition-colors shadow-lg"
+              className="mt-8 inline-flex items-center gap-2 bg-white text-brand-800 font-bold px-6 py-3.5 rounded-full hover:bg-brand-50 transition-colors shadow-lg"
             >
               <UserRound className="w-5 h-5" /> Add Your Professional Profile
             </Link>
@@ -49,7 +49,7 @@ export default async function ProfessionalsPage() {
           </p>
           <Link
             href="/add-professional"
-            className="mt-8 inline-flex items-center gap-2 bg-violet-600 text-white font-bold px-6 py-3.5 rounded-full hover:bg-violet-700 transition-colors shadow-lg"
+            className="mt-8 inline-flex items-center gap-2 bg-brand-600 text-white font-bold px-6 py-3.5 rounded-full hover:bg-brand-700 transition-colors shadow-lg"
           >
             <UserRound className="w-5 h-5" /> Create Your Profile — Plans from PKR 99
           </Link>
@@ -60,7 +60,7 @@ export default async function ProfessionalsPage() {
 
   return (
     <div className="min-h-screen bg-slate-50">
-      <section className="bg-gradient-to-br from-teal-800 via-cyan-800 to-violet-900 text-white">
+      <section className="bg-gradient-to-br from-brand-800 via-brand-800 to-brand-900 text-white">
         <div className="max-w-6xl mx-auto px-4 py-16 sm:py-20 text-center">
           <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur rounded-full px-4 py-2 text-xs font-bold tracking-wide">
             <UserRound className="w-4 h-4" /> Pakistan&apos;s Professional Profiles
@@ -68,13 +68,13 @@ export default async function ProfessionalsPage() {
           <h1 className="font-display text-3xl sm:text-5xl font-bold mt-6 leading-tight">
             Find the right professional for the job
           </h1>
-          <p className="mt-4 text-teal-100 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
+          <p className="mt-4 text-brand-100 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
             Doctors, lawyers, accountants, designers, engineers, teachers, plumbers, electricians and more — every profile shows real experience, services and contact details, so you can reach the right person directly.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/add-professional"
-              className="inline-flex items-center gap-2 bg-white text-cyan-800 font-bold px-6 py-3.5 rounded-full hover:bg-teal-50 transition-colors shadow-lg"
+              className="inline-flex items-center gap-2 bg-white text-brand-800 font-bold px-6 py-3.5 rounded-full hover:bg-brand-50 transition-colors shadow-lg"
             >
               <UserRound className="w-5 h-5" /> Add Your Professional Profile
             </Link>
@@ -94,7 +94,7 @@ export default async function ProfessionalsPage() {
             {pros.length} professional profile{pros.length === 1 ? '' : 's'} on PakListings
           </h2>
           <span className="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-slate-500">
-            <MapPin className="w-4 h-4 text-violet-600" /> Across Pakistan
+            <MapPin className="w-4 h-4 text-brand-600" /> Across Pakistan
           </span>
         </div>
 
@@ -110,21 +110,21 @@ export default async function ProfessionalsPage() {
           </h2>
           <div className="grid sm:grid-cols-3 gap-6 mt-6 text-sm leading-relaxed text-slate-600">
             <div>
-              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-violet-50 text-violet-700 mb-3">
+              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-50 text-brand-700 mb-3">
                 <Search className="w-5 h-5" />
               </span>
               <h3 className="font-bold text-slate-900 mb-1.5">1. Check the profile</h3>
               <p>Read the tagline, profession, years of experience, services offered and skills. A detailed profile with real information is the first sign of a serious professional.</p>
             </div>
             <div>
-              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-violet-50 text-violet-700 mb-3">
+              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-50 text-brand-700 mb-3">
                 <BadgeCheck className="w-5 h-5" />
               </span>
               <h3 className="font-bold text-slate-900 mb-1.5">2. Verify before you pay</h3>
               <p>Ask for proof of qualifications, past work or a written quote before agreeing to anything — especially for doctors, lawyers, engineers and other regulated work.</p>
             </div>
             <div>
-              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-violet-50 text-violet-700 mb-3">
+              <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand-50 text-brand-700 mb-3">
                 <MessageSquareText className="w-5 h-5" />
               </span>
               <h3 className="font-bold text-slate-900 mb-1.5">3. Contact directly</h3>

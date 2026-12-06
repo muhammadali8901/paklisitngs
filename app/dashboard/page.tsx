@@ -487,10 +487,10 @@ export default function DashboardPage() {
                 Sign in to view your account details. Browsing the directory is always free and does not need an account.
               </p>
               <div className="flex gap-3 justify-center pt-2">
-                <Link href="/login" className="px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+                <Link href="/login" className="px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
                   Sign In
                 </Link>
-                <Link href="/register" className="px-6 py-3 bg-white border border-slate-200 hover:border-cyan-500 font-bold text-sm rounded-xl transition-colors">
+                <Link href="/register" className="px-6 py-3 bg-white border border-slate-200 hover:border-brand-500 font-bold text-sm rounded-xl transition-colors">
                   Create Account
                 </Link>
               </div>
@@ -499,7 +499,7 @@ export default function DashboardPage() {
             <>
               <section className="bg-white rounded-3xl border border-slate-200 p-8 space-y-5" aria-label="Account details">
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 rounded-2xl bg-cyan-700 text-white flex items-center justify-center font-extrabold text-xl">
+                  <div className="w-14 h-14 rounded-2xl bg-brand-700 text-white flex items-center justify-center font-extrabold text-xl">
                     {(user.displayName || user.email || 'U').charAt(0).toUpperCase()}
                   </div>
                   <div>
@@ -514,7 +514,7 @@ export default function DashboardPage() {
                   <div className="bg-slate-50 rounded-2xl border border-slate-100 p-4">
                     <dt className="text-[11px] font-bold uppercase tracking-wider text-slate-400">Email status</dt>
                     <dd className="font-semibold text-slate-800 mt-1 flex items-center gap-1.5">
-                      <ShieldCheck className="w-4 h-4 text-cyan-700" />
+                      <ShieldCheck className="w-4 h-4 text-brand-700" />
                       {user.emailVerified ? 'Verified' : 'Not verified yet'}
                     </dd>
                   </div>
@@ -527,7 +527,7 @@ export default function DashboardPage() {
                   {role === 'admin' && (
                     <Link
                       href="/admin"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors"
                     >
                       <ShieldAlert className="w-4 h-4" />
                       Admin Panel
@@ -545,61 +545,61 @@ export default function DashboardPage() {
               </section>
 
               <section className="grid grid-cols-1 sm:grid-cols-3 gap-4" aria-label="Quick links">
-                <Link href="/categories" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-cyan-500 transition-colors space-y-2">
-                  <LayoutGrid className="w-6 h-6 text-cyan-700" />
+                <Link href="/categories" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-brand-500 transition-colors space-y-2">
+                  <LayoutGrid className="w-6 h-6 text-brand-700" />
                   <h3 className="font-bold text-slate-900 text-sm">Browse Categories</h3>
                   <p className="text-xs text-slate-500">Explore all 24 business categories.</p>
                 </Link>
-                <Link href="/cities" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-cyan-500 transition-colors space-y-2">
-                  <MapPin className="w-6 h-6 text-cyan-700" />
+                <Link href="/cities" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-brand-500 transition-colors space-y-2">
+                  <MapPin className="w-6 h-6 text-brand-700" />
                   <h3 className="font-bold text-slate-900 text-sm">Explore Cities</h3>
                   <p className="text-xs text-slate-500">City guides from across Pakistan.</p>
                 </Link>
-                <Link href="/help-center" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-cyan-500 transition-colors space-y-2">
-                  <HelpCircle className="w-6 h-6 text-violet-600" />
+                <Link href="/help-center" className="bg-white rounded-2xl border border-slate-200 p-5 hover:border-brand-500 transition-colors space-y-2">
+                  <HelpCircle className="w-6 h-6 text-brand-600" />
                   <h3 className="font-bold text-slate-900 text-sm">Help Center</h3>
                   <p className="text-xs text-slate-500">Answers and support options.</p>
                 </Link>
               </section>
 
               <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" aria-label="Add a listing">
-                <Link href="/add-business" className="bg-white rounded-3xl border-2 border-cyan-100 p-6 hover:border-cyan-500 hover:shadow-lg transition-all space-y-3 group">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-700 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+                <Link href="/add-business" className="bg-white rounded-3xl border-2 border-brand-100 p-6 hover:border-brand-500 hover:shadow-lg transition-all space-y-3 group">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-700 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
                     <Building2 className="w-6 h-6" />
                   </div>
                   <h3 className="font-extrabold text-slate-900">Add Business</h3>
                   <p className="text-xs text-slate-500 leading-relaxed">Listing from PKR 99 — appear in search and get customer calls directly.</p>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-700">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-700">
                     <PlusCircle className="w-4 h-4" /> Add now
                   </span>
                 </Link>
-                <Link href="/add-company" className="bg-white rounded-3xl border-2 border-cyan-100 p-6 hover:border-cyan-500 hover:shadow-lg transition-all space-y-3 group">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-700 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+                <Link href="/add-company" className="bg-white rounded-3xl border-2 border-brand-100 p-6 hover:border-brand-500 hover:shadow-lg transition-all space-y-3 group">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-700 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
                     <Factory className="w-6 h-6" />
                   </div>
                   <h3 className="font-extrabold text-slate-900">Add Company</h3>
                   <p className="text-xs text-slate-500 leading-relaxed">Company profile from PKR 99 — appear in search and build trust with buyers.</p>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-700">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-700">
                     <PlusCircle className="w-4 h-4" /> Add now
                   </span>
                 </Link>
-                <Link href="/add-job" className="bg-white rounded-3xl border-2 border-violet-100 p-6 hover:border-violet-500 hover:shadow-lg transition-all space-y-3 group">
-                  <div className="w-12 h-12 rounded-2xl bg-violet-500 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+                <Link href="/add-job" className="bg-white rounded-3xl border-2 border-brand-100 p-6 hover:border-brand-500 hover:shadow-lg transition-all space-y-3 group">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-500 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
                     <Briefcase className="w-6 h-6" />
                   </div>
                   <h3 className="font-extrabold text-slate-900">Post a Job</h3>
                   <p className="text-xs text-slate-500 leading-relaxed">Job post from PKR 99 — reach candidates and get applications on your phone.</p>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-violet-600">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600">
                     <PlusCircle className="w-4 h-4" /> Post now
                   </span>
                 </Link>
-                <Link href="/add-professional" className="bg-white rounded-3xl border-2 border-violet-100 p-6 hover:border-violet-500 hover:shadow-lg transition-all space-y-3 group">
-                  <div className="w-12 h-12 rounded-2xl bg-violet-600 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
+                <Link href="/add-professional" className="bg-white rounded-3xl border-2 border-brand-100 p-6 hover:border-brand-500 hover:shadow-lg transition-all space-y-3 group">
+                  <div className="w-12 h-12 rounded-2xl bg-brand-600 text-white flex items-center justify-center group-hover:scale-105 transition-transform">
                     <UserRound className="w-6 h-6" />
                   </div>
                   <h3 className="font-extrabold text-slate-900">Add Professional Profile</h3>
                   <p className="text-xs text-slate-500 leading-relaxed">Profile from PKR 99 — clients find you by profession, experience and city.</p>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-violet-600">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600">
                     <PlusCircle className="w-4 h-4" /> Add now
                   </span>
                 </Link>
@@ -607,7 +607,7 @@ export default function DashboardPage() {
 
               <section className="bg-white rounded-3xl border border-slate-200 p-8 space-y-5" aria-label="My listings">
                 <h2 className="font-extrabold text-slate-900 text-lg flex items-center gap-2">
-                  <ClipboardList className="w-5 h-5 text-cyan-700" />
+                  <ClipboardList className="w-5 h-5 text-brand-700" />
                   My Listings
                 </h2>
                 {!listingsLoading && listings.length > 0 && <FeaturedOnBadgeBox />}
@@ -616,7 +616,7 @@ export default function DashboardPage() {
                 ) : listings.length === 0 ? (
                   <div className="text-center py-6 space-y-3">
                     <p className="text-sm text-slate-500">No listings yet — add your first business</p>
-                    <Link href="/add-business" className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors">
+                    <Link href="/add-business" className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors">
                       <PlusCircle className="w-4 h-4" /> Add Business
                     </Link>
                   </div>
@@ -670,7 +670,7 @@ export default function DashboardPage() {
                                 <span
                                   className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${
                                     tierProof.status === 'approved'
-                                      ? 'bg-cyan-50 text-cyan-800 border-cyan-200'
+                                      ? 'bg-brand-50 text-brand-800 border-brand-200'
                                       : tierProof.status === 'rejected'
                                         ? 'bg-red-50 text-red-700 border-red-200'
                                         : 'bg-slate-100 text-slate-600 border-slate-200'
@@ -683,7 +683,7 @@ export default function DashboardPage() {
                                 <span
                                   className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${
                                     upgradeProof.status === 'approved'
-                                      ? 'bg-cyan-50 text-cyan-800 border-cyan-200'
+                                      ? 'bg-brand-50 text-brand-800 border-brand-200'
                                       : upgradeProof.status === 'rejected'
                                         ? 'bg-red-50 text-red-700 border-red-200'
                                         : 'bg-slate-100 text-slate-600 border-slate-200'
@@ -700,10 +700,10 @@ export default function DashboardPage() {
                               <span
                                 className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${
                                   item.status === 'approved'
-                                    ? 'bg-cyan-50 text-cyan-800 border-cyan-200'
+                                    ? 'bg-brand-50 text-brand-800 border-brand-200'
                                     : item.status === 'rejected'
                                       ? 'bg-red-50 text-red-700 border-red-200'
-                                      : 'bg-violet-50 text-violet-700 border-violet-200'
+                                      : 'bg-brand-50 text-brand-700 border-brand-200'
                                 }`}
                               >
                                 {item.status === 'approved' ? 'Approved' : item.status === 'rejected' ? 'Rejected' : 'Pending review'}
@@ -713,7 +713,7 @@ export default function DashboardPage() {
                                   type="button"
                                   onClick={() => openPayPanel(item)}
                                   aria-expanded={payFor === item.id}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-[11px] rounded-full transition-colors cursor-pointer"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-[11px] rounded-full transition-colors cursor-pointer"
                                 >
                                   <Wallet className="w-3.5 h-3.5" /> {item.paymentStatus === 'payment_rejected' ? 'Re-upload Proof' : item.status === 'rejected' ? 'Upload New Proof' : 'Pay Now'}
                                 </button>
@@ -723,7 +723,7 @@ export default function DashboardPage() {
                                   type="button"
                                   onClick={() => void openEditPanel(item)}
                                   aria-expanded={editFor === item.id}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-cyan-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors cursor-pointer"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-brand-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors cursor-pointer"
                                 >
                                   <Pencil className="w-3.5 h-3.5" /> Request Edit
                                 </button>
@@ -733,7 +733,7 @@ export default function DashboardPage() {
                                   type="button"
                                   onClick={() => setProjectsFor(projectsFor === item.id ? null : item.id)}
                                   aria-expanded={projectsFor === item.id}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-cyan-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors cursor-pointer"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-brand-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors cursor-pointer"
                                 >
                                   <FolderKanban className="w-3.5 h-3.5" /> Projects ({(item.projects || []).length}/{projectLimit})
                                 </button>
@@ -746,7 +746,7 @@ export default function DashboardPage() {
                                     setUpgradeFile(null)
                                   }}
                                   aria-expanded={panelOpen}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-violet-500 hover:bg-violet-600 text-white font-bold text-[11px] rounded-full transition-colors cursor-pointer"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand-500 hover:bg-brand-600 text-white font-bold text-[11px] rounded-full transition-colors cursor-pointer"
                                 >
                                   <Crown className="w-3.5 h-3.5" /> Upgrade
                                 </button>
@@ -759,7 +759,7 @@ export default function DashboardPage() {
                                 <Link
                                   href={publicPath(item)!}
                                   prefetch={false}
-                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-cyan-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors"
+                                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-slate-300 hover:border-brand-500 text-slate-700 font-bold text-[11px] rounded-full transition-colors"
                                 >
                                   View listing
                                 </Link>
@@ -768,7 +768,7 @@ export default function DashboardPage() {
                           </div>
 
                           {awaitingRelease && (
-                            <p className="text-[11px] font-semibold text-cyan-800 bg-cyan-50 border border-cyan-200 rounded-xl px-3 py-2">
+                            <p className="text-[11px] font-semibold text-brand-800 bg-brand-50 border border-brand-200 rounded-xl px-3 py-2">
                               Approved — goes live on PakListings on {releaseDateLabel(Date.now())}
                             </p>
                           )}
@@ -796,7 +796,7 @@ export default function DashboardPage() {
                           )}
 
                           {editReq && editReq.status === 'approved' && (
-                            <p className="text-[11px] font-semibold text-cyan-800 bg-cyan-50 border border-cyan-200 rounded-xl px-3 py-2">
+                            <p className="text-[11px] font-semibold text-brand-800 bg-brand-50 border border-brand-200 rounded-xl px-3 py-2">
                               {editEffMs > Date.now()
                                 ? `Edit approved — goes live on ${formatShortDate(editEffMs)}.`
                                 : 'Your latest approved edit is live on this listing.'}
@@ -889,7 +889,7 @@ export default function DashboardPage() {
                             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
                               <div className="flex items-start justify-between gap-3">
                                 <h3 className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
-                                  <Pencil className="w-4 h-4 text-cyan-700" />
+                                  <Pencil className="w-4 h-4 text-brand-700" />
                                   Request an edit for “{item.name}”
                                 </h3>
                                 <button
@@ -921,7 +921,7 @@ export default function DashboardPage() {
                                             rows={3}
                                             value={editFields[key] || ''}
                                             onChange={(e) => setEditFields((prev) => ({ ...prev, [key]: e.target.value }))}
-                                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                           />
                                         ) : (
                                           <input
@@ -929,7 +929,7 @@ export default function DashboardPage() {
                                             type={key === 'phone' || key === 'whatsapp' ? 'tel' : 'text'}
                                             value={editFields[key] || ''}
                                             onChange={(e) => setEditFields((prev) => ({ ...prev, [key]: e.target.value }))}
-                                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                           />
                                         )}
                                       </div>
@@ -939,7 +939,7 @@ export default function DashboardPage() {
                                     type="button"
                                     disabled={editSaving}
                                     onClick={() => void handleEditSubmit(item)}
-                                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
+                                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
                                   >
                                     <Pencil className="w-4 h-4" />
                                     {editSaving ? 'Submitting...' : 'Submit Edit Request'}
@@ -953,7 +953,7 @@ export default function DashboardPage() {
                             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
                               <div className="flex items-start justify-between gap-3">
                                 <h3 className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
-                                  <FolderKanban className="w-4 h-4 text-cyan-700" />
+                                  <FolderKanban className="w-4 h-4 text-brand-700" />
                                   Projects ({(item.projects || []).length}/{projectLimit})
                                 </h3>
                                 <button
@@ -973,7 +973,7 @@ export default function DashboardPage() {
                                         <p className="font-bold text-slate-900 text-xs">{project.title}</p>
                                         <p className="text-xs text-slate-500 leading-relaxed mt-0.5">{project.description}</p>
                                         {project.link && (
-                                          <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-[11px] font-bold text-cyan-700 hover:underline break-all">
+                                          <a href={project.link} target="_blank" rel="noopener noreferrer" className="text-[11px] font-bold text-brand-700 hover:underline break-all">
                                             {project.link}
                                           </a>
                                         )}
@@ -1003,7 +1003,7 @@ export default function DashboardPage() {
                                       value={projectTitle}
                                       onChange={(e) => setProjectTitle(e.target.value)}
                                       placeholder="E.g. DHA Phase 9 villa renovation"
-                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                     />
                                   </div>
                                   <div>
@@ -1014,7 +1014,7 @@ export default function DashboardPage() {
                                       value={projectDesc}
                                       onChange={(e) => setProjectDesc(e.target.value)}
                                       placeholder="What did you build, for whom, and what was the outcome?"
-                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                     />
                                   </div>
                                   <div>
@@ -1025,14 +1025,14 @@ export default function DashboardPage() {
                                       value={projectLink}
                                       onChange={(e) => setProjectLink(e.target.value)}
                                       placeholder="https://example.com/project"
-                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                      className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                     />
                                   </div>
                                   <button
                                     type="button"
                                     disabled={projectSaving}
                                     onClick={() => void handleProjectAdd(item)}
-                                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
+                                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
                                   >
                                     <PlusCircle className="w-4 h-4" />
                                     {projectSaving ? 'Adding...' : 'Add Project'}
@@ -1050,7 +1050,7 @@ export default function DashboardPage() {
                             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4">
                               <div className="flex items-start justify-between gap-3">
                                 <h3 className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
-                                  <BadgeCheck className="w-4 h-4 text-cyan-700" />
+                                  <BadgeCheck className="w-4 h-4 text-brand-700" />
                                   Upgrade “{item.name}”
                                 </h3>
                                 <button
@@ -1070,7 +1070,7 @@ export default function DashboardPage() {
                                   id={`plan-${item.id}`}
                                   value={upgradePlan}
                                   onChange={(e) => setUpgradePlan(e.target.value as 'featured' | 'verified')}
-                                  className="w-full sm:w-64 px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                                  className="w-full sm:w-64 px-4 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                                 >
                                   <option value="featured">Featured Listing</option>
                                   <option value="verified">Verified Badge</option>
@@ -1078,7 +1078,7 @@ export default function DashboardPage() {
                               </div>
                               <p className="text-xs text-slate-500 leading-relaxed">
                                 Pay via the details shared by our team on the{' '}
-                                <Link href="/advertise-with-us" className="text-cyan-700 font-semibold hover:underline">Advertise page</Link>{' '}
+                                <Link href="/advertise-with-us" className="text-brand-700 font-semibold hover:underline">Advertise page</Link>{' '}
                                 or by contacting us, then upload your payment screenshot here — our admin will verify it.
                                 Featured placement and the Verified Badge are rolling out, so an approved upgrade is
                                 recorded on your listing now and displayed as each feature goes live.
@@ -1100,7 +1100,7 @@ export default function DashboardPage() {
                                 type="button"
                                 disabled={uploading || !upgradeFile}
                                 onClick={() => handleUpgradeSubmit(item)}
-                                className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
+                                className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
                               >
                                 <Upload className="w-4 h-4" />
                                 {uploading ? 'Uploading...' : 'Submit Payment Proof'}
@@ -1122,8 +1122,8 @@ export default function DashboardPage() {
                 return (
                   <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 space-y-5">
                     <div className="flex items-start gap-3">
-                      <div className="w-10 h-10 rounded-2xl bg-cyan-50 border border-cyan-100 flex items-center justify-center shrink-0">
-                        <Newspaper className="w-5 h-5 text-cyan-700" />
+                      <div className="w-10 h-10 rounded-2xl bg-brand-50 border border-brand-100 flex items-center justify-center shrink-0">
+                        <Newspaper className="w-5 h-5 text-brand-700" />
                       </div>
                       <div>
                         <h2 className="font-extrabold text-slate-900 text-lg">My Blog Posts</h2>
@@ -1144,7 +1144,7 @@ export default function DashboardPage() {
                             <span
                               className={`px-2.5 py-1 rounded-full text-[11px] font-bold border shrink-0 ${
                                 post.data.status === 'approved'
-                                  ? 'bg-cyan-50 text-cyan-800 border-cyan-200'
+                                  ? 'bg-brand-50 text-brand-800 border-brand-200'
                                   : post.data.status === 'rejected'
                                     ? 'bg-red-50 text-red-700 border-red-200'
                                     : 'bg-amber-50 text-amber-700 border-amber-200'
@@ -1160,7 +1160,7 @@ export default function DashboardPage() {
                       <button
                         type="button"
                         onClick={() => setBlogFormOpen(true)}
-                        className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer"
                       >
                         <PlusCircle className="w-4 h-4" /> Write a Blog Post
                       </button>
@@ -1186,7 +1186,7 @@ export default function DashboardPage() {
                             value={blogTitle}
                             onChange={(e) => setBlogTitle(e.target.value)}
                             placeholder="E.g. How to choose the right solar installer in Lahore"
-                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                           />
                         </div>
                         <div>
@@ -1197,7 +1197,7 @@ export default function DashboardPage() {
                             value={blogExcerpt}
                             onChange={(e) => setBlogExcerpt(e.target.value)}
                             placeholder="One line that makes readers click"
-                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                           />
                         </div>
                         <div>
@@ -1208,9 +1208,9 @@ export default function DashboardPage() {
                             value={blogContent}
                             onChange={(e) => setBlogContent(e.target.value)}
                             placeholder="Write your post here — useful, honest advice for readers, not a sales pitch."
-                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                            className="w-full px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                           />
-                          <p className={`text-[11px] mt-1 font-medium ${blogContent.trim().length >= 100 ? 'text-cyan-700' : 'text-slate-400'}`}>
+                          <p className={`text-[11px] mt-1 font-medium ${blogContent.trim().length >= 100 ? 'text-brand-700' : 'text-slate-400'}`}>
                             {blogContent.trim().length}/100 characters minimum
                           </p>
                         </div>
@@ -1218,7 +1218,7 @@ export default function DashboardPage() {
                           type="button"
                           disabled={blogSaving}
                           onClick={() => void handleBlogSubmit()}
-                          className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
+                          className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors cursor-pointer disabled:opacity-50"
                         >
                           <Newspaper className="w-4 h-4" />
                           {blogSaving ? 'Submitting...' : 'Submit for Review'}

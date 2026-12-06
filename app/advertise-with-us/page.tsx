@@ -47,7 +47,7 @@ export default function AdvertiseWithUsPage() {
       <main id="main-content" className="flex-1">
         <section className="bg-[#0F172A] text-white py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center space-y-5">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-brand-500/20 text-brand-300 border border-brand-500/30">
               <Megaphone className="w-3.5 h-3.5" /> Advertise on PakListings
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
@@ -59,7 +59,7 @@ export default function AdvertiseWithUsPage() {
               one option still being built. No invented audience numbers — just what each option actually includes.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-3 pt-2">
-              <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+              <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
                 List Your Business — from PKR 99 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link href="/contact" className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white/10 hover:bg-white/20 text-white font-bold text-sm rounded-xl border border-white/20 transition-colors">
@@ -81,9 +81,9 @@ export default function AdvertiseWithUsPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             {/* Basic Listing */}
-            <div className="bg-white rounded-3xl border-2 border-cyan-500 p-8 flex flex-col space-y-5 shadow-sm">
+            <div className="bg-white rounded-3xl border-2 border-brand-500 p-8 flex flex-col space-y-5 shadow-sm">
               <div className="space-y-1.5">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-extrabold uppercase tracking-wide">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-extrabold uppercase tracking-wide">
                   <CheckCircle2 className="w-3.5 h-3.5" /> Available now
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900">Basic Listing</h3>
@@ -93,12 +93,12 @@ export default function AdvertiseWithUsPage() {
               <ul className="space-y-2.5 text-sm text-slate-600 flex-1">
                 {basicFeatures.map((f) => (
                   <li key={f} className="flex gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
                     <span>{f}</span>
                   </li>
                 ))}
               </ul>
-              <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+              <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
                 Add Your Business <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -106,19 +106,19 @@ export default function AdvertiseWithUsPage() {
             {/* Premium Listing */}
             <div className="bg-white rounded-3xl border border-slate-200 p-8 flex flex-col space-y-5">
               <div className="space-y-1.5">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-50 text-violet-700 border border-violet-100 text-[11px] font-extrabold uppercase tracking-wide">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100 text-[11px] font-extrabold uppercase tracking-wide">
                   <CheckCircle2 className="w-3.5 h-3.5" /> Available now
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900 flex items-center gap-2">
-                  <Sparkles className="w-5 h-5 text-violet-500" /> Premium Listing
+                  <Sparkles className="w-5 h-5 text-brand-500" /> Premium Listing
                 </h3>
                 <p className="text-3xl font-extrabold text-slate-900">PKR 199</p>
                 <p className="text-xs font-bold text-slate-500">One-time fee — no subscription</p>
               </div>
               <ul className="space-y-2.5 text-sm text-slate-600 flex-1">
-                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" /><span>Everything in Basic</span></li>
-                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" /><span>Edit your listing — request changes from your dashboard</span></li>
-                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" /><span>Up to 3 projects showcased on your listing</span></li>
+                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" /><span>Everything in Basic</span></li>
+                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" /><span>Edit your listing — request changes from your dashboard</span></li>
+                <li className="flex gap-2"><Sparkles className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" /><span>Up to 3 projects showcased on your listing</span></li>
               </ul>
               <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm rounded-xl transition-colors">
                 Add Your Business <ArrowRight className="w-4 h-4" />
@@ -128,22 +128,22 @@ export default function AdvertiseWithUsPage() {
             {/* Featured Listing */}
             <div className="bg-white rounded-3xl border border-slate-200 p-8 flex flex-col space-y-5">
               <div className="space-y-1.5">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-violet-50 text-violet-700 border border-violet-100 text-[11px] font-extrabold uppercase tracking-wide">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-100 text-[11px] font-extrabold uppercase tracking-wide">
                   <CheckCircle2 className="w-3.5 h-3.5" /> Available now
                 </span>
                 <h3 className="text-xl font-extrabold text-slate-900 flex items-center gap-2">
-                  <BadgeCheck className="w-5 h-5 text-cyan-700" /> Featured Listing
+                  <BadgeCheck className="w-5 h-5 text-brand-700" /> Featured Listing
                 </h3>
                 <p className="text-3xl font-extrabold text-slate-900">PKR 299</p>
                 <p className="text-xs font-bold text-slate-500">One-time fee — no subscription</p>
               </div>
               <ul className="space-y-2.5 text-sm text-slate-600 flex-1">
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>Everything in Premium</span></li>
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>Placement on the homepage and category pages</span></li>
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>Priority position within your category and city</span></li>
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>A &quot;Featured&quot; label on your profile</span></li>
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>Up to 5 projects on your listing</span></li>
-                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" /><span>Publish up to 2 blog posts</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>Everything in Premium</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>Placement on the homepage and category pages</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>Priority position within your category and city</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>A &quot;Featured&quot; label on your profile</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>Up to 5 projects on your listing</span></li>
+                <li className="flex gap-2"><ShieldCheck className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" /><span>Publish up to 2 blog posts</span></li>
               </ul>
               <Link href="/add-business" className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm rounded-xl transition-colors">
                 Add Your Business <ArrowRight className="w-4 h-4" />
@@ -154,7 +154,7 @@ export default function AdvertiseWithUsPage() {
           <p className="text-center text-sm text-slate-600 max-w-2xl mx-auto">
             The <strong className="text-slate-900">Verified Badge</strong> is still being built: when it opens it will
             involve a document check of your business. Join the waitlist through the{' '}
-            <Link href="/contact" className="text-cyan-700 font-semibold hover:underline">contact page</Link> and
+            <Link href="/contact" className="text-brand-700 font-semibold hover:underline">contact page</Link> and
             we will email you as soon as it launches.
           </p>
         </section>
@@ -165,34 +165,34 @@ export default function AdvertiseWithUsPage() {
             <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight text-center">How It Works</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="rounded-3xl border border-slate-200 p-7 space-y-3">
-                <UserPlus className="w-8 h-8 text-cyan-700" />
+                <UserPlus className="w-8 h-8 text-brand-700" />
                 <h3 className="font-extrabold text-slate-900">1. Register</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">
                   Create your free PakListings account with your name, email and a Pakistani phone number.
                 </p>
-                <Link href="/register" className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:underline">
+                <Link href="/register" className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:underline">
                   Create free account <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
               <div className="rounded-3xl border border-slate-200 p-7 space-y-3">
-                <ClipboardList className="w-8 h-8 text-cyan-700" />
+                <ClipboardList className="w-8 h-8 text-brand-700" />
                 <h3 className="font-extrabold text-slate-900">2. Add your business</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">
                   Complete the eight-step form — contact details, category, location, hours, services
                   and products. It takes a few minutes and you can update it later.
                 </p>
-                <Link href="/add-business" className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:underline">
+                <Link href="/add-business" className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:underline">
                   Start the form <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
               <div className="rounded-3xl border border-slate-200 p-7 space-y-3">
-                <SearchCheck className="w-8 h-8 text-cyan-700" />
+                <SearchCheck className="w-8 h-8 text-brand-700" />
                 <h3 className="font-extrabold text-slate-900">3. Get discovered</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">
                   Our team reviews your submission and your payment proof. Once approved, your profile goes live at the next weekly release, and then appears in your
                   category, your city and search — customers call or WhatsApp you directly.
                 </p>
-                <Link href="/business-listing-guidelines" className="inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:underline">
+                <Link href="/business-listing-guidelines" className="inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:underline">
                   Read the listing guidelines <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
@@ -213,9 +213,9 @@ export default function AdvertiseWithUsPage() {
           </div>
           <p className="text-center text-xs text-slate-500">
             Questions about how listings are checked? Read our{' '}
-            <Link href="/verification-policy" className="text-cyan-700 font-semibold hover:underline">verification policy</Link>{' '}
+            <Link href="/verification-policy" className="text-brand-700 font-semibold hover:underline">verification policy</Link>{' '}
             and{' '}
-            <Link href="/editorial-policy" className="text-cyan-700 font-semibold hover:underline">editorial policy</Link>.
+            <Link href="/editorial-policy" className="text-brand-700 font-semibold hover:underline">editorial policy</Link>.
           </p>
         </section>
 

@@ -116,7 +116,7 @@ const STEP_TITLES = [
 ]
 
 const inputClass =
-  'w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700'
+  'w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700'
 const labelClass = 'block text-xs font-bold text-slate-700 mb-1'
 
 function isValidEmail(value: string): boolean {
@@ -418,11 +418,11 @@ export default function AddBusinessPage() {
             <Info className="w-4 h-4 text-amber-600 shrink-0" />
             <span>
               You can fill in the form now — you will be asked to sign in when you submit.{' '}
-              <Link href="/login?next=/add-business" className="text-cyan-700 font-bold hover:underline">
+              <Link href="/login?next=/add-business" className="text-brand-700 font-bold hover:underline">
                 Sign in
               </Link>
               {' '}or{' '}
-              <Link href="/register?next=/add-business" className="text-cyan-700 font-bold hover:underline">
+              <Link href="/register?next=/add-business" className="text-brand-700 font-bold hover:underline">
                 create an account
               </Link>
               .
@@ -431,7 +431,7 @@ export default function AddBusinessPage() {
         )}
         <div className="max-w-2xl mx-auto bg-white border border-slate-200 rounded-3xl p-8 shadow-xl">
           <div className="text-center mb-6">
-            <div className="inline-flex p-3 rounded-2xl bg-cyan-50 text-cyan-700 mb-3">
+            <div className="inline-flex p-3 rounded-2xl bg-brand-50 text-brand-700 mb-3">
               <Building2 className="w-8 h-8" />
             </div>
             <h1 className="text-2xl font-bold text-slate-900">Add Your Business</h1>
@@ -447,13 +447,13 @@ export default function AddBusinessPage() {
           <div className="mb-8">
             <div className="flex items-center justify-between text-xs font-bold mb-2">
               <span className="text-slate-700">
-                Step {step} of 8 — <span className="text-cyan-700">{STEP_TITLES[step - 1]}</span>
+                Step {step} of 8 — <span className="text-brand-700">{STEP_TITLES[step - 1]}</span>
               </span>
               <span className="text-slate-400">{Math.round(progressPct)}%</span>
             </div>
             <div className="h-2.5 bg-slate-100 rounded-full overflow-hidden">
               <div
-                className="h-full bg-cyan-700 rounded-full transition-all duration-300"
+                className="h-full bg-brand-700 rounded-full transition-all duration-300"
                 style={{ width: `${progressPct}%` }}
               />
             </div>
@@ -461,7 +461,7 @@ export default function AddBusinessPage() {
               {STEP_TITLES.map((title, i) => (
                 <span
                   key={title}
-                  className={`text-[10px] font-semibold ${i + 1 === step ? 'text-cyan-700' : i + 1 < step ? 'text-cyan-700' : 'text-slate-300'}`}
+                  className={`text-[10px] font-semibold ${i + 1 === step ? 'text-brand-700' : i + 1 < step ? 'text-brand-700' : 'text-slate-300'}`}
                 >
                   {title}
                 </span>
@@ -550,7 +550,7 @@ export default function AddBusinessPage() {
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <p className="text-xs text-slate-500">Set opening hours for each day, or mark a day closed.</p>
-                  <button type="button" onClick={applyMondayToWeek} className="text-xs font-bold text-cyan-700 hover:underline cursor-pointer whitespace-nowrap ml-3">
+                  <button type="button" onClick={applyMondayToWeek} className="text-xs font-bold text-brand-700 hover:underline cursor-pointer whitespace-nowrap ml-3">
                     Same hours all week
                   </button>
                 </div>
@@ -608,19 +608,19 @@ export default function AddBusinessPage() {
                     placeholder="e.g. Home Delivery"
                     className={inputClass}
                   />
-                  <button type="button" onClick={addService} className="shrink-0 px-4 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl flex items-center gap-1.5 cursor-pointer">
+                  <button type="button" onClick={addService} className="shrink-0 px-4 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl flex items-center gap-1.5 cursor-pointer">
                     <Plus className="w-4 h-4" /> Add
                   </button>
                 </div>
                 {form.services.length > 0 ? (
                   <div className="flex flex-wrap gap-2">
                     {form.services.map((service) => (
-                      <span key={service} className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cyan-50 text-cyan-800 border border-cyan-100 rounded-full text-xs font-semibold">
+                      <span key={service} className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-brand-50 text-brand-800 border border-brand-100 rounded-full text-xs font-semibold">
                         {service}
                         <button
                           type="button"
                           onClick={() => set('services', form.services.filter((s) => s !== service))}
-                          className="text-cyan-400 hover:text-red-500 cursor-pointer"
+                          className="text-brand-400 hover:text-red-500 cursor-pointer"
                           aria-label={`Remove ${service}`}
                         >
                           <X className="w-3.5 h-3.5" />
@@ -641,8 +641,8 @@ export default function AddBusinessPage() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-2">
                   <input type="text" value={productName} onChange={(e) => setProductName(e.target.value)} placeholder="Product name" className={inputClass} />
-                  <input type="text" inputMode="decimal" value={productPrice} onChange={(e) => setProductPrice(e.target.value)} placeholder="Price in Rs (numbers only, e.g. 350)" className="w-full sm:w-44 px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700" />
-                  <button type="button" onClick={addProduct} className="shrink-0 px-4 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-1.5 cursor-pointer">
+                  <input type="text" inputMode="decimal" value={productPrice} onChange={(e) => setProductPrice(e.target.value)} placeholder="Price in Rs (numbers only, e.g. 350)" className="w-full sm:w-44 px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700" />
+                  <button type="button" onClick={addProduct} className="shrink-0 px-4 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-1.5 cursor-pointer">
                     <Plus className="w-4 h-4" /> Add
                   </button>
                 </div>
@@ -652,7 +652,7 @@ export default function AddBusinessPage() {
                       <li key={`${product.name}-${i}`} className="flex items-center justify-between px-4 py-2.5 bg-slate-50 text-sm">
                         <span className="font-medium text-slate-700">{product.name}</span>
                         <span className="flex items-center gap-3">
-                          {product.price && <span className="text-xs font-bold text-cyan-700">{product.price}</span>}
+                          {product.price && <span className="text-xs font-bold text-brand-700">{product.price}</span>}
                           <button
                             type="button"
                             onClick={() => set('products', form.products.filter((_, idx) => idx !== i))}
@@ -704,7 +704,7 @@ export default function AddBusinessPage() {
                     placeholder="Tell customers what your business offers, your experience, and why they should choose you (at least 30 characters)."
                     className={inputClass}
                   />
-                  <p className={`text-[11px] mt-1 font-medium ${form.description.trim().length >= 30 ? 'text-cyan-700' : 'text-slate-400'}`}>
+                  <p className={`text-[11px] mt-1 font-medium ${form.description.trim().length >= 30 ? 'text-brand-700' : 'text-slate-400'}`}>
                     {form.description.trim().length}/30 characters minimum
                   </p>
                 </div>
@@ -721,7 +721,7 @@ export default function AddBusinessPage() {
 
                 <div className="bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-4 text-xs text-slate-600">
                   <h3 className="font-extrabold text-slate-900 text-sm flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-cyan-700" /> Review your business
+                    <CheckCircle2 className="w-4 h-4 text-brand-700" /> Review your business
                   </h3>
                   <div>
                     <p className="font-bold text-slate-800 mb-1">Basic Info</p>
@@ -770,8 +770,8 @@ export default function AddBusinessPage() {
                   )}
                 </div>
 
-                <div className="flex gap-2.5 p-3.5 bg-cyan-50 border border-cyan-100 rounded-xl text-xs text-slate-600">
-                  <Info className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" />
+                <div className="flex gap-2.5 p-3.5 bg-brand-50 border border-brand-100 rounded-xl text-xs text-slate-600">
+                  <Info className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
                   <span>After you submit: pay for your plan and upload the payment screenshot. We verify the payment and review the listing — once approved, it goes live at the next weekly release.</span>
                 </div>
 
@@ -788,7 +788,7 @@ export default function AddBusinessPage() {
                 <button
                   type="button"
                   onClick={goBack}
-                  className="px-5 py-2.5 bg-white border border-slate-200 hover:border-cyan-500 text-slate-700 font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors"
+                  className="px-5 py-2.5 bg-white border border-slate-200 hover:border-brand-500 text-slate-700 font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors"
                 >
                   <ArrowLeft className="w-4 h-4" /> Back
                 </button>
@@ -800,7 +800,7 @@ export default function AddBusinessPage() {
                 <button
                   type="button"
                   onClick={goNext}
-                  className="px-6 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors shadow-md"
+                  className="px-6 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors shadow-md"
                 >
                   Next <ArrowRight className="w-4 h-4" />
                 </button>
@@ -808,7 +808,7 @@ export default function AddBusinessPage() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors shadow-md disabled:opacity-50"
+                  className="px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl flex items-center gap-2 cursor-pointer transition-colors shadow-md disabled:opacity-50"
                 >
                   {isSubmitting ? 'Submitting...' : 'Submit Business for Review'}
                   <ArrowRight className="w-4 h-4" />
@@ -817,7 +817,7 @@ export default function AddBusinessPage() {
             </div>
 
             <p className="text-center text-[11px] text-slate-400">
-              Need help? See the <Link href="/business-listing-guidelines" className="text-cyan-700 font-semibold hover:underline">listing guidelines</Link>.
+              Need help? See the <Link href="/business-listing-guidelines" className="text-brand-700 font-semibold hover:underline">listing guidelines</Link>.
             </p>
           </form>
         </div>

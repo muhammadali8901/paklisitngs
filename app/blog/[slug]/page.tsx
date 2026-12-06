@@ -128,13 +128,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <main className="bg-[#F8FAFC] text-[#0F172A] font-sans pb-16">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
             <nav className="text-xs text-slate-500 mb-6" aria-label="Breadcrumb">
-              <Link href="/" className="hover:text-cyan-700">Home</Link>
+              <Link href="/" className="hover:text-brand-700">Home</Link>
               <span className="mx-2">/</span>
-              <Link href="/blog/" className="hover:text-cyan-700">Blog</Link>
+              <Link href="/blog/" className="hover:text-brand-700">Blog</Link>
               <span className="mx-2">/</span>
               <span className="text-slate-700">Community Post</span>
             </nav>
-            <span className="text-xs font-bold text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full">Community Post</span>
+            <span className="text-xs font-bold text-brand-700 bg-brand-50 px-3 py-1 rounded-full">Community Post</span>
             <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight mt-4 mb-4">{userPost.title}</h1>
             <p className="text-sm text-slate-500 mb-8">
               {userPost.authorName ? `By ${userPost.authorName}` : 'By a PakListings community member'}
@@ -147,7 +147,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ))}
             </article>
             <div className="mt-10">
-              <Link href="/blog/" className="inline-flex items-center gap-2 text-sm font-bold text-cyan-700 hover:underline">
+              <Link href="/blog/" className="inline-flex items-center gap-2 text-sm font-bold text-brand-700 hover:underline">
                 <ArrowLeft className="w-4 h-4" /> Back to Blog
               </Link>
             </div>
@@ -227,9 +227,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       <main className="bg-[#F8FAFC] text-[#0F172A] font-sans pb-16">
         <nav aria-label="Breadcrumb" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 text-xs text-slate-500">
-          <Link href="/" className="hover:text-cyan-800 underline">Home</Link>
+          <Link href="/" className="hover:text-brand-800 underline">Home</Link>
           <span className="mx-2">/</span>
-          <Link href="/blog" className="hover:text-cyan-800 underline">Blog</Link>
+          <Link href="/blog" className="hover:text-brand-800 underline">Blog</Link>
           <span className="mx-2">/</span>
           <span>{category}</span>
         </nav>
@@ -237,12 +237,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* HERO SECTION */}
         <section className="bg-white border-b border-[#E2E8F0] py-12 sm:py-16">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <Link href="/blog" aria-label="Back to All Blog Posts" className="inline-flex items-center gap-2 text-xs font-bold text-[#0E7490] hover:underline mb-6">
+            <Link href="/blog" aria-label="Back to All Blog Posts" className="inline-flex items-center gap-2 text-xs font-bold text-[#D32323] hover:underline mb-6">
               <ArrowLeft className="w-4 h-4" />
               <span>Back to All Blog Posts</span>
             </Link>
 
-            <div className="flex items-center gap-3 text-xs font-semibold text-[#16A34A] bg-cyan-50 px-3 py-1 rounded-full w-fit mb-4">
+            <div className="flex items-center gap-3 text-xs font-semibold text-[#16A34A] bg-brand-50 px-3 py-1 rounded-full w-fit mb-4">
               <Sparkles className="w-3.5 h-3.5 text-[#16A34A]" />
               <span>{category}</span>
             </div>
@@ -252,7 +252,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             </h1>
 
             <div className="flex items-center gap-6 text-xs text-slate-500 font-medium pt-4 border-t border-slate-100 flex-wrap">
-              <span className="flex items-center gap-1.5"><User className="w-4 h-4 text-[#0E7490]" /> PakListings Editorial Team</span>
+              <span className="flex items-center gap-1.5"><User className="w-4 h-4 text-[#D32323]" /> PakListings Editorial Team</span>
               <span className="flex items-center gap-1.5"><Calendar className="w-4 h-4 text-slate-400" /> {publishDate}</span>
               <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-slate-400" /> {readTime}</span>
             </div>
@@ -269,7 +269,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : (slug === 'restaurants-in-karachi' ? (
                 <>
                   {/* Article Intro */}
-                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-violet-50 p-6 rounded-2xl border border-violet-100/80 shadow-xs">
+                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-brand-50 p-6 rounded-2xl border border-brand-100/80 shadow-xs">
                     Karachi is one of Pakistan&apos;s biggest and most diverse food destinations. From traditional Pakistani meals and BBQ to fast food, cafés, seafood, Chinese cuisine and fine dining, the city offers restaurants for almost every taste, budget and occasion.
                   </p>
 
@@ -277,8 +277,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     This guide explains how to find <strong>restaurants in Karachi</strong> by cuisine, area, budget and occasion, while also showing how PakListings can make local restaurant discovery easier.
                   </p>
 
-                  <p className="p-4 bg-cyan-50 rounded-xl border border-cyan-100 text-sm font-semibold text-cyan-950">
-                    💡 <strong>Start with the directory:</strong> Comparing places in other cities too? Browse <Link href="/category/restaurants/" className="text-cyan-800 font-extrabold underline">restaurants and food businesses</Link> by city and cuisine on PakListings, and check each listing&apos;s hours and contact details before you set out.
+                  <p className="p-4 bg-brand-50 rounded-xl border border-brand-100 text-sm font-semibold text-brand-950">
+                    💡 <strong>Start with the directory:</strong> Comparing places in other cities too? Browse <Link href="/category/restaurants/" className="text-brand-800 font-extrabold underline">restaurants and food businesses</Link> by city and cuisine on PakListings, and check each listing&apos;s hours and contact details before you set out.
                   </p>
 
                   {/* Section 1: Restaurants by Cuisine */}
@@ -288,27 +288,27 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Pakistani & Biryani</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Pakistani & Biryani</strong>
                         <p className="text-slate-600">Iconic Karachi biryani, nihari, karahi, handi, and traditional breakfast places.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Pakistani BBQ</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Pakistani BBQ</strong>
                         <p className="text-slate-600">Chicken Tikka, Seekh Kebab, Malai Boti, Reshmi Kebab, and Mutton Kebabs.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Chinese & Pan-Asian</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Chinese & Pan-Asian</strong>
                         <p className="text-slate-600">Chow Mein, Manchurian, Fried Rice, Soups, and seafood specialties.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Fast-Food & Burgers</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Fast-Food & Burgers</strong>
                         <p className="text-slate-600">Gourmet burgers, fried chicken, pizzas, shawarma, and late-night food places.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Coastal Seafood</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Coastal Seafood</strong>
                         <p className="text-slate-600">Fresh grilled fish, fried prawns, fish curries, and seafood platters.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-violet-700 font-bold block text-sm">Cafés & Coffee Shops</strong>
+                        <strong className="text-brand-700 font-bold block text-sm">Cafés & Coffee Shops</strong>
                         <p className="text-slate-600">Work-friendly cafés, specialty coffee, desserts, and study spots.</p>
                       </div>
                     </div>
@@ -345,16 +345,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Choosing the Right Karachi Restaurant for Your Occasion
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Family Gatherings</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Family Gatherings</strong>
                         <p className="text-slate-700">Check for large table arrangements, family halls, child-friendly menus, and convenient parking in DHA, Clifton, or Gulshan.</p>
                       </div>
-                      <div className="p-5 bg-violet-50/70 rounded-2xl border border-violet-100 space-y-2">
-                        <strong className="text-sm font-bold text-violet-900 block">Work & Freelance Cafés</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-900 block">Work & Freelance Cafés</strong>
                         <p className="text-slate-700">Look for stable Wi-Fi, power outlets, quiet ambient volume, and quality espresso in Clifton & DHA phases.</p>
                       </div>
-                      <div className="p-5 bg-purple-50/70 rounded-2xl border border-purple-100 space-y-2">
-                        <strong className="text-sm font-bold text-purple-900 block">Birthdays & Special Dinners</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-900 block">Birthdays & Special Dinners</strong>
                         <p className="text-slate-700">Reserve ahead for fine dining, custom cake policies, private dining rooms, and rooftop views.</p>
                       </div>
                     </div>
@@ -369,10 +369,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Do you own a restaurant, café, bakery, or food business in Karachi? List your business on PakListings from PKR 99 to show your location, opening hours, and phone and WhatsApp number to customers searching by area and cuisine.
                     </p>
                     <div className="pt-2 flex flex-wrap gap-3">
-                      <Link href="/add-business" className="px-5 py-2.5 bg-cyan-500 hover:bg-cyan-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
+                      <Link href="/add-business" className="px-5 py-2.5 bg-brand-500 hover:bg-brand-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
                         List Your Karachi Restaurant
                       </Link>
-                      <Link href="/categories" className="px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold rounded-xl transition-all">
+                      <Link href="/categories" className="px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold rounded-xl transition-all">
                         Browse Food Categories
                       </Link>
                     </div>
@@ -381,7 +381,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {/* Frequently Asked Questions (FAQ) */}
                   <div className="space-y-6 pt-6 border-t border-slate-200">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight flex items-center gap-2">
-                      <HelpCircle className="w-6 h-6 text-cyan-700" />
+                      <HelpCircle className="w-6 h-6 text-brand-700" />
                       <span>Frequently Asked Questions (FAQ)</span>
                     </h2>
 
@@ -399,11 +399,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div className="pt-8 border-t border-slate-200 space-y-4">
                     <h3 className="text-xl font-extrabold text-[#0F172A]">Explore PakListings Directory & Guides</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-xs">
-                      <Link href="/blog/businesses-in-lahore-by-category" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Lahore Businesses Guide</Link>
-                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Jobs in Pakistan</Link>
-                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">IT Jobs in Pakistan</Link>
-                      <Link href="/blog/universities-in-pakistan" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Universities Guide</Link>
-                      <Link href="/blog/best-universities-computer-science-pakistan" className="p-3 bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-purple-200">CS Universities</Link>
+                      <Link href="/blog/businesses-in-lahore-by-category" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Lahore Businesses Guide</Link>
+                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Jobs in Pakistan</Link>
+                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">IT Jobs in Pakistan</Link>
+                      <Link href="/blog/universities-in-pakistan" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Universities Guide</Link>
+                      <Link href="/blog/best-universities-computer-science-pakistan" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">CS Universities</Link>
                       <Link href="/add-job" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Post a Job (Employers)</Link>
                       <Link href="/companies" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Hiring Companies</Link>
                       <Link href="/search" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Search Directory</Link>
@@ -415,7 +415,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : slug === 'best-universities-computer-science-pakistan' ? (
                 <>
                   {/* Article Intro */}
-                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-cyan-50 to-violet-50/50 p-6 rounded-2xl border border-cyan-100/80 shadow-xs">
+                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-brand-50 to-brand-50/50 p-6 rounded-2xl border border-brand-100/80 shadow-xs">
                     Computer Science, Information Technology and Software Engineering are among the most attractive degree paths for students who want to build careers in technology. Students in Pakistan can choose from universities offering undergraduate and graduate programs in CS, software engineering, IT, AI, data science, cybersecurity and related fields.
                   </p>
 
@@ -427,8 +427,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     This guide explains how to compare <strong>Computer Science universities in Pakistan</strong>, what to look for in a BS Computer Science program, how Software Engineering and IT differ from CS, and how a technology degree connects to future jobs.
                   </p>
 
-                  <p className="p-4 bg-cyan-50 rounded-xl border border-cyan-200 text-sm font-semibold text-cyan-950">
-                    💡 <strong>General University Guide:</strong> Researching universities more broadly across all faculties? Read our main guide to <Link href="/blog/universities-in-pakistan" className="text-cyan-800 font-extrabold underline">Universities in Pakistan</Link>, covering admissions, public vs. private, fees, and major cities.
+                  <p className="p-4 bg-brand-50 rounded-xl border border-brand-200 text-sm font-semibold text-brand-950">
+                    💡 <strong>General University Guide:</strong> Researching universities more broadly across all faculties? Read our main guide to <Link href="/blog/universities-in-pakistan" className="text-brand-800 font-extrabold underline">Universities in Pakistan</Link>, covering admissions, public vs. private, fees, and major cities.
                   </p>
 
                   {/* Section 1: Computer Science vs IT vs Software Engineering */}
@@ -440,16 +440,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Before choosing a university, understand the difference between these three related technology degrees:
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Computer Science (BS CS)</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Computer Science (BS CS)</strong>
                         <p className="text-slate-700">Focuses on computing algorithms, programming concepts, data structures, artificial intelligence, and theoretical foundations. Flexible path for developers, data scientists, and AI engineers.</p>
                       </div>
-                      <div className="p-5 bg-purple-50/70 rounded-2xl border border-purple-100 space-y-2">
-                        <strong className="text-sm font-bold text-purple-900 block">Software Engineering (BS SE)</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-900 block">Software Engineering (BS SE)</strong>
                         <p className="text-slate-700">Focuses on systematic software architecture, testing, quality assurance, project management, and large-scale software engineering processes.</p>
                       </div>
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Information Technology (BS IT)</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Information Technology (BS IT)</strong>
                         <p className="text-slate-700">Focuses on technology infrastructure, networks, databases, web servers, systems administration, and enterprise IT management.</p>
                       </div>
                     </div>
@@ -465,19 +465,19 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </p>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-950 font-bold block text-sm">1. Official HEC Recognition</strong>
-                        <p className="text-slate-600">Verify status via the official <a href="https://www.hec.gov.pk/english/universities/Pages/default.aspx" target="_blank" rel="noopener noreferrer" className="text-cyan-700 font-bold underline">Higher Education Commission (HEC) portal</a>.</p>
+                        <strong className="text-brand-950 font-bold block text-sm">1. Official HEC Recognition</strong>
+                        <p className="text-slate-600">Verify status via the official <a href="https://www.hec.gov.pk/english/universities/Pages/default.aspx" target="_blank" rel="noopener noreferrer" className="text-brand-700 font-bold underline">Higher Education Commission (HEC) portal</a>.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-950 font-bold block text-sm">2. Modern Curriculum</strong>
+                        <strong className="text-brand-950 font-bold block text-sm">2. Modern Curriculum</strong>
                         <p className="text-slate-600">Ensure coverage of Data Structures, Algorithms, Databases, Web & Mobile Dev, AI, and Cybersecurity.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-950 font-bold block text-sm">3. Computing Facilities</strong>
+                        <strong className="text-brand-950 font-bold block text-sm">3. Computing Facilities</strong>
                         <p className="text-slate-600">High-performance computer labs, cloud environments, networking labs, and project spaces.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-950 font-bold block text-sm">4. Industry & Internship Support</strong>
+                        <strong className="text-brand-950 font-bold block text-sm">4. Industry & Internship Support</strong>
                         <p className="text-slate-600">Active placement offices, job fairs, tech company tie-ups, and alumni networks.</p>
                       </div>
                     </div>
@@ -512,7 +512,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <p>
                       University education alone does not guarantee employment. The strongest formula for tech career success is:
                     </p>
-                    <p className="text-sm font-bold text-cyan-950 bg-cyan-50 p-4 rounded-xl border border-cyan-100 text-center">
+                    <p className="text-sm font-bold text-brand-950 bg-brand-50 p-4 rounded-xl border border-brand-100 text-center">
                       Degree + Practical Projects + GitHub Portfolio + Internships + Verified Professional Profile
                     </p>
                     <div className="flex flex-wrap gap-2 text-xs font-semibold">
@@ -530,8 +530,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <p>
                       A CS degree opens doors to careers as a software engineer, web developer, AI specialist, data analyst, QA engineer, or cybersecurity analyst.
                     </p>
-                    <p className="p-4 bg-cyan-50 rounded-xl border border-cyan-100 text-xs font-semibold text-cyan-950">
-                      💼 Ready to explore tech vacancies and fresh-graduate internships? See our detailed guide to <Link href="/blog/it-jobs-in-pakistan" className="text-cyan-800 font-extrabold underline">IT Jobs in Pakistan</Link>.
+                    <p className="p-4 bg-brand-50 rounded-xl border border-brand-100 text-xs font-semibold text-brand-950">
+                      💼 Ready to explore tech vacancies and fresh-graduate internships? See our detailed guide to <Link href="/blog/it-jobs-in-pakistan" className="text-brand-800 font-extrabold underline">IT Jobs in Pakistan</Link>.
                     </p>
                   </div>
 
@@ -544,10 +544,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       PakListings organizes educational institutions, coding academies, and tech training centers across Pakistan by city and category. Explore listed institutes or list your educational organization.
                     </p>
                     <div className="pt-2 flex flex-wrap gap-3">
-                      <Link href="/categories" className="px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold rounded-xl transition-all">
+                      <Link href="/categories" className="px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold rounded-xl transition-all">
                         Browse Education Categories
                       </Link>
-                      <Link href="/add-business" className="px-5 py-2.5 bg-cyan-500 hover:bg-cyan-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
+                      <Link href="/add-business" className="px-5 py-2.5 bg-brand-500 hover:bg-brand-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
                         List an Education Provider
                       </Link>
                     </div>
@@ -556,7 +556,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {/* Frequently Asked Questions (FAQ) */}
                   <div className="space-y-6 pt-6 border-t border-slate-200">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight flex items-center gap-2">
-                      <HelpCircle className="w-6 h-6 text-cyan-700" />
+                      <HelpCircle className="w-6 h-6 text-brand-700" />
                       <span>Frequently Asked Questions (FAQ)</span>
                     </h2>
 
@@ -574,12 +574,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div className="pt-8 border-t border-slate-200 space-y-4">
                     <h3 className="text-xl font-extrabold text-[#0F172A]">Explore PakListings Directory & Education Ecosystem</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-xs">
-                      <Link href="/blog/universities-in-pakistan" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Universities Guide</Link>
-                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Jobs in Pakistan</Link>
-                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">IT Jobs in Pakistan</Link>
-                      <Link href="/companies" className="p-3 bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-purple-200">Job Vacancies</Link>
-                      <Link href="/companies" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Hiring Companies</Link>
-                      <Link href="/businesses" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Professionals</Link>
+                      <Link href="/blog/universities-in-pakistan" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Universities Guide</Link>
+                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Jobs in Pakistan</Link>
+                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">IT Jobs in Pakistan</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Job Vacancies</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Hiring Companies</Link>
+                      <Link href="/businesses" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Professionals</Link>
                       <Link href="/search" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Search Directory</Link>
                       <Link href="/cities" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Cities Index</Link>
                       <Link href="/add-business" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Add Institute</Link>
@@ -590,7 +590,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : slug === 'universities-in-pakistan' ? (
                 <>
                   {/* Article Intro */}
-                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-violet-50 to-cyan-50/50 p-6 rounded-2xl border border-violet-100/80 shadow-xs">
+                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-brand-50 to-brand-50/50 p-6 rounded-2xl border border-brand-100/80 shadow-xs">
                     Choosing a university is one of the most important decisions a student can make. With universities, degree programs and campuses available across Pakistan, students often have many questions before applying: Which university should I choose? Which degree is right for me? Should I study at a public or private university? Which city offers better opportunities? What should I check before applying?
                   </p>
 
@@ -599,11 +599,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   </p>
 
                   <p>
-                    Pakistan has universities and degree-awarding institutions offering programs in fields ranging from computer science and engineering to medicine, business, law, education, social sciences and the arts. The <a href="https://www.hec.gov.pk/english/universities/Pages/default.aspx" target="_blank" rel="noopener noreferrer" className="text-cyan-700 font-bold underline">Higher Education Commission (HEC)</a> maintains information about recognized higher education institutions, making recognition and accreditation an important consideration when comparing universities.
+                    Pakistan has universities and degree-awarding institutions offering programs in fields ranging from computer science and engineering to medicine, business, law, education, social sciences and the arts. The <a href="https://www.hec.gov.pk/english/universities/Pages/default.aspx" target="_blank" rel="noopener noreferrer" className="text-brand-700 font-bold underline">Higher Education Commission (HEC)</a> maintains information about recognized higher education institutions, making recognition and accreditation an important consideration when comparing universities.
                   </p>
 
-                  <p className="p-4 bg-cyan-50 rounded-xl border border-cyan-200 text-sm font-semibold text-cyan-950">
-                    💡 <strong>Specialized Technology Degrees:</strong> Students interested in CS, IT, and Software Engineering can explore our dedicated guide to the <Link href="/blog/best-universities-computer-science-pakistan" className="text-cyan-800 font-extrabold underline">Best Universities for Computer Science in Pakistan</Link>. Planning for future employment? Check our guides to <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="text-cyan-800 font-extrabold underline">Jobs in Pakistan</Link> and <Link href="/blog/it-jobs-in-pakistan" className="text-cyan-800 font-extrabold underline">IT Jobs in Pakistan</Link>.
+                  <p className="p-4 bg-brand-50 rounded-xl border border-brand-200 text-sm font-semibold text-brand-950">
+                    💡 <strong>Specialized Technology Degrees:</strong> Students interested in CS, IT, and Software Engineering can explore our dedicated guide to the <Link href="/blog/best-universities-computer-science-pakistan" className="text-brand-800 font-extrabold underline">Best Universities for Computer Science in Pakistan</Link>. Planning for future employment? Check our guides to <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="text-brand-800 font-extrabold underline">Jobs in Pakistan</Link> and <Link href="/blog/it-jobs-in-pakistan" className="text-brand-800 font-extrabold underline">IT Jobs in Pakistan</Link>.
                   </p>
 
                   {/* Section 1: What Should Students Consider? */}
@@ -628,12 +628,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Public vs Private Universities in Pakistan
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Public-Sector Universities</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Public-Sector Universities</strong>
                         <p className="text-slate-700">Established under government frameworks. Main advantages include comparatively affordable tuition and government funding, though admission competition for merit seats is very high.</p>
                       </div>
-                      <div className="p-5 bg-purple-50/70 rounded-2xl border border-purple-100 space-y-2">
-                        <strong className="text-sm font-bold text-purple-900 block">Private-Sector Universities</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-900 block">Private-Sector Universities</strong>
                         <p className="text-slate-700">Offer undergraduate, graduate, and professional programs. Vary significantly in fees, campus facilities, and industry tie-ups. Higher fees do not automatically guarantee better academic quality—always verify program accreditation.</p>
                       </div>
                     </div>
@@ -673,27 +673,27 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Computer Science & IT</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Computer Science & IT</strong>
                         <p className="text-slate-600">Software development, AI, cybersecurity, cloud computing, data science, and web development.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Engineering</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Engineering</strong>
                         <p className="text-slate-600">Electrical, mechanical, civil, chemical, software, and mechatronics engineering.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Business & Management</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Business & Management</strong>
                         <p className="text-slate-600">BBA, MBA, Accounting & Finance, Marketing, Supply Chain, and HR.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Medicine & Health Sciences</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Medicine & Health Sciences</strong>
                         <p className="text-slate-600">MBBS, BDS, Pharmacy (Pharm-D), Nursing, DPT, and Allied Health Sciences.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Law & Social Sciences</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Law & Social Sciences</strong>
                         <p className="text-slate-600">LLB, International Relations, Psychology, Economics, and Mass Communication.</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
-                        <strong className="text-cyan-800 font-bold block text-sm">Education & Teaching</strong>
+                        <strong className="text-brand-800 font-bold block text-sm">Education & Teaching</strong>
                         <p className="text-slate-600">B.Ed, M.Ed, Educational Leadership, and Special Education.</p>
                       </div>
                     </div>
@@ -707,7 +707,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <p>
                       Admissions usually require intermediate certificates, entrance test scores, identification documents, and application forms. Always verify official admission deadlines and eligibility directly on the university website.
                     </p>
-                    <div className="p-4 bg-violet-50 rounded-xl border border-violet-200 text-xs text-violet-900 space-y-1">
+                    <div className="p-4 bg-brand-50 rounded-xl border border-brand-200 text-xs text-brand-900 space-y-1">
                       <strong className="block text-sm font-bold">Scholarship & Fee Advice:</strong>
                       <p>Calculate total costs including semester fees, transport, hostel, and books. Check for merit-based and need-based scholarships offered by universities and government programs like HEC financial aid.</p>
                     </div>
@@ -722,10 +722,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       PakListings lists educational institutions, universities, colleges, computer institutes, tuition academies, and skill development centers by city and category, where owners have added them.
                     </p>
                     <div className="pt-2 flex flex-wrap gap-3">
-                      <Link href="/categories" className="px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold rounded-xl transition-all">
+                      <Link href="/categories" className="px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold rounded-xl transition-all">
                         Browse Education Categories
                       </Link>
-                      <Link href="/add-business" className="px-5 py-2.5 bg-cyan-500 hover:bg-cyan-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
+                      <Link href="/add-business" className="px-5 py-2.5 bg-brand-500 hover:bg-brand-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
                         List an Educational Institute
                       </Link>
                     </div>
@@ -734,7 +734,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {/* Frequently Asked Questions (FAQ) */}
                   <div className="space-y-6 pt-6 border-t border-slate-200">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight flex items-center gap-2">
-                      <HelpCircle className="w-6 h-6 text-cyan-700" />
+                      <HelpCircle className="w-6 h-6 text-brand-700" />
                       <span>Frequently Asked Questions (FAQ)</span>
                     </h2>
 
@@ -752,11 +752,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div className="pt-8 border-t border-slate-200 space-y-4">
                     <h3 className="text-xl font-extrabold text-[#0F172A]">Explore PakListings Directory & Education Ecosystem</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-xs">
-                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Jobs in Pakistan</Link>
-                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">IT Jobs in Pakistan</Link>
-                      <Link href="/companies" className="p-3 bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-purple-200">Job Vacancies</Link>
-                      <Link href="/companies" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Hiring Companies</Link>
-                      <Link href="/businesses" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Professionals</Link>
+                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Jobs in Pakistan</Link>
+                      <Link href="/blog/it-jobs-in-pakistan" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">IT Jobs in Pakistan</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Job Vacancies</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Hiring Companies</Link>
+                      <Link href="/businesses" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Professionals</Link>
                       <Link href="/search" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Search Directory</Link>
                       <Link href="/cities" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Cities Index</Link>
                       <Link href="/add-business" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Add Institute</Link>
@@ -768,7 +768,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : slug === 'it-jobs-in-pakistan' ? (
                 <>
                   {/* Article Intro */}
-                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-cyan-50 to-cyan-50/50 p-6 rounded-2xl border border-cyan-100/80 shadow-xs">
+                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-gradient-to-r from-brand-50 to-brand-50/50 p-6 rounded-2xl border border-brand-100/80 shadow-xs">
                     Information technology has become one of the most important career fields for students, graduates and experienced professionals in Pakistan. Software development, web development, artificial intelligence, cybersecurity, cloud computing, data analysis, digital marketing and IT support are among the many areas where people can build technology careers.
                   </p>
 
@@ -780,8 +780,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     This guide explains how to find <strong>IT jobs in Pakistan</strong>, which technology careers are available, what skills employers look for, how fresh graduates can enter the industry, where to search for opportunities and how professionals can make themselves easier for companies to discover.
                   </p>
 
-                  <p className="p-4 bg-cyan-50 rounded-xl border border-cyan-100 text-sm font-medium text-cyan-950">
-                    💡 If you are also exploring employment opportunities outside technology, see our broader guide to <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="text-cyan-800 font-bold underline">Jobs in Pakistan</Link>, which covers government, private, graduate, remote and other career opportunities.
+                  <p className="p-4 bg-brand-50 rounded-xl border border-brand-100 text-sm font-medium text-brand-950">
+                    💡 If you are also exploring employment opportunities outside technology, see our broader guide to <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="text-brand-800 font-bold underline">Jobs in Pakistan</Link>, which covers government, private, graduate, remote and other career opportunities.
                   </p>
 
                   {/* Section 1: What Types of IT Jobs Are Available in Pakistan? */}
@@ -807,7 +807,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight">
                       IT Jobs in Pakistan for Fresh Graduates
                     </h2>
-                    <p className="text-base font-semibold text-slate-800 italic bg-violet-50/70 p-4 rounded-xl border border-violet-200">
+                    <p className="text-base font-semibold text-slate-800 italic bg-brand-50/70 p-4 rounded-xl border border-brand-200">
                       &quot;How can I get an IT job without professional experience?&quot;
                     </p>
                     <p>
@@ -826,7 +826,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </p>
                     <div className="flex flex-wrap gap-2 text-xs font-semibold">
                       {['Junior Software Developer', 'Junior Web Developer', 'Graduate Software Engineer', 'Trainee Software Engineer', 'Software Development Intern', 'IT Intern', 'Junior QA Engineer', 'Technical Support Associate', 'Junior Data Analyst', 'IT Support Officer'].map(t => (
-                        <span key={t} className="px-2.5 py-1 bg-cyan-100 text-cyan-950 rounded-lg">{t}</span>
+                        <span key={t} className="px-2.5 py-1 bg-brand-100 text-brand-950 rounded-lg">{t}</span>
                       ))}
                     </div>
                   </div>
@@ -840,7 +840,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Software developers create and maintain applications, websites, systems and digital products. Popular technologies include JavaScript, TypeScript, Python, Java, C#, PHP, SQL, React, Next.js, Node.js, .NET, Laravel, and Django.
                     </p>
                     <div className="space-y-3 bg-slate-50 p-6 rounded-2xl border border-slate-200">
-                      <h3 className="text-lg font-bold text-cyan-800">Front-End vs Back-End vs Full-Stack</h3>
+                      <h3 className="text-lg font-bold text-brand-800">Front-End vs Back-End vs Full-Stack</h3>
                       <ul className="space-y-2 text-xs text-slate-700">
                         <li>• <strong>Front-end:</strong> HTML, CSS, JavaScript, React, Next.js, Vue, Angular</li>
                         <li>• <strong>Back-end:</strong> Node.js, Python, PHP, Java, .NET, SQL, PostgreSQL, MongoDB</li>
@@ -858,16 +858,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       AI, Cybersecurity & Digital Marketing Careers
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                      <div className="p-5 bg-purple-50/70 rounded-2xl border border-purple-100 space-y-2">
-                        <strong className="text-sm font-bold text-purple-900 block">AI & Data Science</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-900 block">AI & Data Science</strong>
                         <p className="text-slate-700">Roles include ML Engineer, Data Analyst, Data Scientist, and AI Automation Developer. Key skills: Python, Statistics, Algorithms, SQL, and Model Evaluation.</p>
                       </div>
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Cybersecurity</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Cybersecurity</strong>
                         <p className="text-slate-700">Roles include Security Analyst, Penetration Tester, and Network Security Specialist. Key skills: Linux, Networking, Web Security, and Incident Response.</p>
                       </div>
-                      <div className="p-5 bg-cyan-50/70 rounded-2xl border border-cyan-100 space-y-2">
-                        <strong className="text-sm font-bold text-cyan-950 block">Digital Marketing & SEO</strong>
+                      <div className="p-5 bg-brand-50/70 rounded-2xl border border-brand-100 space-y-2">
+                        <strong className="text-sm font-bold text-brand-950 block">Digital Marketing & SEO</strong>
                         <p className="text-slate-700">Roles include SEO Specialist, Digital Marketer, and Content Strategist. Key skills: Search Engine Optimization, Analytics, Search Console, and Keyword Strategy.</p>
                       </div>
                     </div>
@@ -881,7 +881,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     <p>
                       Remote work allows Pakistani professionals to work with international employers or companies outside their home city. Roles include software engineering, UI/UX design, QA, SEO, and tech support.
                     </p>
-                    <div className="p-4 bg-violet-50 rounded-xl border border-violet-200 text-xs text-violet-900 space-y-1">
+                    <div className="p-4 bg-brand-50 rounded-xl border border-brand-200 text-xs text-brand-900 space-y-1">
                       <strong className="block text-sm font-bold">Evaluating IT Internships:</strong>
                       <p>Before accepting an internship, ask: Will I work on real projects? Will someone mentor me? Will I learn industry tools like Git and Jira? A high-quality internship provides verifiable portfolio experience.</p>
                     </div>
@@ -917,10 +917,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Instead of relying solely on cold job applications, build a professional listing on PakListings. Show your technical skills, GitHub repositories, portfolio links, and education to hiring managers across Pakistan.
                     </p>
                     <div className="pt-2 flex flex-wrap gap-3">
-                      <Link href="/add-business" className="px-5 py-2.5 bg-cyan-500 hover:bg-cyan-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
+                      <Link href="/add-business" className="px-5 py-2.5 bg-brand-500 hover:bg-brand-700 text-white text-xs font-bold rounded-xl shadow-md transition-all">
                         Create a Developer / IT Profile
                       </Link>
-                      <Link href="/companies" className="px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white text-xs font-bold rounded-xl transition-all">
+                      <Link href="/companies" className="px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold rounded-xl transition-all">
                         Browse Open IT Jobs
                       </Link>
                       <Link href="/companies" className="px-5 py-2.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold rounded-xl transition-all">
@@ -932,7 +932,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {/* Frequently Asked Questions (FAQ) */}
                   <div className="space-y-6 pt-6 border-t border-slate-200">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight flex items-center gap-2">
-                      <HelpCircle className="w-6 h-6 text-cyan-700" />
+                      <HelpCircle className="w-6 h-6 text-brand-700" />
                       <span>Frequently Asked Questions (FAQ)</span>
                     </h2>
 
@@ -950,11 +950,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div className="pt-8 border-t border-slate-200 space-y-4">
                     <h3 className="text-xl font-extrabold text-[#0F172A]">Explore PakListings Directory & Tech Jobs Ecosystem</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-xs">
-                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Jobs in Pakistan Guide</Link>
-                      <Link href="/companies" className="p-3 bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-purple-200">Companies Directory</Link>
-                      <Link href="/post-job" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Post a Job Opening</Link>
-                      <Link href="/companies" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Hiring Companies</Link>
-                      <Link href="/businesses" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Businesses Directory</Link>
+                      <Link href="/blog/how-to-find-jobs-in-pakistan-2026" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Jobs in Pakistan Guide</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Companies Directory</Link>
+                      <Link href="/post-job" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Post a Job Opening</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Hiring Companies</Link>
+                      <Link href="/businesses" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Businesses Directory</Link>
                       <Link href="/search" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Search Directory</Link>
                       <Link href="/cities" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Cities Index</Link>
                       <Link href="/add-business" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Add Business</Link>
@@ -966,7 +966,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               ) : slug === 'top-business-directory-websites-pakistan' ? (
                 <>
                   {/* Article Intro */}
-                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-cyan-50/50 p-6 rounded-2xl border border-cyan-100">
+                  <p className="text-lg font-medium text-slate-800 leading-relaxed bg-brand-50/50 p-6 rounded-2xl border border-brand-100">
                     Finding trustworthy businesses online has become more important than ever. Whether you are looking for a nearby restaurant, hospital, software company, real estate agency, electrician, plumber, freelancer, or any other service, a reliable business directory can save time and help you make informed decisions.
                   </p>
 
@@ -1016,7 +1016,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       For customers, they make it easier to discover trusted local services. For businesses, they improve online visibility and help generate qualified leads.
                     </p>
                     <p className="font-bold text-[#0F172A]">Some of the biggest advantages include:</p>
-                    <ul className="space-y-2 text-sm text-slate-700 pl-4 border-l-4 border-cyan-700">
+                    <ul className="space-y-2 text-sm text-slate-700 pl-4 border-l-4 border-brand-700">
                       <li>• Better local search visibility on Google and search engines</li>
                       <li>• Increased website traffic and direct phone inquiries</li>
                       <li>• More customer inquiries via WhatsApp and call buttons</li>
@@ -1036,35 +1036,35 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                     </h2>
                     
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-cyan-800">Improve Local SEO</h3>
+                      <h3 className="text-xl font-bold text-brand-800">Improve Local SEO</h3>
                       <p>
                         Business directories help search engines verify business information, making it easier for customers to find businesses in local search results. Consistent business information (NAP: Name, Address, Phone) across multiple platforms improves search engine trust.
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-cyan-800">Reach More Customers</h3>
+                      <h3 className="text-xl font-bold text-brand-800">Reach More Customers</h3>
                       <p>
                         People search online before purchasing products or hiring services. A business directory increases the chances of being discovered by new customers actively searching in your city.
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-cyan-800">Build Trust</h3>
+                      <h3 className="text-xl font-bold text-brand-800">Build Trust</h3>
                       <p>
                         Detailed business profiles with contact information, descriptions, photos, and customer reviews create confidence among potential customers.
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-cyan-800">Generate Quality Leads</h3>
+                      <h3 className="text-xl font-bold text-brand-800">Generate Quality Leads</h3>
                       <p>
                         Visitors searching a business directory already have buying intent. This means businesses receive highly targeted traffic that is more likely to convert into paying customers.
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <h3 className="text-xl font-bold text-cyan-800">Increase Brand Visibility</h3>
+                      <h3 className="text-xl font-bold text-brand-800">Increase Brand Visibility</h3>
                       <p>
                         Every business profile acts as an additional online presence that can appear in Google Search and AI-powered search engines like ChatGPT, Gemini, and Perplexity.
                       </p>
@@ -1132,7 +1132,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       Why Business Listings Matter for SEO
                     </h2>
                     <p>Business listings provide valuable signals to search engines. Key benefits include:</p>
-                    <ul className="space-y-2 text-sm text-slate-700 pl-4 border-l-4 border-cyan-500">
+                    <ul className="space-y-2 text-sm text-slate-700 pl-4 border-l-4 border-brand-500">
                       <li>• More indexed pages for brand terms</li>
                       <li>• Improved topical relevance in local niches</li>
                       <li>• Stronger entity recognition by search engines</li>
@@ -1188,7 +1188,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   {/* Frequently Asked Questions (FAQ) */}
                   <div className="space-y-6 pt-6 border-t border-slate-200">
                     <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A] tracking-tight flex items-center gap-2">
-                      <HelpCircle className="w-6 h-6 text-cyan-700" />
+                      <HelpCircle className="w-6 h-6 text-brand-700" />
                       <span>Frequently Asked Questions (FAQ)</span>
                     </h2>
 
@@ -1206,11 +1206,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div className="pt-8 border-t border-slate-200 space-y-4">
                     <h3 className="text-xl font-extrabold text-[#0F172A]">Explore PakListings Directory</h3>
                     <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 text-xs">
-                      <Link href="/categories" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Business Categories</Link>
-                      <Link href="/search" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Browse Businesses</Link>
-                      <Link href="/add-business" className="p-3 bg-violet-50 text-violet-700 hover:bg-violet-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-violet-200">Add Your Business</Link>
-                      <Link href="/businesses" className="p-3 bg-cyan-50 text-cyan-800 hover:bg-cyan-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-cyan-200">Professional Directory</Link>
-                      <Link href="/companies" className="p-3 bg-purple-50 text-purple-700 hover:bg-purple-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-purple-200">Hiring Companies</Link>
+                      <Link href="/categories" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Business Categories</Link>
+                      <Link href="/search" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Browse Businesses</Link>
+                      <Link href="/add-business" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Add Your Business</Link>
+                      <Link href="/businesses" className="p-3 bg-brand-50 text-brand-800 hover:bg-brand-700 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Professional Directory</Link>
+                      <Link href="/companies" className="p-3 bg-brand-50 text-brand-700 hover:bg-brand-600 hover:text-white rounded-xl font-bold transition-colors text-center border border-brand-200">Hiring Companies</Link>
                       <Link href="/cities" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">City Directory</Link>
                       <Link href="/blog" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Latest Blogs</Link>
                       <Link href="/contact" className="p-3 bg-slate-100 text-slate-700 hover:bg-slate-800 hover:text-white rounded-xl font-bold transition-colors text-center border border-slate-200">Contact Us</Link>
@@ -1229,7 +1229,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       const relatedPost = BLOG_POSTS[relatedSlug]
                       if (!relatedPost) return null
                       return (
-                        <Link key={relatedSlug} href={`/blog/${relatedSlug}`} className="p-4 rounded-xl bg-cyan-50 border border-cyan-100 text-cyan-900 font-bold hover:bg-cyan-100">
+                        <Link key={relatedSlug} href={`/blog/${relatedSlug}`} className="p-4 rounded-xl bg-brand-50 border border-brand-100 text-brand-900 font-bold hover:bg-brand-100">
                           {relatedPost.title}
                         </Link>
                       )
@@ -1247,23 +1247,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 This guide is published by the <strong className="text-slate-900">PakListings Editorial Team</strong>,
                 the content team behind PakListings — the Pakistan business directory founded by{' '}
                 <strong className="text-slate-900">Muhammad Imran</strong> of{' '}
-                <a href="https://www.imrandigitals.com" target="_blank" rel="noopener noreferrer" className="text-cyan-800 font-semibold hover:underline">Imran Digitals</a>.
+                <a href="https://www.imrandigitals.com" target="_blank" rel="noopener noreferrer" className="text-brand-800 font-semibold hover:underline">Imran Digitals</a>.
                 We write practical guides for Pakistani customers and business owners, and we update them
                 when the directory changes. Read more{' '}
-                <Link href="/about" className="text-cyan-800 font-semibold hover:underline">about PakListings</Link>,
+                <Link href="/about" className="text-brand-800 font-semibold hover:underline">about PakListings</Link>,
                 our{' '}
-                <Link href="/editorial-policy" className="text-cyan-800 font-semibold hover:underline">editorial policy</Link>{' '}
+                <Link href="/editorial-policy" className="text-brand-800 font-semibold hover:underline">editorial policy</Link>{' '}
                 and how{' '}
-                <Link href="/verification-policy" className="text-cyan-800 font-semibold hover:underline">listing verification</Link>{' '}
+                <Link href="/verification-policy" className="text-brand-800 font-semibold hover:underline">listing verification</Link>{' '}
                 works. Spotted something out of date?{' '}
-                <Link href="/contact" className="text-cyan-800 font-semibold hover:underline">Tell us</Link> and we will check it.
+                <Link href="/contact" className="text-brand-800 font-semibold hover:underline">Tell us</Link> and we will check it.
               </p>
               <p className="text-sm text-slate-600 leading-relaxed">
                 Run a business this guide mentions?{' '}
-                <Link href="/add-business" className="text-cyan-800 font-semibold hover:underline">Add it to PakListings</Link>{' '}
+                <Link href="/add-business" className="text-brand-800 font-semibold hover:underline">Add it to PakListings</Link>{' '}
                 — or browse{' '}
-                <Link href="/businesses" className="text-cyan-800 font-semibold hover:underline">listed businesses</Link> and{' '}
-                <Link href="/companies" className="text-cyan-800 font-semibold hover:underline">companies</Link>.
+                <Link href="/businesses" className="text-brand-800 font-semibold hover:underline">listed businesses</Link> and{' '}
+                <Link href="/companies" className="text-brand-800 font-semibold hover:underline">companies</Link>.
               </p>
             </aside>
           </div>

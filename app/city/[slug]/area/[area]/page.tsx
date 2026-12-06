@@ -131,18 +131,18 @@ export default async function AreaPage(props: {
         {/* Hero */}
         <section className="bg-slate-900 text-white py-14 px-4 sm:px-6 lg:px-8">
           <div className="max-w-5xl mx-auto space-y-4">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-bold border border-cyan-500/30">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold border border-brand-500/30">
               <MapPin className="w-3.5 h-3.5" />
               {area}, {city}{info ? `, ${info.province}` : ''}, Pakistan
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
-              Businesses in <span className="text-cyan-400">{area}, {city}</span>
+              Businesses in <span className="text-brand-400">{area}, {city}</span>
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
               Browse approved businesses located in {area}, {city} — compare options, check contact details and call or WhatsApp providers directly.
             </p>
             <p className="text-xs text-slate-400">
-              <Link href={`/city/${slug}`} className="hover:text-cyan-300 font-semibold">
+              <Link href={`/city/${slug}`} className="hover:text-brand-300 font-semibold">
                 See all businesses and categories in {city}
               </Link>
             </p>
@@ -160,10 +160,10 @@ export default async function AreaPage(props: {
                 <Link
                   key={cat.id}
                   href={`/city/${slug}/${cat.id}`}
-                  className="bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-cyan-500 hover:shadow-md transition-all group"
+                  className="bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition-all group"
                 >
-                  <Building2 className="w-6 h-6 text-cyan-700 mb-2" />
-                  <h3 className="font-bold text-slate-900 text-sm group-hover:text-cyan-700">{cat.name} in {city}</h3>
+                  <Building2 className="w-6 h-6 text-brand-700 mb-2" />
+                  <h3 className="font-bold text-slate-900 text-sm group-hover:text-brand-700">{cat.name} in {city}</h3>
                   <p className="text-[11px] text-slate-500 mt-1 line-clamp-2">{cat.desc}</p>
                 </Link>
               ))}
@@ -189,7 +189,7 @@ export default async function AreaPage(props: {
               <Link
                 href="/add-business"
                 prefetch={false}
-                className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
               >
                 Add Your Business <ArrowRight className="w-4 h-4" />
               </Link>
@@ -202,19 +202,19 @@ export default async function AreaPage(props: {
                     <h3 className="font-extrabold text-slate-900 leading-snug">{biz.name}</h3>
                     <span className="flex shrink-0 items-center gap-1.5">
                       {biz.featured && <FeaturedBadge />}
-                      <span className="px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                      <span className="px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                         {biz.category}
                       </span>
                     </span>
                   </div>
                   {biz.city && (
                     <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                      <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {biz.city}
+                      <MapPin className="w-3.5 h-3.5 text-brand-700" /> {biz.city}
                     </p>
                   )}
                   {biz.phone && (
                     <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                      <Phone className="w-3.5 h-3.5 text-cyan-700" /> {biz.phone}
+                      <Phone className="w-3.5 h-3.5 text-brand-700" /> {biz.phone}
                     </p>
                   )}
                   {biz.description && (
@@ -223,7 +223,7 @@ export default async function AreaPage(props: {
                   <Link
                     href={`/business/${biz.slug}`}
                     prefetch={false}
-                    className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800"
+                    className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800"
                   >
                     View Business <ArrowRight className="w-4 h-4" />
                   </Link>

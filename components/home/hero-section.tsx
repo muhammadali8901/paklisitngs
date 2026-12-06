@@ -8,14 +8,14 @@ export default function HeroSection() {
       aria-labelledby="hero-heading"
     >
       {/* Decorative circles */}
-      <div aria-hidden="true" className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-cyan-600/15 blur-2xl" />
-      <div aria-hidden="true" className="absolute -bottom-32 -left-32 w-[32rem] h-[32rem] rounded-full bg-violet-600/10 blur-3xl" />
+      <div aria-hidden="true" className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-600/15 blur-2xl" />
+      <div aria-hidden="true" className="absolute -bottom-32 -left-32 w-[32rem] h-[32rem] rounded-full bg-brand-600/10 blur-3xl" />
 
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <p className="inline-flex items-center gap-2 text-violet-400 font-semibold text-sm mb-2 tracking-wide uppercase">
-          <span className="w-4 h-px bg-violet-400" />
+        <p className="inline-flex items-center gap-2 text-brand-400 font-semibold text-sm mb-2 tracking-wide uppercase">
+          <span className="w-4 h-px bg-brand-400" />
           Pakistan&apos;s Business Directory
-          <span className="w-4 h-px bg-violet-400" />
+          <span className="w-4 h-px bg-brand-400" />
         </p>
 
         <h1
@@ -24,7 +24,7 @@ export default function HeroSection() {
         >
           Pakistan Business Directory – Submit Your Business
         </h1>
-        <p className="text-cyan-300 font-semibold text-sm sm:text-base mb-6 tracking-wide uppercase">
+        <p className="text-brand-300 font-semibold text-sm sm:text-base mb-6 tracking-wide uppercase">
           Register your company profile and connect with customers nationwide.
         </p>
 
@@ -36,7 +36,7 @@ export default function HeroSection() {
           <Link
             id="hero-list-business-btn"
             href="/add-business" prefetch={false}
-            className="bg-cyan-700 hover:bg-cyan-800 text-white font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-xl transition-all duration-200 text-sm sm:text-base shadow-lg shadow-cyan-700/30 hover:shadow-xl hover:shadow-cyan-700/40 transform hover:-translate-y-0.5 cursor-pointer text-center"
+            className="bg-brand-700 hover:bg-brand-800 text-white font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-xl transition-all duration-200 text-sm sm:text-base shadow-lg shadow-brand-700/30 hover:shadow-xl hover:shadow-brand-700/40 transform hover:-translate-y-0.5 cursor-pointer text-center"
           >
             List Your Business from PKR 99
           </Link>

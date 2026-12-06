@@ -31,8 +31,8 @@ export default function VerificationPolicyPage() {
 
           <div className="space-y-6 text-sm text-slate-600 leading-relaxed">
             {/* Core Disclaimer Box */}
-            <div className="bg-cyan-50 border border-cyan-200 rounded-2xl p-5 text-cyan-950 font-medium space-y-1">
-              <strong className="block text-cyan-950 font-bold">Important Verification Notice:</strong>
+            <div className="bg-brand-50 border border-brand-200 rounded-2xl p-5 text-brand-950 font-medium space-y-1">
+              <strong className="block text-brand-950 font-bold">Important Verification Notice:</strong>
               <p>
                 When the Verified Badge launches, PakListings verification will indicate that the listing or profile completed PakListings&apos;s verification process. Verification does not independently guarantee every claim made by the business or individual.
               </p>

@@ -50,7 +50,7 @@ export default async function BusinessAzPage() {
 
       <section className="bg-[#0F172A] text-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-bold border border-cyan-500/30">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold border border-brand-500/30">
             <Building2 className="w-3.5 h-3.5" />
             <span>A–Z Business Index</span>
           </span>
@@ -69,7 +69,7 @@ export default async function BusinessAzPage() {
               <a
                 key={letter}
                 href={`#letter-${letter === '#' ? 'other' : letter}`}
-                className="w-9 h-9 flex items-center justify-center bg-white border border-slate-200 rounded-xl hover:border-cyan-500 text-sm font-bold text-slate-900"
+                className="w-9 h-9 flex items-center justify-center bg-white border border-slate-200 rounded-xl hover:border-brand-500 text-sm font-bold text-slate-900"
               >
                 {letter}
               </a>
@@ -97,25 +97,25 @@ export default async function BusinessAzPage() {
                       <h3 className="font-extrabold text-slate-900 leading-snug">{biz.name}</h3>
                       <span className="flex shrink-0 items-center gap-1.5">
                         {biz.featured && <FeaturedBadge />}
-                        <span className="px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                        <span className="px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                           {biz.category}
                         </span>
                       </span>
                     </div>
                     {biz.city && (
                       <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                        <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {biz.city}
+                        <MapPin className="w-3.5 h-3.5 text-brand-700" /> {biz.city}
                       </p>
                     )}
                     {biz.phone && (
                       <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                        <Phone className="w-3.5 h-3.5 text-cyan-700" /> {biz.phone}
+                        <Phone className="w-3.5 h-3.5 text-brand-700" /> {biz.phone}
                       </p>
                     )}
                     <Link
                       href={`/business/${biz.slug}`}
                       prefetch={false}
-                      className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800"
+                      className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800"
                     >
                       View Business <ArrowRight className="w-4 h-4" />
                     </Link>
@@ -127,7 +127,7 @@ export default async function BusinessAzPage() {
         })}
 
         <p className="text-center text-sm text-slate-500">
-          <Link href="/businesses" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">
+          <Link href="/businesses" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">
             Back to all businesses
           </Link>
         </p>

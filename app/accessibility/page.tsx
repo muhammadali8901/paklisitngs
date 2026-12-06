@@ -37,7 +37,7 @@ export default function AccessibilityPage() {
 
             <h2 className="text-xl font-bold text-slate-900 pt-4">2. Feedback & Support</h2>
             <p>
-              We welcome your feedback on the accessibility of PakListings. If you encounter accessibility barriers, please notify us at <a href="mailto:admin@paklistings.com" className="text-cyan-700 underline">admin@paklistings.com</a>.
+              We welcome your feedback on the accessibility of PakListings. If you encounter accessibility barriers, please notify us at <a href="mailto:admin@paklistings.com" className="text-brand-700 underline">admin@paklistings.com</a>.
             </p>
           </div>
         </div>

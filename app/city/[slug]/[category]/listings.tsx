@@ -31,7 +31,7 @@ export default function CityCategoryListings({
         <Link
           href="/add-business"
           prefetch={false}
-          className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
         >
           Add Your Business — PKR 99 <ArrowRight className="w-4 h-4" />
         </Link>
@@ -46,18 +46,18 @@ export default function CityCategoryListings({
           key={business.id}
           href={`/business/${business.slug}`}
           prefetch={false}
-          className="bg-white rounded-3xl border border-slate-200 p-6 space-y-3 hover:border-cyan-500 hover:shadow-md transition-all group"
+          className="bg-white rounded-3xl border border-slate-200 p-6 space-y-3 hover:border-brand-500 hover:shadow-md transition-all group"
         >
           <span className="flex flex-wrap items-center gap-1.5">
-            <span className="inline-block px-3 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+            <span className="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
               {business.category}
             </span>
             {business.featured && <FeaturedBadge />}
           </span>
-          <h3 className="font-extrabold text-slate-900 text-lg group-hover:text-cyan-800">{business.name}</h3>
+          <h3 className="font-extrabold text-slate-900 text-lg group-hover:text-brand-800">{business.name}</h3>
           {business.city && (
             <p className="flex items-center gap-1.5 text-xs font-semibold text-slate-500">
-              <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {business.city}
+              <MapPin className="w-3.5 h-3.5 text-brand-700" /> {business.city}
             </p>
           )}
           {business.description && (
@@ -65,7 +65,7 @@ export default function CityCategoryListings({
           )}
           {business.phone && (
             <p className="flex items-center gap-1.5 text-xs font-bold text-slate-700 pt-1">
-              <Phone className="w-3.5 h-3.5 text-cyan-700" /> {business.phone}
+              <Phone className="w-3.5 h-3.5 text-brand-700" /> {business.phone}
             </p>
           )}
         </Link>

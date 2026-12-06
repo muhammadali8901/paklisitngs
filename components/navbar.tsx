@@ -44,7 +44,7 @@ export default function Navbar() {
                   href={link.href}
                   className={`text-sm font-semibold transition-all duration-200 flex items-center gap-1.5 px-3 py-2 rounded-lg ${
                     isActive
-                      ? 'text-cyan-400 bg-zinc-850/80'
+                      ? 'text-brand-400 bg-zinc-850/80'
                       : 'text-zinc-300 hover:text-white hover:bg-zinc-800/40'
                   }`}
                 >
@@ -73,13 +73,13 @@ export default function Navbar() {
               className="px-3.5 py-2 rounded-xl text-zinc-300 hover:text-white hover:bg-zinc-800/70 transition-colors flex items-center gap-1.5 text-sm font-medium"
               title="Business & Profile Dashboard"
             >
-              <Building2 className="w-4 h-4 text-cyan-400" />
+              <Building2 className="w-4 h-4 text-brand-400" />
               <span>Dashboard</span>
             </Link>
 
             <Link
               href="/register" prefetch={false}
-              className="px-4 py-2.5 rounded-xl bg-cyan-700 hover:bg-cyan-800 text-white text-sm font-bold shadow-md shadow-cyan-700/25 transition-all duration-200 inline-flex items-center gap-2"
+              className="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-sm font-bold shadow-md shadow-brand-700/25 transition-all duration-200 inline-flex items-center gap-2"
             >
               <Plus className="w-4 h-4" />
               <span>Get Started</span>
@@ -118,12 +118,12 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
                 className={`text-sm font-semibold py-3 px-4 rounded-xl transition-colors flex items-center justify-between ${
                   isActive
-                    ? 'bg-zinc-800 text-cyan-400'
+                    ? 'bg-zinc-800 text-brand-400'
                     : 'text-zinc-300 hover:bg-zinc-800 hover:text-white'
                 }`}
               >
                 <div className="flex items-center gap-3">
-                  {link.icon && <link.icon className="w-4 h-4 text-cyan-400" />}
+                  {link.icon && <link.icon className="w-4 h-4 text-brand-400" />}
                   <span>{link.label}</span>
                 </div>
               </Link>
@@ -135,7 +135,7 @@ export default function Navbar() {
             onClick={() => setOpen(false)}
             className="text-sm font-semibold py-3 px-4 rounded-xl text-zinc-300 hover:bg-zinc-800 flex items-center gap-3"
           >
-            <Search className="w-4 h-4 text-cyan-400" />
+            <Search className="w-4 h-4 text-brand-400" />
             <span>Search</span>
           </Link>
           <div className="pt-3 border-t border-zinc-800 flex flex-col gap-2">
@@ -144,7 +144,7 @@ export default function Navbar() {
               onClick={() => setOpen(false)}
               className="text-sm font-semibold py-3 px-4 rounded-xl text-zinc-300 hover:bg-zinc-800 flex items-center gap-3"
             >
-              <Building2 className="w-4 h-4 text-cyan-400" />
+              <Building2 className="w-4 h-4 text-brand-400" />
               <span>Business Dashboard</span>
             </Link>
 
@@ -152,7 +152,7 @@ export default function Navbar() {
             <Link
               href="/register" prefetch={false}
               onClick={() => setOpen(false)}
-              className="mt-2 px-4 py-3 rounded-xl bg-cyan-700 text-white text-sm font-bold text-center shadow-md shadow-cyan-700/30 flex items-center justify-center gap-2"
+              className="mt-2 px-4 py-3 rounded-xl bg-brand-700 text-white text-sm font-bold text-center shadow-md shadow-brand-700/30 flex items-center justify-center gap-2"
             >
               <Plus className="w-4 h-4" />
               <span>Get Started</span>

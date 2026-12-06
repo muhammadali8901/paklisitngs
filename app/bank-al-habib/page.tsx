@@ -238,7 +238,7 @@ export default function BankAlHabibPage() {
         {/* HERO SECTION */}
         <section className="bg-gradient-to-b from-[#0F172A] via-[#1E293B] to-[#0F172A] text-white py-16 sm:py-20 border-b border-slate-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <p className="text-xs sm:text-sm font-bold tracking-widest uppercase text-emerald-400 mb-3">
+            <p className="text-xs sm:text-sm font-bold tracking-widest uppercase text-brand-400 mb-3">
               Complaints, Escalation &amp; 24/7 Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
@@ -252,7 +252,7 @@ export default function BankAlHabibPage() {
             <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
                 href="tel:+9221111014014"
-                className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#059669] hover:bg-[#047857] text-white font-bold rounded-xl transition-colors shadow-md text-sm sm:text-base"
+                className="inline-flex items-center gap-2 px-6 py-3.5 bg-[#D32323] hover:bg-[#A91D1D] text-white font-bold rounded-xl transition-colors shadow-md text-sm sm:text-base"
               >
                 <Phone className="w-5 h-5" />
                 Call 111-014-014 (24/7)
@@ -273,7 +273,7 @@ export default function BankAlHabibPage() {
         </section>
 
         {/* COMPLAINTS & ESCALATION */}
-        <section className="py-16 bg-white border-b border-[#D1FAE5]">
+        <section className="py-16 bg-white border-b border-[#FEE2E2]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-extrabold text-[#0F172A]">
@@ -286,8 +286,8 @@ export default function BankAlHabibPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {/* Complaint email */}
-              <div className="bg-[#F4F7FC] border border-[#D1FAE5] rounded-2xl p-8 shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-emerald-50 text-[#059669] flex items-center justify-center mb-4">
+              <div className="bg-[#F4F7FC] border border-[#FEE2E2] rounded-2xl p-8 shadow-sm">
+                <div className="w-12 h-12 rounded-xl bg-brand-50 text-[#D32323] flex items-center justify-center mb-4">
                   <Mail className="w-6 h-6" />
                 </div>
                 <h3 className="font-bold text-[#0F172A] text-lg">
@@ -296,7 +296,7 @@ export default function BankAlHabibPage() {
                 <p className="mt-2 text-xs sm:text-sm text-[#475569] leading-relaxed">
                   <a
                     href="mailto:complaint@bankalhabib.com"
-                    className="text-[#059669] font-bold hover:underline"
+                    className="text-[#D32323] font-bold hover:underline"
                   >
                     complaint@bankalhabib.com
                   </a>
@@ -305,12 +305,12 @@ export default function BankAlHabibPage() {
                   For complaints. General enquiries go to{' '}
                   <a
                     href="mailto:info@bankalhabib.com"
-                    className="text-[#059669] font-bold hover:underline"
+                    className="text-[#D32323] font-bold hover:underline"
                   >
                     info@bankalhabib.com
                   </a>
                   . You can also call the 24/7 helpline{' '}
-                  <a href="tel:+9221111014014" className="text-[#059669] font-bold hover:underline">
+                  <a href="tel:+9221111014014" className="text-[#D32323] font-bold hover:underline">
                     111-014-014
                   </a>
                   .
@@ -318,8 +318,8 @@ export default function BankAlHabibPage() {
               </div>
 
               {/* Complaint Unit */}
-              <div className="bg-[#F4F7FC] border border-[#D1FAE5] rounded-2xl p-8 shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-emerald-50 text-[#059669] flex items-center justify-center mb-4">
+              <div className="bg-[#F4F7FC] border border-[#FEE2E2] rounded-2xl p-8 shadow-sm">
+                <div className="w-12 h-12 rounded-xl bg-brand-50 text-[#D32323] flex items-center justify-center mb-4">
                   <MapPin className="w-6 h-6" />
                 </div>
                 <h3 className="font-bold text-[#0F172A] text-lg">
@@ -331,7 +331,7 @@ export default function BankAlHabibPage() {
                 </p>
                 <p className="mt-2 text-xs text-[#64748B] leading-relaxed">
                   Telephone{' '}
-                  <a href="tel:+922135243570" className="text-[#059669] font-bold hover:underline">
+                  <a href="tel:+922135243570" className="text-[#D32323] font-bold hover:underline">
                     (021) 35243570-71
                   </a>
                   .
@@ -339,8 +339,8 @@ export default function BankAlHabibPage() {
               </div>
 
               {/* SBP Sunwai */}
-              <div className="bg-[#F4F7FC] border border-[#D1FAE5] rounded-2xl p-8 shadow-sm">
-                <div className="w-12 h-12 rounded-xl bg-emerald-50 text-[#059669] flex items-center justify-center mb-4">
+              <div className="bg-[#F4F7FC] border border-[#FEE2E2] rounded-2xl p-8 shadow-sm">
+                <div className="w-12 h-12 rounded-xl bg-brand-50 text-[#D32323] flex items-center justify-center mb-4">
                   <Scale className="w-6 h-6" />
                 </div>
                 <h3 className="font-bold text-[#0F172A] text-lg">
@@ -356,7 +356,7 @@ export default function BankAlHabibPage() {
                     href="https://sunwai.sbp.org.pk"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#059669] font-bold hover:underline"
+                    className="text-[#D32323] font-bold hover:underline"
                   >
                     sunwai.sbp.org.pk
                   </a>{' '}
@@ -368,7 +368,7 @@ export default function BankAlHabibPage() {
         </section>
 
         {/* ALL HELPLINES TABLE */}
-        <section className="py-16 bg-[#ECFDF5] border-b border-[#D1FAE5]">
+        <section className="py-16 bg-[#FDECEC] border-b border-[#FEE2E2]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-extrabold text-[#0F172A]">
@@ -379,15 +379,15 @@ export default function BankAlHabibPage() {
                 accounts, cards and complaints, day or night.
               </p>
             </div>
-            <div className="max-w-3xl mx-auto bg-white border border-[#D1FAE5] rounded-2xl shadow-sm overflow-hidden">
-              <ul className="divide-y divide-[#D1FAE5]">
+            <div className="max-w-3xl mx-auto bg-white border border-[#FEE2E2] rounded-2xl shadow-sm overflow-hidden">
+              <ul className="divide-y divide-[#FEE2E2]">
                 {ALL_HELPLINES.map((line) => (
                   <li
                     key={line.service}
                     className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-6 py-4"
                   >
                     <div className="flex items-center gap-3">
-                      <Headphones className="w-5 h-5 text-[#059669] shrink-0" />
+                      <Headphones className="w-5 h-5 text-[#D32323] shrink-0" />
                       <div>
                         <p className="font-bold text-[#0F172A] text-sm sm:text-base">
                           {line.service}
@@ -397,7 +397,7 @@ export default function BankAlHabibPage() {
                     </div>
                     <a
                       href={line.href}
-                      className="text-[#059669] font-bold hover:underline text-sm sm:text-base sm:text-right"
+                      className="text-[#D32323] font-bold hover:underline text-sm sm:text-base sm:text-right"
                     >
                       {line.number}
                     </a>
@@ -414,10 +414,10 @@ export default function BankAlHabibPage() {
         </section>
 
         {/* HEAD OFFICE / BRANCH NETWORK */}
-        <section className="py-16 bg-white border-b border-[#D1FAE5]">
+        <section className="py-16 bg-white border-b border-[#FEE2E2]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="bg-[#F4F7FC] border border-[#D1FAE5] rounded-2xl p-8 shadow-sm text-center">
-              <div className="w-12 h-12 rounded-xl bg-emerald-50 text-[#059669] flex items-center justify-center mx-auto mb-4">
+            <div className="bg-[#F4F7FC] border border-[#FEE2E2] rounded-2xl p-8 shadow-sm text-center">
+              <div className="w-12 h-12 rounded-xl bg-brand-50 text-[#D32323] flex items-center justify-center mx-auto mb-4">
                 <Landmark className="w-6 h-6" />
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
@@ -434,7 +434,7 @@ export default function BankAlHabibPage() {
                 href="https://www.bankalhabib.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-2 px-6 py-3.5 bg-[#059669] hover:bg-[#047857] text-white font-bold rounded-xl transition-colors shadow-md text-sm sm:text-base"
+                className="mt-6 inline-flex items-center gap-2 px-6 py-3.5 bg-[#D32323] hover:bg-[#A91D1D] text-white font-bold rounded-xl transition-colors shadow-md text-sm sm:text-base"
               >
                 <Building2 className="w-5 h-5" />
                 Find Branches on bankalhabib.com
@@ -445,7 +445,7 @@ export default function BankAlHabibPage() {
         </section>
 
         {/* FAQ */}
-        <section className="py-16 bg-[#ECFDF5] border-b border-[#D1FAE5]">
+        <section className="py-16 bg-[#FDECEC] border-b border-[#FEE2E2]">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-10">
               <h2 className="text-3xl font-extrabold text-[#0F172A]">
@@ -460,7 +460,7 @@ export default function BankAlHabibPage() {
               {BANK_AL_HABIB_FAQS.map((faq) => (
                 <div
                   key={faq.question}
-                  className="bg-white border border-[#D1FAE5] rounded-2xl p-6 shadow-sm"
+                  className="bg-white border border-[#FEE2E2] rounded-2xl p-6 shadow-sm"
                 >
                   <h3 className="font-bold text-[#0F172A] text-base sm:text-lg">
                     {faq.question}
@@ -480,7 +480,7 @@ export default function BankAlHabibPage() {
                 href="https://www.bankalhabib.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#059669] font-bold hover:underline"
+                className="text-[#D32323] font-bold hover:underline"
               >
                 bankalhabib.com
               </a>

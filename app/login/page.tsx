@@ -81,7 +81,7 @@ function LoginForm() {
   return (
     <div className="max-w-md w-full bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-xl space-y-6">
       <div className="text-center space-y-2">
-        <div className="inline-flex p-3.5 rounded-2xl bg-cyan-50 text-cyan-700 shadow-inner">
+        <div className="inline-flex p-3.5 rounded-2xl bg-brand-50 text-brand-700 shadow-inner">
           <LogIn className="w-8 h-8" />
         </div>
         <h1 className="text-2xl font-extrabold text-slate-900">Sign In to PakListings</h1>
@@ -91,8 +91,8 @@ function LoginForm() {
       </div>
 
       {justRegistered && (
-        <div className="p-3.5 bg-cyan-50 border border-cyan-200 rounded-xl text-xs text-cyan-800 font-medium flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 text-cyan-700 shrink-0" />
+        <div className="p-3.5 bg-brand-50 border border-brand-200 rounded-xl text-xs text-brand-800 font-medium flex items-center gap-2">
+          <CheckCircle2 className="w-4 h-4 text-brand-700 shrink-0" />
           <span>
             Your account was created. Sign in with your email and password
             {next ? ' to continue.' : ' to open your dashboard.'}
@@ -118,7 +118,7 @@ function LoginForm() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+              className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
             />
           </div>
         </div>
@@ -133,7 +133,7 @@ function LoginForm() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="w-full pl-10 pr-11 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+              className="w-full pl-10 pr-11 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
             />
             <button
               type="button"
@@ -161,7 +161,7 @@ function LoginForm() {
           Don&apos;t have an account yet?{' '}
           <Link
             href={next ? `/register?next=${encodeURIComponent(next)}` : '/register'}
-            className="text-cyan-700 font-bold hover:underline"
+            className="text-brand-700 font-bold hover:underline"
           >
             Create Account
           </Link>

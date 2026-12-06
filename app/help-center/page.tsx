@@ -31,7 +31,7 @@ export default function HelpCenterPage() {
       <main id="main-content" className="flex-1">
         <section className="bg-[#0F172A] text-white py-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center space-y-4">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-brand-500/20 text-brand-300 border border-brand-500/30">
               <LifeBuoy className="w-3.5 h-3.5" /> Help Center
             </span>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">How Can We Help?</h1>
@@ -47,24 +47,24 @@ export default function HelpCenterPage() {
           {/* Getting started */}
           <section className="space-y-4">
             <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
-              <UserPlus className="w-6 h-6 text-cyan-700" /> Getting Started
+              <UserPlus className="w-6 h-6 text-brand-700" /> Getting Started
             </h2>
             <div className="bg-white rounded-3xl border border-slate-200 p-7 space-y-3 text-sm text-slate-600 leading-relaxed">
               <p>
                 <strong className="text-slate-900">Searching costs nothing and needs no account.</strong> Browse by{' '}
-                <Link href="/categories" className="text-cyan-700 font-semibold hover:underline">category</Link> or{' '}
-                <Link href="/cities" className="text-cyan-700 font-semibold hover:underline">city</Link>, open a profile,
+                <Link href="/categories" className="text-brand-700 font-semibold hover:underline">category</Link> or{' '}
+                <Link href="/cities" className="text-brand-700 font-semibold hover:underline">city</Link>, open a profile,
                 and call or WhatsApp the business directly — PakListings never stands between you and the
                 business, and never charges a visitor for an enquiry.
               </p>
               <p>
                 <strong className="text-slate-900">Listing costs a one-time fee, starting at PKR 99.</strong>{' '}
-                <Link href="/register" className="text-cyan-700 font-semibold hover:underline">Create an account</Link>{' '}
+                <Link href="/register" className="text-brand-700 font-semibold hover:underline">Create an account</Link>{' '}
                 first — owner name, email and a Pakistani mobile number, with a password of at least eight
                 characters mixing letters, numbers and a special character. Creating the account itself is
                 free; the fee applies when you submit a listing, and you choose the tier at that point:{' '}
                 Basic PKR 99, Premium PKR 199 or Featured PKR 299. Then{' '}
-                <Link href="/login" className="text-cyan-700 font-semibold hover:underline">sign in</Link> to reach
+                <Link href="/login" className="text-brand-700 font-semibold hover:underline">sign in</Link> to reach
                 your dashboard, which is private to your account and shows only your own submissions.
               </p>
             </div>
@@ -73,7 +73,7 @@ export default function HelpCenterPage() {
           {/* Adding a business */}
           <section className="space-y-4">
             <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
-              <ClipboardList className="w-6 h-6 text-cyan-700" /> Adding a Business — The 8 Steps
+              <ClipboardList className="w-6 h-6 text-brand-700" /> Adding a Business — The 8 Steps
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
               From your dashboard, choose <strong className="text-slate-900">Add Business</strong>. The form walks you
@@ -85,7 +85,7 @@ export default function HelpCenterPage() {
               {steps.map((step) => (
                 <li key={step.n} className="bg-white rounded-2xl border border-slate-200 p-5 space-y-1.5">
                   <h3 className="font-bold text-slate-900 text-sm">
-                    <span className="text-cyan-700">Step {step.n}:</span> {step.title}
+                    <span className="text-brand-700">Step {step.n}:</span> {step.title}
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">{step.text}</p>
                 </li>
@@ -94,7 +94,7 @@ export default function HelpCenterPage() {
             <p className="text-sm text-slate-600 leading-relaxed">
               After you submit, the listing shows as <em>pending</em> in your dashboard while our team reviews
               it and checks your payment proof. Read the{' '}
-              <Link href="/business-listing-guidelines" className="text-cyan-700 font-semibold hover:underline">listing guidelines</Link>{' '}
+              <Link href="/business-listing-guidelines" className="text-brand-700 font-semibold hover:underline">listing guidelines</Link>{' '}
               before submitting — accurate details and the right category are what get a listing through review
               without corrections. Basic listings cannot be edited after submission, so check every field before
               you pay; Premium and Featured owners can request edits from the dashboard instead.
@@ -104,13 +104,13 @@ export default function HelpCenterPage() {
           {/* Companies & jobs */}
           <section className="space-y-4">
             <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
-              <Building2 className="w-6 h-6 text-cyan-700" /> Companies &amp; Jobs
+              <Building2 className="w-6 h-6 text-brand-700" /> Companies &amp; Jobs
             </h2>
             <div className="bg-white rounded-3xl border border-slate-200 p-7 space-y-3 text-sm text-slate-600 leading-relaxed">
               <p>
                 <strong className="text-slate-900">Add Company</strong> is for registered firms, agencies and larger
                 organisations. Approved companies appear in the{' '}
-                <Link href="/companies" className="text-cyan-700 font-semibold hover:underline">companies directory</Link>{' '}
+                <Link href="/companies" className="text-brand-700 font-semibold hover:underline">companies directory</Link>{' '}
                 with their industry, city and contact details, on the same one-time tiers as business listings
                 (Basic PKR 99, Premium PKR 199, Featured PKR 299).
               </p>
@@ -121,7 +121,7 @@ export default function HelpCenterPage() {
                 really are, and never charge candidates a fee to apply.
               </p>
               <p className="flex items-start gap-2">
-                <Briefcase className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" />
+                <Briefcase className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
                 <span>Your dashboard groups everything you have submitted — businesses, companies and jobs — each with its current status and its tier.</span>
               </p>
             </div>
@@ -130,7 +130,7 @@ export default function HelpCenterPage() {
           {/* Verification & approval */}
           <section className="space-y-4">
             <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
-              <ShieldCheck className="w-6 h-6 text-cyan-700" /> Verification &amp; Approval
+              <ShieldCheck className="w-6 h-6 text-brand-700" /> Verification &amp; Approval
             </h2>
             <div className="bg-white rounded-3xl border border-slate-200 p-7 space-y-3 text-sm text-slate-600 leading-relaxed">
               <p>
@@ -148,12 +148,12 @@ export default function HelpCenterPage() {
                 unreachable phone number, a rejected payment proof, or details that do not match. The reasons
                 are shown on the listing in your dashboard: correct the issue and resubmit, or contact us and
                 we will explain what we found. Our full standards are in the{' '}
-                <Link href="/verification-policy" className="text-cyan-700 font-semibold hover:underline">verification policy</Link>{' '}
+                <Link href="/verification-policy" className="text-brand-700 font-semibold hover:underline">verification policy</Link>{' '}
                 and{' '}
-                <Link href="/editorial-policy" className="text-cyan-700 font-semibold hover:underline">editorial policy</Link>.
+                <Link href="/editorial-policy" className="text-brand-700 font-semibold hover:underline">editorial policy</Link>.
               </p>
               <p className="flex items-start gap-2">
-                <Star className="w-4 h-4 text-violet-500 shrink-0 mt-0.5" />
+                <Star className="w-4 h-4 text-brand-500 shrink-0 mt-0.5" />
                 <span>
                   Customer reviews are moderated the same way: they are held as pending and only appear on a
                   business profile after a team check, which keeps ratings honest. Approval is not an
@@ -166,24 +166,24 @@ export default function HelpCenterPage() {
           {/* Contact support */}
           <section className="space-y-4">
             <h2 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
-              <Mail className="w-6 h-6 text-cyan-700" /> Contact Support
+              <Mail className="w-6 h-6 text-brand-700" /> Contact Support
             </h2>
             <div className="bg-white rounded-3xl border border-slate-200 p-7 space-y-3 text-sm text-slate-600 leading-relaxed">
               <p>
                 Still stuck? Message us through the{' '}
-                <Link href="/contact" className="text-cyan-700 font-semibold hover:underline">contact page</Link> or the{' '}
-                <Link href="/support" className="text-cyan-700 font-semibold hover:underline">support page</Link>.
+                <Link href="/contact" className="text-brand-700 font-semibold hover:underline">contact page</Link> or the{' '}
+                <Link href="/support" className="text-brand-700 font-semibold hover:underline">support page</Link>.
                 Include the page URL and the name of the listing involved — that one detail saves a full round
                 of back-and-forth. To report a listing that looks fake, closed or abusive, use{' '}
-                <Link href="/report-abuse" className="text-cyan-700 font-semibold hover:underline">Report Abuse</Link>{' '}
+                <Link href="/report-abuse" className="text-brand-700 font-semibold hover:underline">Report Abuse</Link>{' '}
                 so it reaches the review queue directly.
               </p>
               <p>
                 Short answers are faster in the{' '}
-                <Link href="/faqs" className="text-cyan-700 font-semibold hover:underline">FAQs</Link> — check there
+                <Link href="/faqs" className="text-brand-700 font-semibold hover:underline">FAQs</Link> — check there
                 first for listing costs, approval timing and the weekly release, the Verified Badge, and how reviews work.
               </p>
-              <Link href="/contact" className="inline-flex items-center gap-2 px-5 py-2.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-xs rounded-xl transition-colors">
+              <Link href="/contact" className="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs rounded-xl transition-colors">
                 Contact Support <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

@@ -41,7 +41,7 @@ export default async function BusinessesPage() {
 
       <section className="bg-[#0F172A] text-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-400 text-xs font-bold border border-cyan-500/30">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-500/20 text-brand-400 text-xs font-bold border border-brand-500/30">
             <Building2 className="w-3.5 h-3.5" />
             <span>Checked &amp; Approved Listings</span>
           </span>
@@ -52,12 +52,12 @@ export default async function BusinessesPage() {
           </p>
           <p className="text-slate-400 text-xs">
             Know the name already? Find it in the{' '}
-            <Link href="/businesses/a-z" prefetch={false} className="font-bold text-cyan-400 hover:text-cyan-300">
+            <Link href="/businesses/a-z" prefetch={false} className="font-bold text-brand-400 hover:text-brand-300">
               A–Z index
             </Link>
             {' '}instead of searching.
           </p>
-          <Link href="/add-business" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md">
+          <Link href="/add-business" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md">
             Add Your Business <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
@@ -72,7 +72,7 @@ export default async function BusinessesPage() {
               Create an account and add your business — listings start at PKR 99 one-time and go live
               at the next weekly release once approved.
             </p>
-            <Link href="/register" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+            <Link href="/register" prefetch={false} className="inline-flex items-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
               Add Your Business <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -84,19 +84,19 @@ export default async function BusinessesPage() {
                   <h2 className="font-extrabold text-slate-900 leading-snug">{biz.name}</h2>
                   <span className="flex shrink-0 items-center gap-1.5">
                     {biz.featured && <FeaturedBadge />}
-                    <span className="px-2.5 py-1 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-100 text-[11px] font-bold">
+                    <span className="px-2.5 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-100 text-[11px] font-bold">
                       {biz.category}
                     </span>
                   </span>
                 </div>
                 {biz.city && (
                   <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                    <MapPin className="w-3.5 h-3.5 text-cyan-700" /> {biz.city}
+                    <MapPin className="w-3.5 h-3.5 text-brand-700" /> {biz.city}
                   </p>
                 )}
                 {biz.phone && (
                   <p className="text-xs text-slate-500 flex items-center gap-1.5 font-medium">
-                    <Phone className="w-3.5 h-3.5 text-cyan-700" /> {biz.phone}
+                    <Phone className="w-3.5 h-3.5 text-brand-700" /> {biz.phone}
                   </p>
                 )}
                 {biz.description && (
@@ -105,7 +105,7 @@ export default async function BusinessesPage() {
                 <Link
                   href={`/business/${biz.slug}`}
                   prefetch={false}
-                  className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-cyan-700 hover:text-cyan-800"
+                  className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-brand-700 hover:text-brand-800"
                 >
                   View Business <ArrowRight className="w-4 h-4" />
                 </Link>
@@ -121,7 +121,7 @@ export default async function BusinessesPage() {
               <h3 className="font-bold text-slate-900 text-sm">Find a business by name</h3>
               <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                 If you already know the shop, clinic or firm you want, skip the search and open the{' '}
-                <Link href="/businesses/a-z" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">
+                <Link href="/businesses/a-z" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">
                   A–Z index
                 </Link>
                 . It lists every business on PakListings alphabetically, so a phone number is two clicks away.
@@ -147,13 +147,13 @@ export default async function BusinessesPage() {
               <h3 className="font-bold text-slate-900 text-sm">Where coverage is deepest</h3>
               <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                 PakListings covers 183 cities and 24 categories, with the most listings in{' '}
-                <Link href="/city/lahore" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Lahore</Link>,{' '}
-                <Link href="/city/karachi" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Karachi</Link>{' '}
+                <Link href="/city/lahore" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Lahore</Link>,{' '}
+                <Link href="/city/karachi" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Karachi</Link>{' '}
                 and{' '}
-                <Link href="/city/islamabad" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">Islamabad</Link>.
+                <Link href="/city/islamabad" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">Islamabad</Link>.
                 Tradespeople — plumbers, electricians, AC technicians, tailors and beauticians — sit
                 under{' '}
-                <Link href="/category/home-services" prefetch={false} className="font-bold text-cyan-700 hover:text-cyan-800">
+                <Link href="/category/home-services" prefetch={false} className="font-bold text-brand-700 hover:text-brand-800">
                   Home Services &amp; Repairs
                 </Link>
                 .

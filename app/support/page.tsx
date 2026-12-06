@@ -28,7 +28,7 @@ export default function SupportPage() {
       <main className="bg-[#F8FAFC] text-slate-800 font-sans min-h-screen pb-16">
         <section className="bg-gradient-to-b from-[#0F172A] via-[#1E293B] to-[#0F172A] text-white py-16 text-center border-b border-slate-800">
           <div className="max-w-4xl mx-auto px-4">
-            <Headphones className="w-12 h-12 text-cyan-400 mx-auto mb-4" />
+            <Headphones className="w-12 h-12 text-brand-400 mx-auto mb-4" />
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
               PakListings Customer Support Desk
             </h1>
@@ -47,21 +47,21 @@ export default function SupportPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
-                <Phone className="w-6 h-6 text-cyan-700 mx-auto mb-2" />
+                <Phone className="w-6 h-6 text-brand-700 mx-auto mb-2" />
                 <h4 className="font-bold text-slate-900 text-sm">Helpline</h4>
                 <p className="text-xs text-slate-500 mt-1">+92 334 5636230</p>
                 <p className="text-[11px] text-slate-400 mt-1">Call for listing and account help</p>
               </div>
 
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
-                <Mail className="w-6 h-6 text-cyan-700 mx-auto mb-2" />
+                <Mail className="w-6 h-6 text-brand-700 mx-auto mb-2" />
                 <h4 className="font-bold text-slate-900 text-sm">Email Support</h4>
                 <p className="text-xs text-slate-500 mt-1">support@paklistings.com</p>
                 <p className="text-[11px] text-slate-400 mt-1">Listing questions &amp; payment proofs</p>
               </div>
 
               <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
-                <MessageSquare className="w-6 h-6 text-violet-600 mx-auto mb-2" />
+                <MessageSquare className="w-6 h-6 text-brand-600 mx-auto mb-2" />
                 <h4 className="font-bold text-slate-900 text-sm">WhatsApp</h4>
                 <p className="text-xs text-slate-500 mt-1">+92 334 5636230</p>
                 <p className="text-[11px] text-slate-400 mt-1">Quick questions and screenshots</p>
@@ -70,14 +70,14 @@ export default function SupportPage() {
 
             <p className="text-xs text-slate-500 mb-6">
               For account and administration matters you can also write to{' '}
-              <a href="mailto:admin@paklistings.com" className="text-cyan-700 font-semibold hover:underline">admin@paklistings.com</a>.
+              <a href="mailto:admin@paklistings.com" className="text-brand-700 font-semibold hover:underline">admin@paklistings.com</a>.
               Messages are answered in the order they arrive — a clear message with the details below gets
               answered faster than a follow-up asking for an update.
             </p>
 
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md"
+              className="inline-flex items-center gap-2 px-8 py-3.5 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md"
             >
               Open Support Ticket
             </Link>
@@ -85,7 +85,7 @@ export default function SupportPage() {
 
           <div className="bg-white rounded-3xl border border-slate-200 p-8 shadow-sm">
             <h2 className="text-xl font-bold text-slate-900 mb-2 flex items-center gap-2">
-              <ClipboardList className="w-5 h-5 text-cyan-700" /> What to include in your message
+              <ClipboardList className="w-5 h-5 text-brand-700" /> What to include in your message
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed mb-4">
               Most support threads stall on one missing detail. Before you send anything, gather these —
@@ -99,10 +99,10 @@ export default function SupportPage() {
             </ul>
             <p className="text-sm text-slate-600 leading-relaxed mt-4">
               Short answers are faster in the{' '}
-              <Link href="/faqs" className="text-cyan-700 font-semibold hover:underline">FAQs</Link> — listing costs,
+              <Link href="/faqs" className="text-brand-700 font-semibold hover:underline">FAQs</Link> — listing costs,
               approval timing and the weekly release, and the Verified Badge are all covered there. Step-by-step
               instructions for adding a business live in the{' '}
-              <Link href="/help-center" className="text-cyan-700 font-semibold hover:underline">help center</Link>.
+              <Link href="/help-center" className="text-brand-700 font-semibold hover:underline">help center</Link>.
             </p>
           </div>
 
@@ -119,9 +119,9 @@ export default function SupportPage() {
             <p className="text-xs text-slate-500 leading-relaxed mt-4">
               Support cannot promise a Google ranking, approve a listing that fails review, or share another
               owner&apos;s account details. Approval decisions follow the{' '}
-              <Link href="/verification-policy" className="text-cyan-700 font-semibold hover:underline">verification policy</Link>{' '}
+              <Link href="/verification-policy" className="text-brand-700 font-semibold hover:underline">verification policy</Link>{' '}
               and the{' '}
-              <Link href="/business-listing-guidelines" className="text-cyan-700 font-semibold hover:underline">listing guidelines</Link>.
+              <Link href="/business-listing-guidelines" className="text-brand-700 font-semibold hover:underline">listing guidelines</Link>.
             </p>
           </div>
         </section>

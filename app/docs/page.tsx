@@ -228,26 +228,26 @@ export default function DocsPage() {
 
       <main id="main-content">
         {/* Hero */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-[#0E7490] via-[#155E75] to-[#7C3AED] text-white">
+        <section className="relative overflow-hidden bg-gradient-to-br from-[#D32323] via-[#991B1B] to-[#D32323] text-white">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-violet-300/20 blur-3xl"
+            className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-brand-300/20 blur-3xl"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-cyan-300/15 blur-3xl"
+            className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-brand-300/15 blur-3xl"
           />
 
           <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
             <nav aria-label="Breadcrumb" className="mb-10">
-              <ol className="flex flex-wrap items-center gap-2 text-sm font-semibold text-cyan-100">
+              <ol className="flex flex-wrap items-center gap-2 text-sm font-semibold text-brand-100">
                 <li>
                   <Link href="/" className="transition-colors hover:text-white">
                     Home
                   </Link>
                 </li>
                 <li aria-hidden="true">
-                  <ChevronRight className="h-4 w-4 text-cyan-200/70" />
+                  <ChevronRight className="h-4 w-4 text-brand-200/70" />
                 </li>
                 <li aria-current="page" className="text-white">
                   Agent Documentation
@@ -256,7 +256,7 @@ export default function DocsPage() {
             </nav>
 
             <div className="max-w-4xl">
-              <span className="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-white/10 text-cyan-100 px-4 py-1.5 text-xs font-bold uppercase tracking-wider">
+              <span className="inline-flex items-center gap-2 rounded-full border border-brand-300/30 bg-white/10 text-brand-100 px-4 py-1.5 text-xs font-bold uppercase tracking-wider">
                 <BookOpen className="h-4 w-4" />
                 For AI agents &amp; developers
               </span>
@@ -291,7 +291,7 @@ export default function DocsPage() {
                 key={cap.title}
                 className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0E7490]/10 text-[#0E7490]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
                   <cap.icon className="h-5 w-5" />
                 </div>
                 <h3 className="mt-4 text-base font-bold">{cap.title}</h3>
@@ -320,7 +320,7 @@ export default function DocsPage() {
                   <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <a
                       href={res.href}
-                      className="font-mono text-sm font-bold text-[#0E7490] hover:text-[#155E75]"
+                      className="font-mono text-sm font-bold text-[#D32323] hover:text-[#991B1B]"
                     >
                       {res.href}
                     </a>
@@ -344,7 +344,7 @@ export default function DocsPage() {
         <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0E7490]/10 text-[#0E7490]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
                 <KeyRound className="h-5 w-5" />
               </div>
               <h2 className="text-2xl font-extrabold tracking-tight">
@@ -358,12 +358,12 @@ export default function DocsPage() {
               a fair-use rate of 60 requests per minute per IP and at most 20
               results per page. Listing owners who want to create
               or manage a listing sign up on the website itself at{' '}
-              <Link href="/register" className="font-semibold text-[#0E7490] hover:text-[#155E75]">
+              <Link href="/register" className="font-semibold text-[#D32323] hover:text-[#991B1B]">
                 /register
               </Link>
               . There is no API key or programmatic token to obtain. The full
               walkthrough lives in{' '}
-              <a href="/auth.md" className="font-semibold text-[#0E7490] hover:text-[#155E75]">
+              <a href="/auth.md" className="font-semibold text-[#D32323] hover:text-[#991B1B]">
                 auth.md
               </a>
               .
@@ -374,7 +374,7 @@ export default function DocsPage() {
         {/* Example requests */}
         <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0E7490]/10 text-[#0E7490]">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
               <Code2 className="h-5 w-5" />
             </div>
             <h2 className="text-2xl font-extrabold tracking-tight">
@@ -463,7 +463,7 @@ curl https://www.paklistings.com/sitemap.xml`}
         <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#7C3AED]/10 text-[#7C3AED]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
                 <Code2 className="h-5 w-5" />
               </div>
               <h2 className="text-2xl font-extrabold tracking-tight">
@@ -487,7 +487,7 @@ curl https://www.paklistings.com/sitemap.xml`}
           <div className="grid gap-5 md:grid-cols-2">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#7C3AED]/10 text-[#7C3AED]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
                   <Tag className="h-5 w-5" />
                 </div>
                 <h2 className="text-xl font-extrabold tracking-tight">
@@ -499,7 +499,7 @@ curl https://www.paklistings.com/sitemap.xml`}
                 <strong className="text-slate-900">PKR 199 (Premium)</strong>, or{' '}
                 <strong className="text-slate-900">PKR 299 (Featured)</strong> — one-time
                 per listing. Browsing and reading are free. Full details in{' '}
-                <a href="/pricing.md" className="font-semibold text-[#0E7490] hover:text-[#155E75]">
+                <a href="/pricing.md" className="font-semibold text-[#D32323] hover:text-[#991B1B]">
                   pricing.md
                 </a>
                 .
@@ -508,7 +508,7 @@ curl https://www.paklistings.com/sitemap.xml`}
 
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
               <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#7C3AED]/10 text-[#7C3AED]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D32323]/10 text-[#D32323]">
                   <Mail className="h-5 w-5" />
                 </div>
                 <h2 className="text-xl font-extrabold tracking-tight">
@@ -516,7 +516,7 @@ curl https://www.paklistings.com/sitemap.xml`}
                 </h2>
               </div>
               <p className="mt-4 leading-relaxed text-slate-600">
-                Support: <a href="mailto:support@paklistings.com" className="font-semibold text-[#0E7490] hover:text-[#155E75]">support@paklistings.com</a>
+                Support: <a href="mailto:support@paklistings.com" className="font-semibold text-[#D32323] hover:text-[#991B1B]">support@paklistings.com</a>
                 <br />
                 Helpline: +92 334 5636230
                 <br />
@@ -534,7 +534,7 @@ curl https://www.paklistings.com/sitemap.xml`}
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href="/llms.txt"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#0E7490] hover:bg-[#155E75] px-5 py-2.5 text-sm font-bold text-white transition-colors"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#D32323] hover:bg-[#991B1B] px-5 py-2.5 text-sm font-bold text-white transition-colors"
             >
               <FileText className="h-4 w-4" />
               Read llms.txt

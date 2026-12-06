@@ -26,7 +26,7 @@ export default function CTASection() {
         <ul className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center gap-4 text-sm text-white/80">
           {perks.map((perk) => (
             <li key={perk} className="flex items-center gap-2">
-              <CheckCircle className="w-4 h-4 text-[#22D3EE] shrink-0" aria-hidden="true" />
+              <CheckCircle className="w-4 h-4 text-[#D32323] shrink-0" aria-hidden="true" />
               {perk}
             </li>
           ))}
@@ -35,7 +35,7 @@ export default function CTASection() {
         <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             href="/add-business" prefetch={false}
-            className="px-8 py-4 bg-[#22D3EE] hover:bg-cyan-400 text-white font-bold rounded-xl transition-colors duration-200 text-base shadow-lg"
+            className="px-8 py-4 bg-[#D32323] hover:bg-brand-400 text-white font-bold rounded-xl transition-colors duration-200 text-base shadow-lg"
           >
             Add Your Business – from PKR 99
           </Link>

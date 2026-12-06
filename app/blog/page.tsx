@@ -212,8 +212,8 @@ export default async function BlogPage() {
         {/* HERO SECTION */}
         <section className="bg-gradient-to-b from-[#0F172A] via-[#1E293B] to-[#0F172A] text-white py-16 sm:py-24 border-b border-slate-800 text-center">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-400 text-xs sm:text-sm font-semibold mb-6">
-              <BookOpen className="w-4 h-4 text-cyan-400" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-500/15 border border-brand-500/30 text-brand-400 text-xs sm:text-sm font-semibold mb-6">
+              <BookOpen className="w-4 h-4 text-brand-400" />
               <span>PakListings Knowledge Base & Business Guides</span>
             </div>
 
@@ -237,16 +237,16 @@ export default async function BlogPage() {
               </div>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 {communityPosts.map((post) => (
-                  <article key={post.id} className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-8 shadow-sm hover:border-[#0E7490] hover:shadow-xl transition-all flex flex-col justify-between group">
+                  <article key={post.id} className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-8 shadow-sm hover:border-[#D32323] hover:shadow-xl transition-all flex flex-col justify-between group">
                     <div>
-                      <span className="text-xs font-bold text-cyan-700 bg-cyan-50 px-3 py-1 rounded-full">Community Post</span>
-                      <h3 className="text-xl font-bold text-[#0F172A] mt-4 mb-3 group-hover:text-[#0E7490] transition-colors leading-snug">{post.title}</h3>
+                      <span className="text-xs font-bold text-brand-700 bg-brand-50 px-3 py-1 rounded-full">Community Post</span>
+                      <h3 className="text-xl font-bold text-[#0F172A] mt-4 mb-3 group-hover:text-[#D32323] transition-colors leading-snug">{post.title}</h3>
                       <p className="text-slate-600 leading-relaxed line-clamp-3">{post.excerpt}</p>
                       {post.authorName && (
                         <p className="text-xs text-slate-400 mt-3">By {post.authorName}</p>
                       )}
                     </div>
-                    <Link href={`/blog/${post.slug}/`} className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#0E7490] hover:underline">
+                    <Link href={`/blog/${post.slug}/`} className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-[#D32323] hover:underline">
                       Read Post <ArrowRight className="w-4 h-4" />
                     </Link>
                   </article>
@@ -268,19 +268,19 @@ export default async function BlogPage() {
               {FEATURED_POSTS.map((post, idx) => {
                 const IconComp = post.icon
                 return (
-                  <div key={idx} className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-8 shadow-sm hover:border-[#0E7490] hover:shadow-xl transition-all flex flex-col justify-between group">
+                  <div key={idx} className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-8 shadow-sm hover:border-[#D32323] hover:shadow-xl transition-all flex flex-col justify-between group">
                     <div>
                       <div className="flex items-center justify-between mb-4">
-                        <span className="text-xs font-bold text-[#0E7490] bg-cyan-50 px-3 py-1 rounded-full">{post.category}</span>
+                        <span className="text-xs font-bold text-[#D32323] bg-brand-50 px-3 py-1 rounded-full">{post.category}</span>
                         <span className="text-xs text-slate-400 font-medium flex items-center gap-1"><Clock className="w-3.5 h-3.5" /> {post.readTime}</span>
                       </div>
-                      <h3 className="text-xl font-bold text-[#0F172A] mb-3 group-hover:text-[#0E7490] transition-colors leading-snug">{post.title}</h3>
+                      <h3 className="text-xl font-bold text-[#0F172A] mb-3 group-hover:text-[#D32323] transition-colors leading-snug">{post.title}</h3>
                       <p className="text-xs text-slate-600 leading-relaxed mb-6">{post.excerpt}</p>
                     </div>
 
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="text-xs font-bold text-[#0E7490] hover:underline inline-flex items-center gap-1.5 pt-4 border-t border-slate-200"
+                      className="text-xs font-bold text-[#D32323] hover:underline inline-flex items-center gap-1.5 pt-4 border-t border-slate-200"
                     >
                       <span>Read Full Guide</span>
                       <ArrowRight className="w-4 h-4" />
@@ -301,9 +301,9 @@ export default async function BlogPage() {
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 text-center">
               {CATEGORIES.map((cat, idx) => (
-                <div key={idx} className="bg-white border border-[#E2E8F0] rounded-xl p-4 shadow-sm hover:border-[#0E7490] transition-all">
+                <div key={idx} className="bg-white border border-[#E2E8F0] rounded-xl p-4 shadow-sm hover:border-[#D32323] transition-all">
                   <div className="font-bold text-[#0F172A] text-xs sm:text-sm mb-1">{cat.name}</div>
-                  <div className="text-[10px] text-[#0E7490] font-semibold">{cat.count}</div>
+                  <div className="text-[10px] text-[#D32323] font-semibold">{cat.count}</div>
                 </div>
               ))}
             </div>
@@ -323,7 +323,7 @@ export default async function BlogPage() {
                 <div key={idx} className="bg-[#F8FAFC] border border-[#E2E8F0] rounded-2xl p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
                   <div>
                     <div className="flex items-center justify-between mb-3 text-xs">
-                      <span className="font-bold text-[#0E7490]">{post.category}</span>
+                      <span className="font-bold text-[#D32323]">{post.category}</span>
                       <span className="text-slate-400 font-medium">{post.readTime}</span>
                     </div>
                     <h3 className="font-bold text-[#0F172A] text-base mb-2 leading-snug">{post.title}</h3>
@@ -332,7 +332,7 @@ export default async function BlogPage() {
 
                   <div className="flex justify-between items-center pt-4 border-t border-slate-200 text-xs">
                     <span className="text-slate-400">{post.date}</span>
-                    <Link href={`/blog/${post.slug}`} className="font-bold text-[#0E7490] hover:underline inline-flex items-center gap-1">
+                    <Link href={`/blog/${post.slug}`} className="font-bold text-[#D32323] hover:underline inline-flex items-center gap-1">
                       <span>Read More</span>
                       <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
@@ -354,12 +354,12 @@ export default async function BlogPage() {
                 <input
                   type="email"
                   placeholder="Enter your email address..."
-                  className="flex-1 px-4 py-3 bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl text-sm focus:outline-none focus:border-[#0E7490]"
+                  className="flex-1 px-4 py-3 bg-[#F8FAFC] border border-[#E2E8F0] rounded-xl text-sm focus:outline-none focus:border-[#D32323]"
                   required
                 />
                 <button
                   type="submit"
-                  className="px-6 py-3 bg-[#7C3AED] hover:bg-[#D97706] text-white font-bold rounded-xl transition-colors shadow-md text-sm shrink-0"
+                  className="px-6 py-3 bg-[#D32323] hover:bg-[#A91D1D] text-white font-bold rounded-xl transition-colors shadow-md text-sm shrink-0"
                 >
                   Subscribe
                 </button>

@@ -44,7 +44,7 @@ function slugify(value: string): string {
 const JOB_TYPES = ['Full-time', 'Part-time', 'Contract', 'Remote', 'Internship']
 
 const inputClass =
-  'w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700'
+  'w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700'
 const labelClass = 'block text-xs font-bold text-slate-700 mb-1'
 
 export default function AddJobPage() {
@@ -222,11 +222,11 @@ export default function AddJobPage() {
             <Info className="w-4 h-4 text-amber-600 shrink-0" />
             <span>
               You can fill in the form now — you will be asked to sign in when you submit.{' '}
-              <Link href="/login?next=/add-job" className="text-cyan-700 font-bold hover:underline">
+              <Link href="/login?next=/add-job" className="text-brand-700 font-bold hover:underline">
                 Sign in
               </Link>
               {' '}or{' '}
-              <Link href="/register?next=/add-job" className="text-cyan-700 font-bold hover:underline">
+              <Link href="/register?next=/add-job" className="text-brand-700 font-bold hover:underline">
                 create an account
               </Link>
               .
@@ -235,7 +235,7 @@ export default function AddJobPage() {
         )}
         <div className="max-w-lg w-full mx-auto bg-white border border-slate-200 rounded-3xl p-8 shadow-xl">
           <div className="text-center mb-8">
-            <div className="inline-flex p-3 rounded-2xl bg-violet-50 text-violet-600 mb-3">
+            <div className="inline-flex p-3 rounded-2xl bg-brand-50 text-brand-600 mb-3">
               <Briefcase className="w-8 h-8" />
             </div>
             <h1 className="text-2xl font-bold text-slate-900">Post a Job</h1>
@@ -289,8 +289,8 @@ export default function AddJobPage() {
               <textarea required value={description} onChange={(e) => setDescription(e.target.value)} rows={5} placeholder="Describe the role, responsibilities, required experience, and how to apply." className={inputClass} />
             </div>
 
-            <div className="flex gap-2.5 p-3.5 bg-cyan-50 border border-cyan-100 rounded-xl text-xs text-slate-600">
-              <Info className="w-4 h-4 text-cyan-700 shrink-0 mt-0.5" />
+            <div className="flex gap-2.5 p-3.5 bg-brand-50 border border-brand-100 rounded-xl text-xs text-slate-600">
+              <Info className="w-4 h-4 text-brand-700 shrink-0 mt-0.5" />
               <span>Your job post is reviewed after you submit. Once the payment is verified and the post is approved, it appears publicly on PakListings.</span>
             </div>
 
@@ -301,7 +301,7 @@ export default function AddJobPage() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+              className="w-full py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
             >
               <span>{isSubmitting ? 'Posting...' : 'Post Job'}</span>
               <ArrowRight className="w-4 h-4" />

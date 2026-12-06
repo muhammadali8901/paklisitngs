@@ -63,7 +63,7 @@ export default function InstallAppButton() {
     <button
       type="button"
       onClick={handleInstall}
-      className="flex w-full items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-white bg-cyan-700 hover:bg-cyan-800 whitespace-nowrap cursor-pointer transition-colors"
+      className="flex w-full items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold text-white bg-brand-700 hover:bg-brand-800 whitespace-nowrap cursor-pointer transition-colors"
     >
       Install App
     </button>

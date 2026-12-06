@@ -30,14 +30,14 @@ export default function Footer({ hideSitePhone = false }: { hideSitePhone?: bool
             {/* Official NAP Display */}
             <div className="pt-2 space-y-1 text-xs text-zinc-300">
               <div className="flex items-center gap-2">
-                <MapPin className="w-3.5 h-3.5 text-cyan-500 shrink-0" />
+                <MapPin className="w-3.5 h-3.5 text-brand-500 shrink-0" />
                 <span><strong>Official HQ Address:</strong> Office 303, Evacuee Trust Complex, F-5/1, Islamabad 44000, Pakistan</span>
               </div>
               {/* Site phone hidden on listing detail pages: visitors were
                   calling PakListings' number thinking it was the business's. */}
               {!hideSitePhone && (
               <div className="flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+                <Phone className="w-3.5 h-3.5 text-brand-400 shrink-0" />
                 <span><strong>Phone Contact:</strong> +92 334 5636230</span>
               </div>
               )}
@@ -46,15 +46,15 @@ export default function Footer({ hideSitePhone = false }: { hideSitePhone?: bool
 
           <div className="flex items-center gap-4 flex-wrap">
             <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">
-              <ShieldCheck className="w-4 h-4 text-cyan-400" />
+              <ShieldCheck className="w-4 h-4 text-brand-400" />
               <span>Business profiles</span>
             </div>
             <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">
-              <MapPin className="w-4 h-4 text-cyan-500" />
+              <MapPin className="w-4 h-4 text-brand-500" />
               <span>City-based discovery</span>
             </div>
             <div className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">
-              <Briefcase className="w-4 h-4 text-violet-400" />
+              <Briefcase className="w-4 h-4 text-brand-400" />
               <span>Job Postings from PKR 99</span>
             </div>
           </div>
@@ -65,85 +65,85 @@ export default function Footer({ hideSitePhone = false }: { hideSitePhone?: bool
           
           {/* Section 1: Directory & Explore */}
           <div>
-            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-cyan-400 flex items-center gap-2">
-              <Sparkles className="w-4 h-4 text-cyan-400" />
+            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-brand-400 flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-brand-400" />
               <span>Directory</span>
             </h3>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/categories" className="hover:text-cyan-400 transition-colors">All Categories</Link></li>
-              <li><Link href="/cities" className="hover:text-cyan-400 transition-colors">All Cities</Link></li>
-              <li><Link href="/businesses" prefetch={false} className="hover:text-cyan-400 transition-colors">Businesses</Link></li>
-              <li><Link href="/companies" prefetch={false} className="hover:text-cyan-400 transition-colors">Companies</Link></li>
-              <li><Link href="/jobs" prefetch={false} className="hover:text-cyan-400 transition-colors">Jobs</Link></li>
-              <li><Link href="/professionals" prefetch={false} className="hover:text-cyan-400 transition-colors">Professionals</Link></li>
-              <li><Link href="/search" prefetch={false} className="hover:text-cyan-400 transition-colors">Search</Link></li>
+              <li><Link href="/categories" className="hover:text-brand-400 transition-colors">All Categories</Link></li>
+              <li><Link href="/cities" className="hover:text-brand-400 transition-colors">All Cities</Link></li>
+              <li><Link href="/businesses" prefetch={false} className="hover:text-brand-400 transition-colors">Businesses</Link></li>
+              <li><Link href="/companies" prefetch={false} className="hover:text-brand-400 transition-colors">Companies</Link></li>
+              <li><Link href="/jobs" prefetch={false} className="hover:text-brand-400 transition-colors">Jobs</Link></li>
+              <li><Link href="/professionals" prefetch={false} className="hover:text-brand-400 transition-colors">Professionals</Link></li>
+              <li><Link href="/search" prefetch={false} className="hover:text-brand-400 transition-colors">Search</Link></li>
             </ul>
           </div>
 
           {/* Section 2: Major Cities */}
           <div>
-            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-cyan-400 flex items-center gap-2">
-              <MapPin className="w-4 h-4 text-cyan-400" />
+            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-brand-400 flex items-center gap-2">
+              <MapPin className="w-4 h-4 text-brand-400" />
               <span>Top Hubs</span>
             </h3>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/city/karachi" className="hover:text-cyan-400 transition-colors">Karachi Directory</Link></li>
-              <li><Link href="/city/lahore" className="hover:text-cyan-400 transition-colors">Lahore Directory</Link></li>
-              <li><Link href="/city/islamabad" className="hover:text-cyan-400 transition-colors">Islamabad Directory</Link></li>
-              <li><Link href="/city/rawalpindi" className="hover:text-cyan-400 transition-colors">Rawalpindi Directory</Link></li>
-              <li><Link href="/city/faisalabad" className="hover:text-cyan-400 transition-colors">Faisalabad Directory</Link></li>
-              <li><Link href="/city/multan" className="hover:text-cyan-400 transition-colors">Multan Directory</Link></li>
-              <li><Link href="/city/peshawar" className="hover:text-cyan-400 transition-colors">Peshawar Directory</Link></li>
+              <li><Link href="/city/karachi" className="hover:text-brand-400 transition-colors">Karachi Directory</Link></li>
+              <li><Link href="/city/lahore" className="hover:text-brand-400 transition-colors">Lahore Directory</Link></li>
+              <li><Link href="/city/islamabad" className="hover:text-brand-400 transition-colors">Islamabad Directory</Link></li>
+              <li><Link href="/city/rawalpindi" className="hover:text-brand-400 transition-colors">Rawalpindi Directory</Link></li>
+              <li><Link href="/city/faisalabad" className="hover:text-brand-400 transition-colors">Faisalabad Directory</Link></li>
+              <li><Link href="/city/multan" className="hover:text-brand-400 transition-colors">Multan Directory</Link></li>
+              <li><Link href="/city/peshawar" className="hover:text-brand-400 transition-colors">Peshawar Directory</Link></li>
             </ul>
           </div>
 
           {/* Section 3: Company & Trust */}
           <div>
-            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-violet-400 flex items-center gap-2">
-              <Globe className="w-4 h-4 text-violet-400" />
+            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-brand-400 flex items-center gap-2">
+              <Globe className="w-4 h-4 text-brand-400" />
               <span>Company</span>
             </h3>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/about" className="hover:text-violet-400 transition-colors">About Us</Link></li>
-              <li><Link href="/contact" className="hover:text-violet-400 transition-colors">Contact Us</Link></li>
-              <li><Link href="/careers" className="hover:text-violet-400 transition-colors">Careers</Link></li>
-              <li><Link href="/advertise-with-us" className="hover:text-violet-400 transition-colors">Advertise With Us</Link></li>
-              <li><Link href="/blog" className="hover:text-violet-400 transition-colors">Pakistan Business Blog</Link></li>
-              <li><Link href="/html-sitemap" className="hover:text-violet-400 transition-colors">HTML Sitemap</Link></li>
+              <li><Link href="/about" className="hover:text-brand-400 transition-colors">About Us</Link></li>
+              <li><Link href="/contact" className="hover:text-brand-400 transition-colors">Contact Us</Link></li>
+              <li><Link href="/careers" className="hover:text-brand-400 transition-colors">Careers</Link></li>
+              <li><Link href="/advertise-with-us" className="hover:text-brand-400 transition-colors">Advertise With Us</Link></li>
+              <li><Link href="/blog" className="hover:text-brand-400 transition-colors">Pakistan Business Blog</Link></li>
+              <li><Link href="/html-sitemap" className="hover:text-brand-400 transition-colors">HTML Sitemap</Link></li>
             </ul>
           </div>
 
           {/* Section 4: Support & FAQs */}
           <div>
-            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-cyan-400 flex items-center gap-2">
-              <HelpCircle className="w-4 h-4 text-cyan-400" />
+            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-brand-400 flex items-center gap-2">
+              <HelpCircle className="w-4 h-4 text-brand-400" />
               <span>Help & Support</span>
             </h3>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/help-center" className="hover:text-cyan-400 transition-colors">Help Center</Link></li>
-              <li><Link href="/support" className="hover:text-cyan-400 transition-colors">Customer Support</Link></li>
-              <li><Link href="/faqs" className="hover:text-cyan-400 transition-colors">FAQs</Link></li>
-              <li><Link href="/report-abuse" className="hover:text-cyan-400 transition-colors">Report Abuse</Link></li>
-              <li><Link href="/accessibility" className="hover:text-cyan-400 transition-colors">Accessibility Statement</Link></li>
+              <li><Link href="/help-center" className="hover:text-brand-400 transition-colors">Help Center</Link></li>
+              <li><Link href="/support" className="hover:text-brand-400 transition-colors">Customer Support</Link></li>
+              <li><Link href="/faqs" className="hover:text-brand-400 transition-colors">FAQs</Link></li>
+              <li><Link href="/report-abuse" className="hover:text-brand-400 transition-colors">Report Abuse</Link></li>
+              <li><Link href="/accessibility" className="hover:text-brand-400 transition-colors">Accessibility Statement</Link></li>
             </ul>
           </div>
 
           {/* Section 5: Policies & Legal */}
           <div>
-            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-purple-400 flex items-center gap-2">
-              <FileText className="w-4 h-4 text-purple-400" />
+            <h3 className="font-bold text-white text-sm tracking-wider uppercase mb-4 text-brand-400 flex items-center gap-2">
+              <FileText className="w-4 h-4 text-brand-400" />
               <span>Legal Policies</span>
             </h3>
             <ul className="space-y-2 text-xs text-slate-300">
-              <li><Link href="/privacy" className="hover:text-purple-400 transition-colors">Privacy Policy</Link></li>
-              <li><Link href="/terms" className="hover:text-purple-400 transition-colors">Terms & Conditions</Link></li>
-              <li><Link href="/cookie-policy" className="hover:text-purple-400 transition-colors">Cookie Policy</Link></li>
-              <li><Link href="/disclaimer" className="hover:text-purple-400 transition-colors">Disclaimer</Link></li>
-              <li><Link href="/editorial-policy" className="hover:text-purple-400 transition-colors">Editorial Policy</Link></li>
-              <li><Link href="/community-guidelines" className="hover:text-purple-400 transition-colors">Community Guidelines</Link></li>
-              <li><Link href="/business-listing-guidelines" className="hover:text-purple-400 transition-colors">Listing Guidelines</Link></li>
-              <li><Link href="/verification-policy" className="hover:text-purple-400 transition-colors">Verification Policy</Link></li>
-              <li><Link href="/refund-policy" className="hover:text-purple-400 transition-colors">Refund Policy</Link></li>
+              <li><Link href="/privacy" className="hover:text-brand-400 transition-colors">Privacy Policy</Link></li>
+              <li><Link href="/terms" className="hover:text-brand-400 transition-colors">Terms & Conditions</Link></li>
+              <li><Link href="/cookie-policy" className="hover:text-brand-400 transition-colors">Cookie Policy</Link></li>
+              <li><Link href="/disclaimer" className="hover:text-brand-400 transition-colors">Disclaimer</Link></li>
+              <li><Link href="/editorial-policy" className="hover:text-brand-400 transition-colors">Editorial Policy</Link></li>
+              <li><Link href="/community-guidelines" className="hover:text-brand-400 transition-colors">Community Guidelines</Link></li>
+              <li><Link href="/business-listing-guidelines" className="hover:text-brand-400 transition-colors">Listing Guidelines</Link></li>
+              <li><Link href="/verification-policy" className="hover:text-brand-400 transition-colors">Verification Policy</Link></li>
+              <li><Link href="/refund-policy" className="hover:text-brand-400 transition-colors">Refund Policy</Link></li>
             </ul>
           </div>
 

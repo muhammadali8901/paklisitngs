@@ -25,10 +25,10 @@ export default function PrivacyPage() {
 
         <div className="prose prose-blue max-w-none text-gray-700 leading-relaxed space-y-6">
           <p>
-            At <strong>PakListings</strong> (accessible via <a href="https://www.paklistings.com/" className="text-cyan-700 hover:underline">https://www.paklistings.com/</a>), the privacy and protection of our users, business owners, professionals, and visitors is of paramount importance. This Privacy Policy describes the types of personal and business information collected, recorded, and utilized by PakListings, as well as the safeguards and rights available to you.
+            At <strong>PakListings</strong> (accessible via <a href="https://www.paklistings.com/" className="text-brand-700 hover:underline">https://www.paklistings.com/</a>), the privacy and protection of our users, business owners, professionals, and visitors is of paramount importance. This Privacy Policy describes the types of personal and business information collected, recorded, and utilized by PakListings, as well as the safeguards and rights available to you.
           </p>
           <p>
-            If you have questions or require more information about our Privacy Policy, please contact our administrative team at <a href="mailto:admin@paklistings.com" className="text-cyan-700 hover:underline">admin@paklistings.com</a>.
+            If you have questions or require more information about our Privacy Policy, please contact our administrative team at <a href="mailto:admin@paklistings.com" className="text-brand-700 hover:underline">admin@paklistings.com</a>.
           </p>
           
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">1. Information We Collect</h2>
@@ -58,12 +58,12 @@ export default function PrivacyPage() {
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">3. Cookies</h2>
           <p>
-            PakListings uses essential session cookies and user preference cookies. Analytics tags (Google Analytics, Vercel Analytics and Microsoft Clarity) load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and set analytics cookies that those vendors process under their own terms. Vercel Speed Insights measures page performance without setting cookies. You can configure your web browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. For detailed technical information regarding the specific cookie categories utilized across our platform, please consult our dedicated <Link href="/cookie-policy" className="text-cyan-700 underline">Cookie Policy</Link>.
+            PakListings uses essential session cookies and user preference cookies. Analytics tags (Google Analytics, Vercel Analytics and Microsoft Clarity) load only after you accept &quot;Analytics &amp; Performance&quot; in the cookie banner, and set analytics cookies that those vendors process under their own terms. Vercel Speed Insights measures page performance without setting cookies. You can configure your web browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. For detailed technical information regarding the specific cookie categories utilized across our platform, please consult our dedicated <Link href="/cookie-policy" className="text-brand-700 underline">Cookie Policy</Link>.
           </p>
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">4. Advertising</h2>
           <p>
-            PakListings does not currently show third-party advertisements. If advertising is introduced, third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com/" className="text-cyan-700 underline">Google Ads Settings</a>, and you may opt out of a third-party vendor&apos;s use of cookies for personalised advertising by visiting <a href="https://www.aboutads.info/choices/" className="text-cyan-700 underline">aboutads.info</a>. This section will be updated before any advertising partner goes live on the site.
+            PakListings does not currently show third-party advertisements. If advertising is introduced, third-party vendors, including Google, may use cookies to serve ads based on your prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet. You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com/" className="text-brand-700 underline">Google Ads Settings</a>, and you may opt out of a third-party vendor&apos;s use of cookies for personalised advertising by visiting <a href="https://www.aboutads.info/choices/" className="text-brand-700 underline">aboutads.info</a>. This section will be updated before any advertising partner goes live on the site.
           </p>
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">5. European Economic Area (EEA), UK & Swiss User Rights</h2>
@@ -84,8 +84,8 @@ export default function PrivacyPage() {
           </p>
           <ul className="list-disc pl-5 space-y-2 text-sm text-gray-600">
             <li>Click the &quot;Claim Business&quot; button on your business profile to verify ownership.</li>
-            <li>Submit a ticket through our <Link href="/report-abuse" className="text-cyan-700 underline">Report Abuse Portal</Link>.</li>
-            <li>Email our data compliance desk directly at <a href="mailto:admin@paklistings.com" className="text-cyan-700 underline">admin@paklistings.com</a> with verification proof for prompt removal within 24–48 business hours.</li>
+            <li>Submit a ticket through our <Link href="/report-abuse" className="text-brand-700 underline">Report Abuse Portal</Link>.</li>
+            <li>Email our data compliance desk directly at <a href="mailto:admin@paklistings.com" className="text-brand-700 underline">admin@paklistings.com</a> with verification proof for prompt removal within 24–48 business hours.</li>
           </ul>
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">7. Data Security Safeguards</h2>
@@ -95,7 +95,7 @@ export default function PrivacyPage() {
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">8. Policy for Children</h2>
           <p>
-            PakListings does not knowingly collect or solicit personal identifiable information from children under the age of 13. If you believe your child has submitted personal information on our website, please notify us immediately at <a href="mailto:admin@paklistings.com" className="text-cyan-700 underline">admin@paklistings.com</a> and we will swiftly remove such data.
+            PakListings does not knowingly collect or solicit personal identifiable information from children under the age of 13. If you believe your child has submitted personal information on our website, please notify us immediately at <a href="mailto:admin@paklistings.com" className="text-brand-700 underline">admin@paklistings.com</a> and we will swiftly remove such data.
           </p>
 
           <h2 className="text-xl font-bold text-[#0F172A] pt-4">9. Contact Information</h2>
@@ -105,7 +105,7 @@ export default function PrivacyPage() {
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-1 text-slate-800">
             <p className="font-bold text-slate-900">PakListings Administration &amp; Data Compliance</p>
             <p>Office 303, Evacuee Trust Complex, F-5/1, Islamabad, Pakistan</p>
-            <p>Email: <a href="mailto:admin@paklistings.com" className="text-cyan-700 underline">admin@paklistings.com</a></p>
+            <p>Email: <a href="mailto:admin@paklistings.com" className="text-brand-700 underline">admin@paklistings.com</a></p>
             <p>Direct Inquiries / Support: +92 334 563 6230</p>
           </div>
         </div>

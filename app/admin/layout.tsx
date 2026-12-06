@@ -180,7 +180,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                   value={loginEmail}
                   onChange={(e) => setLoginEmail(e.target.value)}
                   placeholder="admin@paklistings.com"
-                  className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                  className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                 />
               </div>
             </div>
@@ -196,7 +196,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                   value={loginPassword}
                   onChange={(e) => setLoginPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full pl-10 pr-11 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-cyan-700"
+                  className="w-full pl-10 pr-11 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-brand-700"
                 />
                 <button
                   type="button"
@@ -212,14 +212,14 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             <button
               type="submit"
               disabled={loginBusy}
-              className="w-full py-3 bg-cyan-700 hover:bg-cyan-800 disabled:opacity-60 text-white font-bold text-sm rounded-xl transition-colors cursor-pointer"
+              className="w-full py-3 bg-brand-700 hover:bg-brand-800 disabled:opacity-60 text-white font-bold text-sm rounded-xl transition-colors cursor-pointer"
             >
               {loginBusy ? 'Signing in...' : 'Sign In to Admin Panel'}
             </button>
           </form>
 
           <div className="text-center">
-            <Link href="/" className="text-xs font-semibold text-slate-500 hover:text-cyan-700">
+            <Link href="/" className="text-xs font-semibold text-slate-500 hover:text-brand-700">
               ← Back to Home
             </Link>
           </div>
@@ -238,13 +238,13 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             This area is for PakListings administrators only. Your account does not have the admin role.
           </p>
           <div className="flex gap-3 justify-center pt-2">
-            <Link href="/" className="px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors">
+            <Link href="/" className="px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors">
               Back to Home
             </Link>
             <button
               type="button"
               onClick={handleSignOutStay}
-              className="px-6 py-3 bg-white border border-slate-200 hover:border-cyan-500 font-bold text-sm rounded-xl transition-colors cursor-pointer"
+              className="px-6 py-3 bg-white border border-slate-200 hover:border-brand-500 font-bold text-sm rounded-xl transition-colors cursor-pointer"
             >
               Sign Out
             </button>
@@ -270,7 +270,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                 key={href}
                 href={href}
                 className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition-colors ${
-                  active ? 'bg-cyan-700 text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white'
+                  active ? 'bg-brand-700 text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white'
                 }`}
               >
                 <Icon className="w-4 h-4 shrink-0" />

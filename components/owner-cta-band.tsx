@@ -18,7 +18,7 @@ export default function OwnerCtaBand({
         <div className="bg-slate-900 rounded-3xl p-8 sm:p-10 text-white flex flex-col lg:flex-row lg:items-center gap-6">
           <div className="flex-1 space-y-2">
             <h2 className="text-2xl font-extrabold tracking-tight flex items-center gap-2.5">
-              <Building2 className="w-6 h-6 text-cyan-400" />
+              <Building2 className="w-6 h-6 text-brand-400" />
               {title}
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed max-w-2xl">{text}</p>
@@ -26,7 +26,7 @@ export default function OwnerCtaBand({
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <Link
               href="/add-business" prefetch={false}
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-bold text-sm rounded-xl transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm rounded-xl transition-colors"
             >
               Add Your Business — PKR 99 <ArrowRight className="w-4 h-4" />
             </Link>
@@ -44,7 +44,7 @@ export default function OwnerCtaBand({
               <Link
                 key={link.href + link.label}
                 href={link.href}
-                className="px-3.5 py-2 bg-white border border-slate-200 rounded-xl hover:border-cyan-500 text-xs font-semibold text-slate-700 inline-flex items-center gap-1.5"
+                className="px-3.5 py-2 bg-white border border-slate-200 rounded-xl hover:border-brand-500 text-xs font-semibold text-slate-700 inline-flex items-center gap-1.5"
               >
                 {link.label}
                 <ArrowRight className="w-3 h-3 text-slate-400" />
