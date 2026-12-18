@@ -208,4 +208,8 @@ WEBSITE-INFO.txt
 *.docx
 *.zip
 docx_extracted/
-scratch/
+scratch/.open-next
+.wrangler
+.dev.vars*
+
+.open-next

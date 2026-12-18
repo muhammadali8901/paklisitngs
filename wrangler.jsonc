@@ -1,0 +1,23 @@
+{
+  // PakListings on Cloudflare Workers (OpenNext adapter)
+  // Build:  npx opennextjs-cloudflare build
+  // Deploy: npx opennextjs-cloudflare deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "paklistings",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // Env vars: set in Cloudflare dashboard (Workers > paklistings >
+  // Settings > Variables and Secrets). See
+  // paklistings-cloudflare-env.md for the full name list.
+  // For ISR cache persistence across deploys, add an R2 bucket binding
+  // named NEXT_INC_CACHE_R2_BUCKET and enable the R2 incremental cache
+  // in open-next.config.ts (optional, not required to deploy).
+}

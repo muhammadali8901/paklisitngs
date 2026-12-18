@@ -1,3 +1,8 @@
+import { initOpenNextCloudflareForDev } from '@opennextjs/cloudflare'
+
+// Cloudflare bindings (env vars etc.) available during `next dev`
+initOpenNextCloudflareForDev()
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   trailingSlash: true,
@@ -36,6 +41,11 @@ const nextConfig = {
   },
 
   images: {
+    // Cloudflare Workers has no built-in Next.js image optimizer;
+    // serve images directly from their source CDN (Firebase/Unsplash)
+    // instead of /_next/image. Re-enable optimization only with a
+    // Cloudflare Images binding.
+    unoptimized: true,
     formats: ['image/avif', 'image/webp'],
     minimumCacheTTL: 31536000,
     deviceSizes: [640, 750, 828, 1080, 1200],
