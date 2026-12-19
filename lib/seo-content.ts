@@ -348,6 +348,13 @@ export function detailTitle(name: string, label: string | undefined, city: strin
   const cityLabel = city || 'Pakistan'
   const dropped = `${name} in ${cityLabel} | PakListings`
   const candidates: string[] = []
+  // CTR: searchers for a business name want the phone number, so when
+  // a phone exists the phone/contact title wins over the category one.
+  if (hasPhone) {
+    candidates.push(`${name} ${cityLabel} Phone Number & Address | PakListings`)
+    candidates.push(`${name} in ${cityLabel}: Phone Number & Address | PakListings`)
+    candidates.push(`${name} in ${cityLabel}: Phone, Address & Hours | PakListings`)
+  }
   if (label) {
     candidates.push(`${name} — ${label} in ${cityLabel} | PakListings`)
     const extender = /services$/i.test(label) ? 'Providers' : 'Services'

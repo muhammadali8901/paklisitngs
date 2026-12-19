@@ -14,8 +14,8 @@ import { getFeaturedBusinessCards } from '@/lib/public-listings'
 import { BLOG_POSTS } from '@/lib/blog-data'
 
 export const metadata: Metadata = {
-  title: "Pakistan Business Directory – Find Companies | PakListings",
-  description: "Find companies, suppliers and local services across 183 cities on PakListings, the Pakistan business directory — or list your business from PKR 99, one-time.",
+  title: "Pakistan Business Directory: Phone Numbers & WhatsApp | PakListings",
+  description: "Call companies, suppliers and local services across 183 cities. Phone numbers and WhatsApp shown openly on PakListings, Pakistan business directory. List from PKR 99.",
   alternates: {
     canonical: 'https://www.paklistings.com/',
     types: {
@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Pakistan Business Directory – Find Companies | PakListings",
-    description: "Find companies, suppliers and local services across 183 cities on PakListings, the Pakistan business directory — or list your business from PKR 99, one-time.",
+    title: "Pakistan Business Directory: Phone Numbers & WhatsApp | PakListings",
+    description: "Call companies, suppliers and local services across 183 cities. Phone numbers and WhatsApp shown openly on PakListings, Pakistan business directory. List from PKR 99.",
     url: 'https://www.paklistings.com/',
     siteName: 'PakListings',
     locale: 'en_PK',
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Pakistan Business Directory – Find Companies | PakListings",
-    description: "Find companies, suppliers and local services across 183 cities on PakListings, the Pakistan business directory — or list your business from PKR 99, one-time.",
+    title: "Pakistan Business Directory: Phone Numbers & WhatsApp | PakListings",
+    description: "Call companies, suppliers and local services across 183 cities. Phone numbers and WhatsApp shown openly on PakListings, Pakistan business directory. List from PKR 99.",
   },
 }
 
