@@ -2,7 +2,14 @@ import { MetadataRoute } from 'next'
 import { CATEGORIES, CITIES, TOP_CITIES } from '@/lib/data'
 import { BLOG_POSTS } from '@/lib/blog-data'
 import { SEED_BUSINESSES } from '@/lib/seed-businesses'
-import { getSitemapGapData, getApprovedJobCards, getApprovedProfessionalCards } from '@/lib/public-listings'
+
+// NOTE: '@/lib/public-listings' is imported dynamically inside
+// sitemap() below, never statically. That module pulls in the
+// Firebase SDK; if its import/init ever throws or hangs on the
+// Cloudflare Workers runtime, a static import would take the
+// whole sitemap down with a 500 before any fallback could run.
+// Dynamic import + try/catch + timeout keeps the static/seed
+// sitemap alive no matter what Firestore does (fail-safe).
 
 const BASE = 'https://www.paklistings.com'
 
@@ -13,6 +20,23 @@ function canonicalUrl(path: string): string {
 
 function citySlug(name: string): string {
   return name.toLowerCase().replace(/\s+/g, '-')
+}
+
+/** Resolve to fallback if the promise rejects or takes too long. */
+async function withTimeout<T>(promise: Promise<T>, ms: number, fallback: T): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined
+  try {
+    return await Promise.race([
+      promise,
+      new Promise<T>((resolve) => {
+        timer = setTimeout(() => resolve(fallback), ms)
+      }),
+    ])
+  } catch {
+    return fallback
+  } finally {
+    if (timer) clearTimeout(timer)
+  }
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -128,7 +152,43 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   //  - area pages that have at least one matching listing.
   // If the Firestore read fails, only seed-backed combos are added
   // and no owner slugs or area pages appear — fail-soft by design.
-  const gapData = await getSitemapGapData()
+  // Fail-safe dynamic data: any Firestore/import failure or hang
+  // falls back to seed-backed combos only, so the sitemap always
+  // returns 200 with the static + seed URLs.
+  type GapData = {
+    listingBackedCombos: { citySlug: string; categoryId: string }[]
+    ownerBusinessSlugs: string[]
+    ownerCompanySlugs: string[]
+    areaPages: { citySlug: string; areaSlug: string }[]
+  }
+  const seedGapData: GapData = {
+    listingBackedCombos: [...seededCityCategories].map((key) => {
+      const [city, categoryId] = key.split('/')
+      return { citySlug: city, categoryId }
+    }),
+    ownerBusinessSlugs: [],
+    ownerCompanySlugs: [],
+    areaPages: [],
+  }
+  let gapData: GapData = seedGapData
+  let jobCards: { slug?: string }[] = []
+  let professionalCards: { slug?: string }[] = []
+  try {
+    const listings = await withTimeout(
+      import('@/lib/public-listings'),
+      8000,
+      null as typeof import('@/lib/public-listings') | null
+    )
+    if (listings) {
+      gapData = await withTimeout(listings.getSitemapGapData(), 10000, seedGapData)
+      jobCards = await withTimeout(listings.getApprovedJobCards(), 8000, [])
+      professionalCards = await withTimeout(listings.getApprovedProfessionalCards(), 8000, [])
+    }
+  } catch {
+    gapData = seedGapData
+    jobCards = []
+    professionalCards = []
+  }
   const topCitySlugs = new Set(TOP_CITIES.map(citySlug))
   const gapCityCategoryRoutes = gapData.listingBackedCombos
     .filter((combo) => !topCitySlugs.has(combo.citySlug))
@@ -157,7 +217,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   // Approved public job posts (jobs have no release cycle).
-  const jobRoutes = (await getApprovedJobCards())
+  const jobRoutes = jobCards
     .filter((job) => job.slug)
     .map((job) => ({
       url: canonicalUrl(`/job/${job.slug}`),
@@ -166,7 +226,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }))
 
   // Approved public professional profiles (professionals have no release cycle).
-  const professionalRoutes = (await getApprovedProfessionalCards())
+  const professionalRoutes = professionalCards
     .filter((pro) => pro.slug)
     .map((pro) => ({
       url: canonicalUrl(`/professional/${pro.slug}`),
