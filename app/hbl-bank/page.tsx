@@ -50,7 +50,7 @@ import Footer from '@/components/footer'
 // Alfalah, live 2026-12-05, and Bank Al Habib, live on PakListings
 // 2026-12-06).
 
-const TITLE = 'HBL Helpline 111-111-425 | Contact Number & Email'
+const TITLE = 'HBL Complaints & Helpline 111-111-425 | Contact Number & Email'
 const DESCRIPTION =
   'HBL helpline 111-111-425 (24/7 phone banking). Email customer.care@hbl.com. Head office Habib Bank Plaza, Karachi. Find branches near you.'
 const CANONICAL = 'https://www.paklistings.com/hbl-bank'
@@ -164,7 +164,7 @@ export default function HblBankPage() {
         '@type': 'WebPage',
         '@id': 'https://www.paklistings.com/hbl-bank/#webpage',
         url: 'https://www.paklistings.com/hbl-bank',
-        name: 'HBL Helpline 111-111-425 | Contact Number & Email',
+        name: 'HBL Complaints & Helpline 111-111-425 | Contact Number & Email',
         description: DESCRIPTION,
         about: { '@id': 'https://www.hbl.com/#bank' },
         mainEntity: { '@id': 'https://www.hbl.com/#bank' },
@@ -250,7 +250,7 @@ export default function HblBankPage() {
               Complaints, Escalation &amp; 24/7 Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
-              HBL Helpline, Contact Number &amp; Email
+              HBL Complaints, Helpline &amp; Contact Number
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
               How to complain to HBL, escalate to the Banking Mohtasib if it

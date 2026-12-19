@@ -53,7 +53,7 @@ import Footer from '@/components/footer'
 // 2026-12-07/08, UBL, live on both sites 2026-12-08, and BOP, live on both
 // sites 2026-12-09).
 
-const TITLE = 'Askari Bank Helpline 111-000-787 | Contact Number & Email'
+const TITLE = 'Askari Bank Complaints & Helpline 111-000-787 | Contact Number & Email'
 const DESCRIPTION =
   'Askari Bank helpline 051-111-000-787 (UAN, 24/7). Complaints email support@askaribank.com.pk. Head office NPT Building, F-8 Markaz, Islamabad. Find branches near you.'
 const CANONICAL = 'https://www.paklistings.com/askari-bank'
@@ -161,7 +161,7 @@ export default function AskariBankPage() {
         '@type': 'WebPage',
         '@id': 'https://www.paklistings.com/askari-bank/#webpage',
         url: 'https://www.paklistings.com/askari-bank',
-        name: 'Askari Bank Helpline 111-000-787 | Contact Number & Email',
+        name: 'Askari Bank Complaints & Helpline 111-000-787 | Contact Number & Email',
         description: DESCRIPTION,
         about: { '@id': 'https://askaribank.com/#bank' },
         mainEntity: { '@id': 'https://askaribank.com/#bank' },
@@ -247,7 +247,7 @@ export default function AskariBankPage() {
               Complaints, Escalation &amp; Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
-              Askari Bank Helpline, Contact Number &amp; Email
+              Askari Bank Complaints, Helpline &amp; Contact Number
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
               How to complain to Askari Bank, escalate to the Banking Mohtasib

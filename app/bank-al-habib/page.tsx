@@ -41,7 +41,7 @@ import Footer from '@/components/footer'
 // Third page in the one-bank-per-day sequence (after Meezan Bank, live
 // 2026-12-04, and Bank Alfalah, live 2026-12-05).
 
-const TITLE = 'Bank Al Habib Helpline 111-014-014 | Contact Number & Email'
+const TITLE = 'Bank Al Habib Complaints & Helpline 111-014-014 | Contact Number & Email'
 const DESCRIPTION =
   'Bank Al Habib helpline 111-014-014 (24/7), toll-free 0800-00006. Email info@bankalhabib.com. Head office I.I. Chundrigar Road, Karachi. Find branches near you.'
 const CANONICAL = 'https://www.paklistings.com/bank-al-habib'
@@ -149,7 +149,7 @@ export default function BankAlHabibPage() {
         '@type': 'WebPage',
         '@id': 'https://www.paklistings.com/bank-al-habib/#webpage',
         url: 'https://www.paklistings.com/bank-al-habib',
-        name: 'Bank Al Habib Helpline 111-014-014 | Contact Number & Email',
+        name: 'Bank Al Habib Complaints & Helpline 111-014-014 | Contact Number & Email',
         description: DESCRIPTION,
         about: { '@id': 'https://www.bankalhabib.com/#bank' },
         mainEntity: { '@id': 'https://www.bankalhabib.com/#bank' },
@@ -242,7 +242,7 @@ export default function BankAlHabibPage() {
               Complaints, Escalation &amp; 24/7 Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
-              Bank Al Habib Helpline, Contact Number &amp; Email
+              Bank Al Habib Complaints, Helpline &amp; Contact Number
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
               How to complain to Bank Al Habib, escalate to the State Bank

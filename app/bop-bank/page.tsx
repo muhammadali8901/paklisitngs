@@ -47,7 +47,7 @@ import Footer from '@/components/footer'
 // live 2026-12-05, Bank Al Habib, live 2026-12-06/08, HBL, live 2026-12-07/08,
 // and UBL, live on both sites 2026-12-08).
 
-const TITLE = 'BOP Helpline 111-267-200 | Contact Number & Email'
+const TITLE = 'BOP Complaints & Helpline 111-267-200 | Contact Number & Email'
 const DESCRIPTION =
   'Bank of Punjab helpline 111-267-200 (UAN). Complaints email complaints@bop.com.pk. Head office BOP Tower, Gulberg III, Lahore. Find branches near you.'
 const CANONICAL = 'https://www.paklistings.com/bop-bank'
@@ -143,7 +143,7 @@ export default function BopBankPage() {
         '@type': 'WebPage',
         '@id': 'https://www.paklistings.com/bop-bank/#webpage',
         url: 'https://www.paklistings.com/bop-bank',
-        name: 'BOP Helpline 111-267-200 | Contact Number & Email',
+        name: 'BOP Complaints & Helpline 111-267-200 | Contact Number & Email',
         description: DESCRIPTION,
         about: { '@id': 'https://www.bop.com.pk/#bank' },
         mainEntity: { '@id': 'https://www.bop.com.pk/#bank' },
@@ -230,7 +230,7 @@ export default function BopBankPage() {
               Complaints, Escalation &amp; Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
-              BOP Helpline, Contact Number &amp; Email
+              BOP Complaints, Helpline &amp; Contact Number
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
               How to complain to Bank of Punjab, escalate to the Banking

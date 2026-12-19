@@ -48,7 +48,7 @@ import Footer from '@/components/footer'
 // Alfalah, live 2026-12-05, Bank Al Habib, live on PakListings 2026-12-06,
 // and HBL, live on PakListings 2026-12-07).
 
-const TITLE = 'UBL Helpline 111-825-888 | Contact Number & Email'
+const TITLE = 'UBL Complaints & Helpline 111-825-888 | Contact Number & Email'
 const DESCRIPTION =
   'UBL helpline 111-825-888 (24/7 contact center). Email customer.services@ubl.com.pk. Head office UBL Tower, Karachi. Find branches near you.'
 const CANONICAL = 'https://www.paklistings.com/ubl-bank'
@@ -150,7 +150,7 @@ export default function UblBankPage() {
         '@type': 'WebPage',
         '@id': 'https://www.paklistings.com/ubl-bank/#webpage',
         url: 'https://www.paklistings.com/ubl-bank',
-        name: 'UBL Helpline 111-825-888 | Contact Number & Email',
+        name: 'UBL Complaints & Helpline 111-825-888 | Contact Number & Email',
         description: DESCRIPTION,
         about: { '@id': 'https://www.ubldigital.com/#bank' },
         mainEntity: { '@id': 'https://www.ubldigital.com/#bank' },
@@ -236,7 +236,7 @@ export default function UblBankPage() {
               Complaints, Escalation &amp; 24/7 Helpline
             </p>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-4xl mx-auto">
-              UBL Helpline, Contact Number &amp; Email
+              UBL Complaints, Helpline &amp; Contact Number
             </h1>
             <p className="mt-4 text-base sm:text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
               How to complain to UBL, escalate to the Banking Mohtasib if it

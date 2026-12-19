@@ -28,14 +28,14 @@ import Footer from '@/components/footer'
 // link himself in Google Search Console.
 
 export const metadata: Metadata = {
-  title: 'Bank Alfalah Helpline 111-225-111 | Contact Number & Email',
+  title: 'Bank Alfalah Complaints & Helpline 111-225-111 | Contact Number & Email',
   description:
     'Bank Alfalah helpline 111-225-111 (24/7). Email contactus@bankalfalah.com. Head office, I.I. Chundrigar Road, Karachi. Find branches near you.',
   alternates: {
     canonical: 'https://www.paklistings.com/bank-alfalah/',
   },
   openGraph: {
-    title: 'Bank Alfalah Helpline 111-225-111 | Contact Number & Email',
+    title: 'Bank Alfalah Complaints & Helpline 111-225-111 | Contact Number & Email',
     description:
       'Bank Alfalah helpline 111-225-111 (24/7). Email contactus@bankalfalah.com. Head office, I.I. Chundrigar Road, Karachi. Find branches near you.',
     url: 'https://www.paklistings.com/bank-alfalah/',
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Bank Alfalah Helpline 111-225-111 | Contact Number & Email',
+    title: 'Bank Alfalah Complaints & Helpline 111-225-111 | Contact Number & Email',
     description:
       'Bank Alfalah helpline 111-225-111 (24/7). Email contactus@bankalfalah.com. Head office, I.I. Chundrigar Road, Karachi. Find branches near you.',
   },
@@ -157,7 +157,7 @@ export default function BankAlfalahPage() {
                 24/7 Helpline
               </span>
               <h1 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-5xl">
-                Bank Alfalah Helpline, Contact Number &amp; Email
+                Bank Alfalah Complaints, Helpline &amp; Contact Number
               </h1>
               <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
                 Bank Alfalah has 1,200+ branches in 250+ cities. Call the

@@ -16,14 +16,14 @@ import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
 
 export const metadata: Metadata = {
-  title: 'Meezan Bank Helpline 111-331-331 | Contact Number & Email',
+  title: 'Meezan Bank Complaints & Helpline 111-331-331 | Contact Number & Email',
   description:
     'Meezan Bank helpline 111-331-331 (24/7) & 111-331-332. Email info@meezanbank.com. Head office Meezan House, Karachi. Find branches near you.',
   alternates: {
     canonical: 'https://www.paklistings.com/meezan-bank/',
   },
   openGraph: {
-    title: 'Meezan Bank Helpline 111-331-331 | Contact Number & Email',
+    title: 'Meezan Bank Complaints & Helpline 111-331-331 | Contact Number & Email',
     description:
       'Meezan Bank helpline 111-331-331 (24/7) & 111-331-332. Email info@meezanbank.com. Head office Meezan House, Karachi. Find branches near you.',
     url: 'https://www.paklistings.com/meezan-bank/',
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Meezan Bank Helpline 111-331-331 | Contact Number & Email',
+    title: 'Meezan Bank Complaints & Helpline 111-331-331 | Contact Number & Email',
     description:
       'Meezan Bank helpline 111-331-331 (24/7) & 111-331-332. Email info@meezanbank.com. Head office Meezan House, Karachi. Find branches near you.',
   },
@@ -138,7 +138,7 @@ export default function MeezanBankPage() {
                 24/7 Helpline
               </span>
               <h1 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-5xl">
-                Meezan Bank Helpline, Contact Number &amp; Email
+                Meezan Bank Complaints, Helpline &amp; Contact Number
               </h1>
               <p className="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
                 Meezan Bank is Pakistan&rsquo;s first and largest Islamic bank,
