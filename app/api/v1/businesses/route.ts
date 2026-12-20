@@ -37,7 +37,7 @@ export async function GET(req: Request) {
       page,
       perPage,
     })
-    return apiJson(result, headers)
+    return apiJson(result, { ...headers, 'Cache-Control': 'public, max-age=60, s-maxage=300, stale-while-revalidate=3600' })
   } catch {
     return apiError(
       'internal_error',

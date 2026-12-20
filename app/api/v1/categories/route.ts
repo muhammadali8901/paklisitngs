@@ -6,5 +6,5 @@ export const dynamic = 'force-dynamic'
 export async function GET(req: Request) {
   const { limited, headers } = checkApiRateLimit(req)
   if (limited) return limited
-  return apiJson({ data: getApiCategories() }, headers)
+  return apiJson({ data: getApiCategories() }, { ...headers, 'Cache-Control': 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800' })
 }

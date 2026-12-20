@@ -118,6 +118,17 @@ const nextConfig = {
         ],
       },
       {
+        // Sitemap/robots change at most weekly: let the edge cache them
+        // instead of invoking the Worker on every bot fetch.
+        source: '/(sitemap.xml|robots.txt)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800',
+          },
+        ],
+      },
+      {
         source: '/((?!_next|api).*)',
         headers: [
           {

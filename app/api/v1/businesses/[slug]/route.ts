@@ -23,7 +23,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ slug: st
         headers
       )
     }
-    return apiJson(business, headers)
+    return apiJson(business, { ...headers, 'Cache-Control': 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400' })
   } catch {
     return apiError(
       'internal_error',

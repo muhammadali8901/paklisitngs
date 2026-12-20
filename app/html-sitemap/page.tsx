@@ -5,6 +5,8 @@ import Footer from '@/components/footer'
 import { CATEGORIES, TOP_CITIES, CITIES } from '@/lib/data'
 import { BLOG_POSTS } from '@/lib/blog-data'
 
+export const revalidate = 604800
+
 export const metadata: Metadata = {
   title: 'PakListings Sitemap – All Pages, Categories & Cities',
   description: 'Every PakListings page in one place: core pages, all 24 business categories, 183 city guides, top city-by-category pages, policies and every blog article.',

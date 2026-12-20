@@ -13,6 +13,9 @@ import FeaturedBadge from '@/components/featured-badge'
 import { getFeaturedBusinessCards } from '@/lib/public-listings'
 import { BLOG_POSTS } from '@/lib/blog-data'
 
+// ISR: homepage (incl. featured cards) cached, refreshed weekly.
+export const revalidate = 604800
+
 export const metadata: Metadata = {
   title: "Pakistan Business Directory: Phone Numbers & WhatsApp | PakListings",
   description: "Call companies, suppliers and local services across 183 cities. Phone numbers and WhatsApp shown openly on PakListings, Pakistan business directory. List from PKR 99.",
