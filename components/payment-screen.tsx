@@ -1,10 +1,10 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { db } from '@/lib/firebase'
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore'
 import { compressImageToDataUrl } from '@/lib/compress-image'
-import { Copy, Check, Upload, ShieldCheck, Wallet, ImagePlus, X } from 'lucide-react'
+import { Copy, Check, Upload, ShieldCheck, Wallet, ImagePlus, X, MessageCircle, BadgeCheck, Link2 } from 'lucide-react'
 import { toast } from 'sonner'
 import { TIERS, formatPKR, type ListingTier, type ListingType } from '@/lib/tiers'
 import { PAYMENT_METHODS, type PaymentMethodId } from '@/lib/payment-methods'
@@ -43,6 +43,25 @@ export default function PaymentScreen({
   const [copied, setCopied] = useState<string | null>(null)
   const [uploading, setUploading] = useState(false)
   const [previewUrl, setPreviewUrl] = useState<string | null>(null)
+  // Post-submit only: set after the proof is saved, so this offer is
+  // never part of the initial page render. The parent's onSubmitted
+  // (confirmation emails + dashboard redirect) runs when the buyer
+  // closes this screen, otherwise the redirect would unmount it
+  // before it could be seen.
+  const [submitted, setSubmitted] = useState(false)
+  const [finishing, setFinishing] = useState(false)
+  const finishedRef = useRef(false)
+
+  const finish = async () => {
+    if (finishedRef.current) return
+    finishedRef.current = true
+    setFinishing(true)
+    try {
+      await onSubmitted()
+    } finally {
+      setFinishing(false)
+    }
+  }
 
   const def = TIERS[tier]
   const selected = PAYMENT_METHODS.find((m) => m.id === method) || PAYMENT_METHODS[0]
@@ -117,7 +136,7 @@ export default function PaymentScreen({
         amount: def.price,
       })
       toast.success('Payment proof submitted — we will email you once it is verified.')
-      await onSubmitted()
+      setSubmitted(true)
     } catch (err: any) {
       toast.error(`Upload failed: ${safeErrorMessage(err)}`)
     } finally {
@@ -283,6 +302,69 @@ export default function PaymentScreen({
           <span>{uploading ? 'Uploading...' : 'Submit Payment Proof'}</span>
         </button>
       </form>
+
+      {submitted && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 px-4 py-6"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="post-submit-offer-title"
+        >
+          <div className="relative w-full max-w-md rounded-3xl bg-white p-6 shadow-2xl sm:p-8">
+            <button
+              type="button"
+              onClick={() => void finish()}
+              disabled={finishing}
+              aria-label="Close and continue"
+              className="absolute right-4 top-4 inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 transition-colors hover:border-slate-300 hover:text-slate-800 disabled:opacity-50 cursor-pointer"
+            >
+              <X className="h-4 w-4" />
+            </button>
+
+            <div className="text-center space-y-3">
+              <div className="inline-flex p-3 rounded-2xl bg-brand-50 text-brand-700">
+                <BadgeCheck className="w-7 h-7" />
+              </div>
+              <h2 id="post-submit-offer-title" className="text-xl font-extrabold text-slate-900">
+                Payment proof submitted!
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Shukriya, aap ka payment screenshot mil gaya hai. Hum verify karke aap ko email kar dein ge.
+              </p>
+            </div>
+
+            <div className="mt-5 rounded-2xl border border-brand-100 bg-brand-50 p-4 text-center space-y-2">
+              <p className="flex items-center justify-center gap-1.5 text-base font-extrabold text-slate-900">
+                <Link2 className="w-4 h-4 text-brand-700 shrink-0" />
+                Agar or backlinks chahiye, abhi baat karein
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Hum aap ki website ke liye 100 relevant, high quality backlinks reasonable price mein
+                bana sakte hain, indexing guarantee ke sath.
+              </p>
+            </div>
+
+            <a
+              href="https://wa.me/923345636230?text=Assalamualaikum%2C%20mujhe%20apni%20website%20ke%20liye%20100%20relevant%20high%20quality%20backlinks%20chahiye.%20Price%20bata%20dein."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-green-600 px-4 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-green-700"
+            >
+              <MessageCircle className="w-4 h-4 shrink-0" />
+              <span>WhatsApp par baat karein: 03345636230</span>
+            </a>
+
+            <button
+              type="button"
+              onClick={() => void finish()}
+              disabled={finishing}
+              className="mt-3 w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-slate-700 transition-colors hover:border-brand-300 hover:text-brand-800 disabled:opacity-50 cursor-pointer"
+            >
+              {finishing ? 'Please wait...' : 'Continue to dashboard'}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   )
 }
