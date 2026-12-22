@@ -322,36 +322,34 @@ export default function PaymentScreen({
             </button>
 
             <div className="text-center space-y-3">
-              <div className="inline-flex p-3 rounded-2xl bg-brand-50 text-brand-700">
+              <div className="inline-flex p-3 rounded-2xl bg-green-50 text-green-700">
                 <BadgeCheck className="w-7 h-7" />
               </div>
               <h2 id="post-submit-offer-title" className="text-xl font-extrabold text-slate-900">
-                Payment proof submitted!
+                🎉 Congratulations!
               </h2>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                Shukriya, aap ka payment screenshot mil gaya hai. Hum verify karke aap ko email kar dein ge.
-              </p>
             </div>
 
-            <div className="mt-5 rounded-2xl border border-brand-100 bg-brand-50 p-4 text-center space-y-2">
-              <p className="flex items-center justify-center gap-1.5 text-base font-extrabold text-slate-900">
-                <Link2 className="w-4 h-4 text-brand-700 shrink-0" />
-                Agar or backlinks chahiye, abhi baat karein
+            <div className="mt-5 rounded-2xl border border-green-200 bg-green-50 p-4 text-center space-y-3">
+              <p dir="rtl" lang="ur" className="text-base text-slate-800 leading-loose">
+                اگر آپ اپنی ویب سائٹ یا کاروبار کے لیے 100 ہائی اتھارٹی اور متعلقہ بیک لنکس چاہتے ہیں تو ابھی ہم سے رابطہ کریں، ہم آپ کو مناسب قیمت میں بیک لنکس فراہم کریں گے۔
               </p>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                Hum aap ki website ke liye 100 relevant, high quality backlinks reasonable price mein
-                bana sakte hain, indexing guarantee ke sath.
+              <p className="flex items-start justify-center gap-1.5 text-sm text-slate-700 leading-relaxed">
+                <Link2 className="mt-0.5 w-4 h-4 text-green-700 shrink-0" />
+                <span>
+                  If you want 100 high-authority and relevant backlinks for your website or business, contact us now, we will provide you backlinks at a reasonable price.
+                </span>
               </p>
             </div>
 
             <a
-              href="https://wa.me/923345636230?text=Assalamualaikum%2C%20mujhe%20apni%20website%20ke%20liye%20100%20relevant%20high%20quality%20backlinks%20chahiye.%20Price%20bata%20dein."
+              href="https://wa.me/923345636230?text=Hello%2C%20I%20want%20100%20high-authority%20and%20relevant%20backlinks%20for%20my%20website%20or%20business.%20Please%20share%20the%20price."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-green-600 px-4 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-green-700"
             >
               <MessageCircle className="w-4 h-4 shrink-0" />
-              <span>WhatsApp par baat karein: 03345636230</span>
+              <span>Chat on WhatsApp: 03345636230</span>
             </a>
 
             <button
