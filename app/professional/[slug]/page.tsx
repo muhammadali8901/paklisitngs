@@ -1,8 +1,9 @@
+import { cache } from 'react'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { MapPin, Phone, Mail, Globe, Clock, Briefcase, GraduationCap, Languages, UserRound, ArrowLeft, Wrench, MessageCircle, Github, Linkedin, Facebook, ExternalLink, Star } from 'lucide-react'
-import { fetchProfessionalBySlug, fetchApprovedProfessionals, type ListingDoc } from '@/lib/public-listings'
+import { fetchProfessionalBySlug, fetchApprovedProfessionals, pickPublicFields, type ListingDoc } from '@/lib/public-listings'
 import { applyPendingEdit } from '@/lib/edit-requests'
 import { isValidProject } from '@/lib/tiers'
 import { pickTitleInRange, fitMetaDescription } from '@/lib/seo-content'
@@ -20,14 +21,23 @@ export async function generateStaticParams() {
   return rows.filter((r) => typeof r.data?.slug === 'string' && r.data.slug).map((r) => ({ slug: r.data.slug as string }))
 }
 
-async function loadProfessional(slug: string): Promise<ListingDoc | null> {
+// Whitelist public fields only (after the pending-edit merge) — raw
+// docs carry ownerId, tier, paymentStatus and rejection fields.
+// cache(): metadata + page share one read per request.
+const PUBLIC_PROFESSIONAL_FIELDS = [
+  'name', 'slug', 'profession', 'specialization', 'headline', 'city',
+  'phone', 'whatsapp', 'email', 'website', 'address', 'description',
+  'experience', 'skills', 'services', 'education', 'languages',
+  'projects', 'github', 'linkedin', 'facebook', 'portfolioUrl', 'featured',
+]
+const loadProfessional = cache(async (slug: string): Promise<ListingDoc | null> => {
   const row = await fetchProfessionalBySlug(slug)
   if (!row) return null
   // Merge any approved pending edit so the page shows the latest
   // approved details, exactly like the business/company/job pages.
   const merged = applyPendingEdit(row.data, 'professional', Date.now())
-  return { id: row.id, data: merged }
-}
+  return { id: row.id, data: pickPublicFields(merged, PUBLIC_PROFESSIONAL_FIELDS) }
+})
 
 function titleFor(name: string, profession: string, city: string): string {
   const raw = (v: unknown) => (typeof v === 'string' ? v : '')

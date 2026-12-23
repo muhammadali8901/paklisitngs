@@ -5,7 +5,7 @@ import BusinessDetailClient from '@/components/business-detail-client'
 import SeedBusinessDetail from '@/components/seed-business-detail'
 import { SEED_BUSINESSES, getSeedBusiness } from '@/lib/seed-businesses'
 import type { SeedBusiness } from '@/lib/seed-businesses'
-import { fetchBusinessBySlug } from '@/lib/public-listings'
+import { fetchBusinessBySlug, pickPublicFields } from '@/lib/public-listings'
 import { isReleased, releaseDateLabel } from '@/lib/release'
 import { detailTitle, fitMetaDescription } from '@/lib/seo-content'
 
@@ -40,10 +40,25 @@ export function generateStaticParams() {
 }
 
 /** One anonymous read per request, shared by metadata + page. Approved only. */
+// Whitelist: the raw Firestore doc also carries ownerId, ownerName,
+// tier, paymentStatus and rejection fields. Only public profile
+// fields may reach the client island (they serialize into the HTML
+// payload). approvedAt stays server-side for the release check and
+// is stripped before the client handoff below.
+const PUBLIC_BUSINESS_FIELDS = [
+  'name', 'slug', 'category', 'mainCategory', 'secondaryCategory',
+  'city', 'area', 'address', 'mapsUrl', 'phone', 'whatsapp', 'email',
+  'website', 'facebook', 'instagram', 'youtube', 'description',
+  'hours', 'services', 'products', 'tags', 'projects', 'featured',
+]
 const loadBusiness = cache(async (slug: string): Promise<any | null> => {
   const found = await fetchBusinessBySlug(slug)
   if (!found || found.data?.status !== 'approved') return null
-  return { id: found.id, ...found.data }
+  return {
+    id: found.id,
+    ...pickPublicFields(found.data, PUBLIC_BUSINESS_FIELDS),
+    approvedAt: found.data.approvedAt,
+  }
 })
 
 /**
@@ -218,7 +233,8 @@ export default async function BusinessDetailPage({
       releaseLabel: releaseDateLabel(Date.now()),
     }
   } else {
-    initialBusiness = business
+    const { approvedAt: _approvedAt, ...publicBusiness } = business
+    initialBusiness = publicBusiness
   }
   return (
     <BusinessDetailClient

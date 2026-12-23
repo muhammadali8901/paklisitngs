@@ -3,7 +3,10 @@
 // ------------------------------------------------------------
 // SERVER ONLY — import this module from server components
 // (app router pages), never from a 'use client' file. It reads
-// Firestore with the Web SDK from the server, so public listing
+// Firestore over the lightweight REST API (plain fetch, no Firebase
+// Web SDK in the Worker bundle — the SDK's import-time init of
+// Auth/Storage/Firestore made every uncached SSR listing page 500
+// on Cloudflare while cached/seed pages stayed 200), so public listing
 // pages render their data into the initial HTML and the browser
 // never issues a Firestore list query — the exposure the owner
 // flagged ("any visitor can download the full dataset") shrinks
@@ -16,8 +19,6 @@
 // the old client-side fetch had.
 // ============================================================
 
-import { db, isDummyFirebase } from '@/lib/firebase'
-import { collection, query, where, limit, getDocs } from 'firebase/firestore'
 import { SEED_BUSINESSES } from '@/lib/seed-businesses'
 import { CATEGORIES } from '@/lib/data'
 import { CITY_INFO } from '@/lib/seo-content'
@@ -48,78 +49,155 @@ export const SEED_CARDS: PublicBusinessCard[] = SEED_BUSINESSES.map((seed) => ({
   featured: false,
 }))
 
-/** Deep-convert Firestore Timestamps to epoch millis so results are plain serializable data. */
-function serializeValue(value: any): any {
-  if (value === null || value === undefined) return value ?? null
-  if (typeof value?.toMillis === 'function') {
-    try {
-      return value.toMillis()
-    } catch {
-      return null
-    }
+// ------------------------------------------------------------
+// Firestore REST read layer (no Firebase SDK on the server).
+// Unauthenticated runQuery: Firestore rules still apply, so only
+// status == 'approved' documents are readable — exactly the same
+// public visibility the SDK queries had. Project id is public
+// config (it ships in the client bundle); the env var wins when set.
+// ------------------------------------------------------------
+const FIRESTORE_PROJECT_ID =
+  process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID &&
+  process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID !== 'app-local'
+    ? process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    : 'pakpin-7c008'
+const FIRESTORE_API_KEY = process.env.NEXT_PUBLIC_FIREBASE_API_KEY || ''
+
+/** Decode one Firestore REST Value into plain JS (timestamps -> epoch millis). */
+function decodeValue(value: any): any {
+  if (!value || typeof value !== 'object') return null
+  if ('stringValue' in value) return value.stringValue
+  if ('integerValue' in value) return Number(value.integerValue)
+  if ('doubleValue' in value) return Number(value.doubleValue)
+  if ('booleanValue' in value) return value.booleanValue === true
+  if ('timestampValue' in value) {
+    const ms = Date.parse(value.timestampValue)
+    return Number.isNaN(ms) ? null : ms
   }
-  if (Array.isArray(value)) return value.map(serializeValue)
-  if (typeof value === 'object') {
-    if (value instanceof Date) return value.getTime()
+  if ('nullValue' in value) return null
+  if ('arrayValue' in value) {
+    const values = value.arrayValue?.values
+    return Array.isArray(values) ? values.map(decodeValue) : []
+  }
+  if ('mapValue' in value) {
+    const fields = value.mapValue?.fields || {}
     const out: Record<string, any> = {}
-    for (const [k, v] of Object.entries(value)) out[k] = serializeValue(v)
+    for (const [k, v] of Object.entries(fields)) out[k] = decodeValue(v)
     return out
   }
-  return value
+  if ('geoPointValue' in value) return value.geoPointValue
+  if ('referenceValue' in value) return value.referenceValue
+  return null
+}
+
+function decodeFields(fields: Record<string, any> | undefined): Record<string, any> {
+  const out: Record<string, any> = {}
+  for (const [k, v] of Object.entries(fields || {})) out[k] = decodeValue(v)
+  return out
+}
+
+type EqualityFilter = [field: string, value: string | boolean]
+
+/**
+ * Equality-filtered collection read via Firestore REST runQuery.
+ * Fail-soft: any network/rules/parse failure returns [] so callers
+ * keep their seed/static fallback, exactly as the SDK version did.
+ */
+async function runEqualityQuery(
+  collectionId: string,
+  filters: EqualityFilter[],
+  limitCount?: number
+): Promise<ListingDoc[]> {
+  try {
+    const fieldFilters = filters.map(([field, value]) => ({
+      fieldFilter: {
+        field: { fieldPath: field },
+        op: 'EQUAL',
+        value:
+          typeof value === 'boolean'
+            ? { booleanValue: value }
+            : { stringValue: value },
+      },
+    }))
+    const structuredQuery: Record<string, any> = {
+      from: [{ collectionId }],
+      where:
+        fieldFilters.length === 1
+          ? fieldFilters[0]
+          : { compositeFilter: { op: 'AND', filters: fieldFilters } },
+    }
+    if (limitCount) structuredQuery.limit = limitCount
+    const keyParam = FIRESTORE_API_KEY ? `?key=${FIRESTORE_API_KEY}` : ''
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 10000)
+    let res: Response
+    try {
+      res = await fetch(
+        `https://firestore.googleapis.com/v1/projects/${FIRESTORE_PROJECT_ID}/databases/(default)/documents:runQuery${keyParam}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ structuredQuery }),
+          signal: controller.signal,
+        }
+      )
+    } finally {
+      clearTimeout(timer)
+    }
+    if (!res.ok) return []
+    const rows = await res.json().catch(() => null)
+    if (!Array.isArray(rows)) return []
+    const out: ListingDoc[] = []
+    for (const row of rows) {
+      const doc = row?.document
+      if (!doc?.name) continue
+      out.push({ id: String(doc.name).split('/').pop() || '', data: decodeFields(doc.fields) })
+    }
+    return out
+  } catch {
+    return []
+  }
+}
+
+/**
+ * Whitelist copy of a listing document: only the named public fields
+ * survive. Raw Firestore docs carry ownerId, ownerName, tier,
+ * paymentStatus and rejection fields — those must never be handed
+ * to a client component (they serialize into the page payload).
+ */
+export function pickPublicFields(
+  data: Record<string, any> | null | undefined,
+  fields: string[]
+): Record<string, any> {
+  const out: Record<string, any> = {}
+  if (!data) return out
+  for (const field of fields) {
+    if (data[field] !== undefined) out[field] = data[field]
+  }
+  return out
 }
 
 export type ListingDoc = { id: string; data: any }
 
 /** All approved business documents (serialized). Release-cycle filtering stays with the caller. */
 export async function fetchApprovedBusinesses(): Promise<ListingDoc[]> {
-  if (isDummyFirebase) return []
-  try {
-    const snap = await getDocs(query(collection(db, 'businesses'), where('status', '==', 'approved')))
-    const rows: ListingDoc[] = []
-    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
-    return rows
-  } catch {
-    return []
-  }
+  return runEqualityQuery('businesses', [['status', 'approved']])
 }
 
 /** All approved company documents (serialized). */
 export async function fetchApprovedCompanies(): Promise<ListingDoc[]> {
-  if (isDummyFirebase) return []
-  try {
-    const snap = await getDocs(query(collection(db, 'companies'), where('status', '==', 'approved')))
-    const rows: ListingDoc[] = []
-    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
-    return rows
-  } catch {
-    return []
-  }
+  return runEqualityQuery('companies', [['status', 'approved']])
 }
 
 /** All approved job documents (serialized). Jobs have no release cycle — approved is public. */
 export async function fetchApprovedJobs(): Promise<ListingDoc[]> {
-  if (isDummyFirebase) return []
-  try {
-    const snap = await getDocs(query(collection(db, 'jobs'), where('status', '==', 'approved')))
-    const rows: ListingDoc[] = []
-    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
-    return rows
-  } catch {
-    return []
-  }
+  return runEqualityQuery('jobs', [['status', 'approved']])
 }
 
 /** One job document by slug (public single-document read), or null. */
 export async function fetchJobBySlug(slug: string): Promise<ListingDoc | null> {
-  if (isDummyFirebase) return null
-  try {
-    const snap = await getDocs(query(collection(db, 'jobs'), where('slug', '==', slug), where('status', '==', 'approved'), limit(1)))
-    if (snap.empty) return null
-    const d = snap.docs[0]
-    return { id: d.id, data: serializeValue(d.data()) }
-  } catch {
-    return null
-  }
+  const rows = await runEqualityQuery('jobs', [['slug', slug], ['status', 'approved']], 1)
+  return rows[0] ?? null
 }
 
 export type PublicJobCard = {
@@ -154,29 +232,18 @@ export async function getApprovedJobCards(): Promise<PublicJobCard[]> {
 
 /** All approved professional-profile documents (serialized). Professionals have no release cycle — approved is public. */
 export async function fetchApprovedProfessionals(): Promise<ListingDoc[]> {
-  if (isDummyFirebase) return []
-  try {
-    const snap = await getDocs(query(collection(db, 'professionals'), where('status', '==', 'approved')))
-    const rows: ListingDoc[] = []
-    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
-    return rows
-  } catch {
-    return []
-  }
+  return runEqualityQuery('professionals', [['status', 'approved']])
 }
 
 /** One professional-profile document by slug (public single-document read), or null. */
 export async function fetchProfessionalBySlug(slug: string): Promise<ListingDoc | null> {
-  if (isDummyFirebase) return null
   try {
     // The public read rule allows a professional document only
     // when status == 'approved', so the slug query must carry
     // the approved filter — a slug-only query is denied as a
     // whole (the 404 class fixed for businesses in Oct 2026).
-    const snap = await getDocs(query(collection(db, 'professionals'), where('slug', '==', slug), where('status', '==', 'approved'), limit(1)))
-    if (snap.empty) return null
-    const d = snap.docs[0]
-    return { id: d.id, data: serializeValue(d.data()) }
+    const rows = await runEqualityQuery('professionals', [['slug', slug], ['status', 'approved']], 1)
+    return rows[0] ?? null
   } catch {
     return null
   }
@@ -220,16 +287,14 @@ export async function getApprovedProfessionalCards(): Promise<PublicProfessional
 
 /** One business document by slug (public single-document read), or null. */
 export async function fetchBusinessBySlug(slug: string): Promise<ListingDoc | null> {
-  if (isDummyFirebase) return null
   try {
     // The public read rule allows a business document only when
     // status == 'approved', so the slug query must carry the approved
     // clause too — a slug-only query is denied as a whole and the
     // approved detail page would 404.
-    const snap = await getDocs(query(collection(db, 'businesses'), where('slug', '==', slug), where('status', '==', 'approved'), limit(1)))
-    if (snap.empty) return null
-    const d = snap.docs[0]
-    return { id: d.id, data: applyPendingEdit(serializeValue(d.data()), 'business', Date.now()) }
+    const rows = await runEqualityQuery('businesses', [['slug', slug], ['status', 'approved']], 1)
+    if (!rows[0]) return null
+    return { id: rows[0].id, data: applyPendingEdit(rows[0].data, 'business', Date.now()) }
   } catch {
     return null
   }
@@ -237,15 +302,13 @@ export async function fetchBusinessBySlug(slug: string): Promise<ListingDoc | nu
 
 /** One company document by slug (public single-document read), or null. */
 export async function fetchCompanyBySlug(slug: string): Promise<ListingDoc | null> {
-  if (isDummyFirebase) return null
   try {
     // Same approved-clause rule as fetchBusinessBySlug above: the
     // public read rule allows a company document only when
     // status == 'approved'.
-    const snap = await getDocs(query(collection(db, 'companies'), where('slug', '==', slug), where('status', '==', 'approved'), limit(1)))
-    if (snap.empty) return null
-    const d = snap.docs[0]
-    return { id: d.id, data: applyPendingEdit(serializeValue(d.data()), 'company', Date.now()) }
+    const rows = await runEqualityQuery('companies', [['slug', slug], ['status', 'approved']], 1)
+    if (!rows[0]) return null
+    return { id: rows[0].id, data: applyPendingEdit(rows[0].data, 'company', Date.now()) }
   } catch {
     return null
   }
@@ -367,17 +430,11 @@ export async function getMergedBusinessCards(): Promise<PublicBusinessCard[]> {
  * Fail-soft: empty array when Firestore is unreachable or denies.
  */
 export async function getFeaturedBusinessCards(limit = 8): Promise<PublicBusinessCard[]> {
-  if (isDummyFirebase) return []
   try {
-    const snap = await getDocs(
-      query(
-        collection(db, 'businesses'),
-        where('status', '==', 'approved'),
-        where('featured', '==', true)
-      )
-    )
-    const rows: ListingDoc[] = []
-    snap.forEach((d) => rows.push({ id: d.id, data: serializeValue(d.data()) }))
+    const rows = await runEqualityQuery('businesses', [
+      ['status', 'approved'],
+      ['featured', true],
+    ])
     const featuredAtOf = (r: ListingDoc): number =>
       typeof r.data?.featuredAt === 'number' ? r.data.featuredAt : 0
     return rows
@@ -543,14 +600,11 @@ export type UserBlogPost = {
 
 /** One approved community blog post by slug (Featured owners' posts), or null. */
 export async function fetchUserBlogPostBySlug(slug: string): Promise<UserBlogPost | null> {
-  if (isDummyFirebase) return null
   try {
-    const snap = await getDocs(
-      query(collection(db, 'blog_posts'), where('slug', '==', slug), where('status', '==', 'approved'), limit(1))
-    )
-    if (snap.empty) return null
-    const d = snap.docs[0]
-    const data = serializeValue(d.data())
+    const rows = await runEqualityQuery('blog_posts', [['slug', slug], ['status', 'approved']], 1)
+    if (!rows[0]) return null
+    const d = rows[0]
+    const data = d.data
     return {
       id: d.id,
       title: data.title || 'Untitled post',
@@ -568,12 +622,11 @@ export async function fetchUserBlogPostBySlug(slug: string): Promise<UserBlogPos
 
 /** All approved community blog posts, newest first. */
 export async function getApprovedUserBlogPosts(): Promise<UserBlogPost[]> {
-  if (isDummyFirebase) return []
   try {
-    const snap = await getDocs(query(collection(db, 'blog_posts'), where('status', '==', 'approved')))
+    const docs = await runEqualityQuery('blog_posts', [['status', 'approved']])
     const rows: UserBlogPost[] = []
-    snap.forEach((d) => {
-      const data = serializeValue(d.data())
+    docs.forEach((d) => {
+      const data = d.data
       rows.push({
         id: d.id,
         title: data.title || 'Untitled post',
@@ -613,12 +666,11 @@ export type ReviewAverage = { avg: number; count: number }
  */
 export async function getApprovedReviewAverages(): Promise<Map<string, ReviewAverage>> {
   const out = new Map<string, ReviewAverage>()
-  if (isDummyFirebase) return out
   try {
-    const snap = await getDocs(query(collection(db, 'reviews'), where('status', '==', 'approved')))
+    const docs = await runEqualityQuery('reviews', [['status', 'approved']])
     const sums = new Map<string, { sum: number; count: number }>()
-    snap.forEach((d) => {
-      const data = d.data() as any
+    docs.forEach((d) => {
+      const data = d.data as any
       const businessId = typeof data.businessId === 'string' ? data.businessId : ''
       const rating = Number(data.rating)
       if (!businessId || !(rating >= 1 && rating <= 5)) return

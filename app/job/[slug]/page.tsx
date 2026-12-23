@@ -5,7 +5,7 @@ import Link from 'next/link'
 import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
 import { MapPin, Briefcase, Banknote, Building2, ArrowLeft } from 'lucide-react'
-import { fetchJobBySlug } from '@/lib/public-listings'
+import { fetchJobBySlug, pickPublicFields } from '@/lib/public-listings'
 import { applyPendingEdit } from '@/lib/edit-requests'
 import { fitMetaDescription, pickTitleInRange, truncateTitleName } from '@/lib/seo-content'
 
@@ -29,11 +29,17 @@ import { fitMetaDescription, pickTitleInRange, truncateTitleName } from '@/lib/s
 export const revalidate = 604800
 
 /** One anonymous read per request, shared by metadata + page. */
+// Whitelist public fields only (after the pending-edit merge) — raw
+// docs carry ownerId, tier, paymentStatus and rejection fields.
+const PUBLIC_JOB_FIELDS = [
+  'title', 'slug', 'companyName', 'city', 'jobType', 'salaryRange',
+  'description', 'contact', 'createdAt', 'featured',
+]
 const loadJob = cache(async (slug: string): Promise<any | null> => {
   const found = await fetchJobBySlug(slug)
   if (!found || found.data?.status !== 'approved') return null
-  const raw = { id: found.id, ...found.data }
-  return applyPendingEdit(raw, 'job', Date.now())
+  const merged = applyPendingEdit({ ...found.data }, 'job', Date.now())
+  return { id: found.id, ...pickPublicFields(merged, PUBLIC_JOB_FIELDS) }
 })
 
 // Tails for topping up a short job description (150-160). All

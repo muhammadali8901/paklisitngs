@@ -5,7 +5,6 @@ import dynamic from 'next/dynamic'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { Analytics } from '@vercel/analytics/next'
 import BottomNav from '@/components/bottom-nav'
-import ProtectionGuard from '@/components/protection-guard'
 import { COOKIE_PREFS_KEY } from '@/components/cookie-consent-banner'
 
 // Deferred until after the page has loaded: the toast system and the cookie
@@ -21,6 +20,12 @@ const CookieConsentBanner = dynamic(
   () => import('@/components/cookie-consent-banner'),
   { ssr: false }
 )
+// ProtectionGuard renders null and only installs browser listeners
+// after mount — SSR-ing it in the root layout added Worker CPU to
+// every uncached dynamic page for zero HTML. Client-only now.
+const ProtectionGuard = dynamic(() => import('@/components/protection-guard'), {
+  ssr: false,
+})
 
 type IdleWindow = Window & {
   requestIdleCallback?: (

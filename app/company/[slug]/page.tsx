@@ -5,7 +5,7 @@ import Link from 'next/link'
 import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
 import { MapPin, Phone, Globe, Mail, ArrowLeft } from 'lucide-react'
-import { fetchCompanyBySlug } from '@/lib/public-listings'
+import { fetchCompanyBySlug, pickPublicFields } from '@/lib/public-listings'
 import { detailTitle, fitMetaDescription } from '@/lib/seo-content'
 
 // Company detail route — SERVER component (Round 3 parity with
@@ -27,10 +27,16 @@ import { detailTitle, fitMetaDescription } from '@/lib/seo-content'
 export const revalidate = 604800
 
 /** One anonymous read per request, shared by metadata + page. */
+// Whitelist public fields only — raw docs carry ownerId, tier,
+// paymentStatus and rejection fields that must not render/serialize.
+const PUBLIC_COMPANY_FIELDS = [
+  'name', 'slug', 'industry', 'category', 'city', 'phone', 'email',
+  'description', 'address', 'website', 'projects', 'featured',
+]
 const loadCompany = cache(async (slug: string): Promise<any | null> => {
   const found = await fetchCompanyBySlug(slug)
   if (!found || found.data?.status !== 'approved') return null
-  return { id: found.id, ...found.data }
+  return { id: found.id, ...pickPublicFields(found.data, PUBLIC_COMPANY_FIELDS) }
 })
 
 // Tails for topping up a short company description (150-160).
