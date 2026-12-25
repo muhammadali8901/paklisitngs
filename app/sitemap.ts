@@ -13,6 +13,10 @@ import { SEED_BUSINESSES } from '@/lib/seed-businesses'
 
 const BASE = 'https://www.paklistings.com'
 
+// CPU fix 2026-12-25: without this the sitemap was dynamic, so every
+// bot fetch re-ran 3 Firestore collection queries in the Worker.
+export const revalidate = 604800
+
 function canonicalUrl(path: string): string {
   if (path === '' || path === '/') return `${BASE}/`
   return `${BASE}${path.startsWith('/') ? path : `/${path}`}/`

@@ -133,7 +133,7 @@ export default async function CityCategoryPage(props: {
 
   const citySlug = cityToSlug(city)
   const listings = await getCachedCityCategoryCards(city, citySlug, cat.id, cat.name)
-  const averages = await getCachedReviewAverages()
+  const averages = listings.some(c => !c.id.startsWith('seed-')) ? await getCachedReviewAverages() : new Map()
   const topRated = getTopRatedCards(listings, averages)
   const info = CITY_INFO[city]
   const guide = generateCityCategoryContent(city, cat.id)

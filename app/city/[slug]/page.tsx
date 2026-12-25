@@ -90,7 +90,7 @@ export async function generateMetadata(props: {
   // actually has a top-rated section (real approved reviews);
   // otherwise the existing title stays, so the title never promises
   // a ranking the page does not show.
-  const averages = await getCachedReviewAverages()
+  const averages = cards.some(c => !c.id.startsWith('seed-')) ? await getCachedReviewAverages() : new Map()
   const topRated = getTopRatedCards(cards, averages)
   const title = topRated.length > 0 ? cityTitleBest(city) : cityTitle(city)
   const description = cityDescription(city, info?.province)
@@ -114,7 +114,7 @@ export default async function CityPage(props: {
 
   const slug = cityToSlug(city)
   const listings = await getCachedCityCards(city, slug)
-  const averages = await getCachedReviewAverages()
+  const averages = listings.some(c => !c.id.startsWith('seed-')) ? await getCachedReviewAverages() : new Map()
   const topRated = getTopRatedCards(listings, averages)
   const info = CITY_INFO[city]
   const copy = getCitySeoCopy(slug)

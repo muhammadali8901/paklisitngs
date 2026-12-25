@@ -480,7 +480,10 @@ export async function getCityCategoryCards(args: {
     featured: false,
   }))
 
-  const rows = await fetchApprovedBusinesses()
+  // CPU fix 2026-12-25: targeted city query instead of reading every
+  // approved business on each city x category render (bots crawl
+  // thousands of combos). Docs store display city names.
+  const rows = await runEqualityQuery('businesses', [['status','approved'],['city',city]])
   const now = Date.now()
   const cards: PublicBusinessCard[] = []
   for (const r of rows) {
@@ -534,7 +537,7 @@ export async function getCityCards(
     featured: false,
   }))
 
-  const rows = await fetchApprovedBusinesses()
+  const rows = await runEqualityQuery('businesses', [['status','approved'],['city',city]])
   const now = Date.now()
   const cards: PublicBusinessCard[] = []
   for (const r of rows) {
@@ -570,7 +573,12 @@ export async function getCategoryCards(
     featured: false,
   }))
 
-  const rows = await fetchApprovedBusinesses()
+  const [byName, byId] = await Promise.all([
+    runEqualityQuery('businesses', [['status','approved'],['category',categoryName]]),
+    categoryId !== categoryName ? runEqualityQuery('businesses', [['status','approved'],['category',categoryId]]) : Promise.resolve([] as ListingDoc[]),
+  ])
+  const seenIds = new Set<string>()
+  const rows = [...byName, ...byId].filter(r => !seenIds.has(r.id) && seenIds.add(r.id))
   const now = Date.now()
   const cards: PublicBusinessCard[] = []
   for (const r of rows) {
@@ -748,7 +756,7 @@ export async function getCityAreaCards(args: {
   areaName: string
 }): Promise<PublicBusinessCard[]> {
   const { city, citySlug, areaName } = args
-  const rows = await fetchApprovedBusinesses()
+  const rows = await runEqualityQuery('businesses', [['status','approved'],['city',city]])
   const now = Date.now()
   const cards: PublicBusinessCard[] = []
   for (const r of rows) {
