@@ -60,7 +60,7 @@ function cacheKey(request, url) {
 function ttlFor(url, status) {
   if (status === 404) return 600;
   if (url.pathname.startsWith("/api/v1/")) return 300;
-  return 86400;
+  return 604800;
 }
 
 export default {
@@ -105,6 +105,7 @@ export default {
         `public, max-age=0, s-maxage=${ttlFor(url, response.status)}, stale-while-revalidate=604800`
       );
       stored.headers.delete("set-cookie");
+      stored.headers.delete("vary");
       ctx.waitUntil(cache.put(key, stored));
     }
     const res = new Response(response.body, response);
