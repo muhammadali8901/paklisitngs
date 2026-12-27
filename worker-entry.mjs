@@ -28,7 +28,7 @@ const PRIVATE_PREFIXES = [
 ];
 
 function isCacheable(request, url) {
-  if (request.method !== "GET") return false;
+  if (request.method !== "GET" && request.method !== "HEAD") return false;
   if (request.headers.has("authorization")) return false;
   const p = url.pathname;
   if (PRIVATE_PREFIXES.some((prefix) => p === prefix || p.startsWith(prefix.endsWith("/") ? prefix : prefix + "/"))) return false;
@@ -40,7 +40,7 @@ function cacheKey(request, url) {
   const key = new URL(url.toString());
   // Tracking params must not fragment the cache.
   for (const name of [...key.searchParams.keys()]) {
-    if (name.startsWith("utm_") || name === "fbclid" || name === "gclid" || name === "msclkid") {
+    if (name.startsWith("utm_") || name === "fbclid" || name === "gclid" || name === "msclkid" || name === "_rsc") {
       key.searchParams.delete(name);
     }
   }
@@ -81,7 +81,7 @@ export default {
     const key = cacheKey(request, url);
     const hit = await cache.match(key);
     if (hit) {
-      const res = new Response(hit.body, hit);
+      const res = new Response(request.method === "HEAD" ? null : hit.body, hit);
       res.headers.set("x-edge-cache", "HIT");
       return res;
     }
@@ -95,6 +95,7 @@ export default {
       contentType.includes("text/plain") ||
       contentType.includes("text/x-component");
     if (
+      request.method === "GET" &&
       (response.status === 200 || response.status === 404) &&
       cacheableType &&
       !response.headers.has("set-cookie")
