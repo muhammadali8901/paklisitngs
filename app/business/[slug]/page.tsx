@@ -33,7 +33,7 @@ import { detailTitle, fitMetaDescription } from '@/lib/seo-content'
 export const dynamicParams = true
 
 // A newly approved/released listing should appear without a rebuild.
-export const revalidate = 63072000
+export const revalidate = 300
 
 export function generateStaticParams() {
   return SEED_BUSINESSES.map((b) => ({ slug: b.slug }))

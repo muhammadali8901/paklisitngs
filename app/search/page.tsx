@@ -14,7 +14,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 }
 
-export const revalidate = 604800
+export const revalidate = 3600
 
 async function buildLiveItems(): Promise<Result[]> {
   const items: Result[] = []

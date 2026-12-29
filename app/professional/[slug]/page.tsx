@@ -13,7 +13,7 @@ import { pickTitleInRange, fitMetaDescription } from '@/lib/seo-content'
 // so the detail page uses a short 1-hour cache: an approved
 // profile is viewable within the hour, and a 7-day cache would
 // serve a stale 404 for a week after approval.
-export const revalidate = 604800
+export const revalidate = 300
 export const dynamicParams = true
 
 export async function generateStaticParams() {

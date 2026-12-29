@@ -26,7 +26,7 @@ import { fitMetaDescription, pickTitleInRange, truncateTitleName } from '@/lib/s
 // job goes live immediately — a 7-day cache could serve a stale 404 for
 // a week after approval. (There is no /api/revalidate route and no
 // lib/revalidate.ts in PakListings; freshness comes from ISR only.)
-export const revalidate = 604800
+export const revalidate = 300
 
 /** One anonymous read per request, shared by metadata + page. */
 // Whitelist public fields only (after the pending-edit merge) — raw

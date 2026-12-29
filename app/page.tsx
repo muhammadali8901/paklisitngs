@@ -14,7 +14,7 @@ import { getFeaturedBusinessCards } from '@/lib/public-listings'
 import { BLOG_POSTS } from '@/lib/blog-data'
 
 // ISR: homepage (incl. featured cards) cached, refreshed weekly.
-export const revalidate = 604800
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: "Pakistan Business Directory: Phone Numbers & WhatsApp | PakListings",

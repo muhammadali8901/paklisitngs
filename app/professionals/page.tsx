@@ -5,7 +5,7 @@ import ProfessionalCard from '@/components/professional-card'
 import { getApprovedProfessionalCards } from '@/lib/public-listings'
 
 export const dynamic = 'force-static'
-export const revalidate = 604800
+export const revalidate = 3600
 
 export const metadata: Metadata = {
   title: 'Professionals in Pakistan — Find Experts | PakListings',

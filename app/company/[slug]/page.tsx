@@ -24,7 +24,7 @@ import { detailTitle, fitMetaDescription } from '@/lib/seo-content'
 // companies from their dashboard; admins from the admin panel.
 
 // A newly approved company should appear without a rebuild.
-export const revalidate = 604800
+export const revalidate = 300
 
 /** One anonymous read per request, shared by metadata + page. */
 // Whitelist public fields only — raw docs carry ownerId, tier,
