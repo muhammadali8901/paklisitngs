@@ -1,6 +1,7 @@
 // DRAFT — UBL (United Bank Limited) static contact page for PakListings (not yet placed).
 // Place at: ~/workspace/paklisitngs-live/app/ubl-bank/page.tsx
 // BEFORE placing, diff the layout/imports against
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // ~/workspace/paklisitngs-live/app/hbl-bank/page.tsx (live, Yelp red)
 // and match that file's component usage and red palette (#D32323 / #A91D1D).
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -474,6 +475,7 @@ export default function UblBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="UBL" phone="111-825-888" email="customer.services@ubl.com.pk" currentHref="/ubl-bank" />
       </main>
       <Footer />
     </>

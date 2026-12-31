@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 import Link from 'next/link'
 import {
   Building2,
@@ -391,6 +392,7 @@ export default function MeezanBankPage() {
             directly on its 24/7 helpline 111-331-331.
           </p>
         </section>
+        <BankComplaintGuide bank="Meezan Bank" phone="111-331-331" email="info@meezanbank.com" currentHref="/meezan-bank" />
       </main>
 
       <Footer />

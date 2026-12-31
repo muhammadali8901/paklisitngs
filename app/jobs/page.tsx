@@ -6,27 +6,18 @@ import { Briefcase, ArrowRight } from 'lucide-react'
 import { getApprovedJobCards } from '@/lib/public-listings'
 import JobCard from '@/components/job-card'
 
-export async function generateMetadata(): Promise<Metadata> {
-  const jobs = await getApprovedJobCards()
-  const title = 'Jobs in Pakistan – Open Roles & Salaries | PakListings'
-  const description =
-    'Browse approved job posts across Pakistan — full-time, part-time, contract, remote and internship roles with salary ranges and a direct contact to apply to.'
-  return {
-    title,
-    description,
-    ...(jobs.length === 0 ? { robots: { index: false, follow: false } } : {}),
-    alternates: {
-      canonical: 'https://www.paklistings.com/jobs/',
-    },
-    openGraph: {
-      title,
-      description,
-      url: 'https://www.paklistings.com/jobs/',
-      siteName: 'PakListings',
-      locale: 'en_PK',
-      type: 'website',
-    },
-  }
+export const metadata: Metadata = {
+  title: 'Jobs in Pakistan: Open Roles, Salaries and How to Post a Job | PakListings',
+  description: 'Browse approved job posts across Pakistan and learn how to post a job in Pakistan on PakListings, with salary ranges and a direct contact to apply to.',
+  alternates: { canonical: 'https://www.paklistings.com/jobs/' },
+  openGraph: {
+    title: 'Jobs in Pakistan: Open Roles, Salaries and How to Post a Job | PakListings',
+    description: 'Browse approved job posts across Pakistan and learn how to post a job in Pakistan on PakListings.',
+    url: 'https://www.paklistings.com/jobs/',
+    siteName: 'PakListings',
+    locale: 'en_PK',
+    type: 'website',
+  },
 }
 
 // SERVER component: approved job posts are fetched on the server, so
@@ -36,7 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export const revalidate = 3600
 
 export default async function JobsPage() {
-  const jobs = await getApprovedJobCards()
+  const jobs = await getApprovedJobCards().catch(() => [])
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] flex flex-col font-sans">
@@ -122,6 +113,17 @@ export default async function JobsPage() {
               </p>
             </div>
           </div>
+        </section>
+
+        <section className="mt-14 bg-white rounded-3xl border border-slate-200 p-8" aria-label="How to post a job in Pakistan">
+          <h2 className="font-extrabold text-slate-900 text-xl">How to post a job in Pakistan</h2>
+          <ol className="mt-4 space-y-3 text-sm leading-relaxed text-slate-600 list-decimal pl-5">
+            <li>Create your PakListings account and open the <Link href="/add-job" prefetch={false} className="font-bold text-brand-700 hover:underline">Post a Job</Link> form.</li>
+            <li>Write a clear job title, company name, city, job type and salary range where you can share one.</li>
+            <li>Add the responsibilities, required skills and a phone number or email where candidates can apply directly.</li>
+            <li>Submit the post for review. Approved job posts appear on this page, and candidates contact you directly.</li>
+          </ol>
+          <p className="mt-4 text-sm leading-relaxed text-slate-600">Looking for recruitment agencies in Pakistan? Browse the companies and businesses listed on PakListings and check each agency profile, city and contact number before you engage them. PakListings does not publish a top 10 list without real listings behind it.</p>
         </section>
       </main>
 

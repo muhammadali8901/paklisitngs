@@ -1,6 +1,7 @@
 // DRAFT — Bank Al Habib static contact page for PakListings (not yet placed).
 // Place at: ~/workspace/paklisitngs-live/app/bank-al-habib/page.tsx
 // BEFORE placing, diff the layout/imports against
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // ~/workspace/paklisitngs-live/app/meezan-bank/page.tsx (PL Meezan page)
 // and match that file's component usage.
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -488,6 +489,7 @@ export default function BankAlHabibPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="Bank Al Habib" phone="111-014-014" email="complaint@bankalhabib.com" currentHref="/bank-al-habib" />
       </main>
       <Footer />
     </>

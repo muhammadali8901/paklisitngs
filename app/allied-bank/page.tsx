@@ -1,6 +1,7 @@
 // DRAFT - Allied Bank static contact page for PakListings (not yet placed).
 // Place at: app/allied-bank/page.tsx in the PakListings repo
 // BEFORE placing, diff the layout/imports against the live PakListings bank
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // pages (Yelp red) and match that component usage and red palette
 // (#D32323 / #A91D1D), as with the MCB Bank PakListings draft.
 // QUEUE: prepared ahead of queue on 2026-12-16. MCB pages are built and HELD
@@ -519,6 +520,7 @@ export default function AlliedBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="Allied Bank" phone="111-225-225" email="complaint@abl.com" currentHref="/allied-bank" />
       </main>
       <Footer />
     </>

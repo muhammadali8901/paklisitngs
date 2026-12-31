@@ -1,6 +1,7 @@
 // DRAFT — HBL (Habib Bank Limited) static contact page for PakListings (not yet placed).
 // Place at: ~/workspace/paklisitngs-live/app/hbl-bank/page.tsx
 // BEFORE placing, diff the layout/imports against
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // ~/workspace/paklisitngs-live/app/bank-al-habib/page.tsx (live, Yelp red)
 // and match that file's component usage and red palette (#D32323 / #A91D1D).
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -493,6 +494,7 @@ export default function HblBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="HBL" phone="111-111-425" email="customer.complaints@hbl.com" currentHref="/hbl-bank" />
       </main>
       <Footer />
     </>

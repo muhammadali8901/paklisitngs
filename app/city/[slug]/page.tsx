@@ -105,6 +105,15 @@ export async function generateMetadata(props: {
   }
 }
 
+
+const TRADE_SECTIONS: Record<string, { heading: string; body: string; links: { label: string; href: string }[] }> = {
+  sialkot: { heading: 'Sialkot manufacturers: surgical, sports and leather', body: 'Sialkot is known for surgical instruments manufacturers, sports goods and leather products. Buyers comparing manufacturers in Sialkot should check the product range, export markets served, and whether the business is a manufacturer or a trader before placing a first order.', links: [{ label: 'Manufacturing in Sialkot', href: '/city/sialkot/manufacturing' }, { label: 'Healthcare in Sialkot', href: '/city/sialkot/healthcare' }, { label: 'Sports in Sialkot', href: '/city/sialkot/sports' }] },
+  karachi: { heading: 'Karachi trade: logistics, freight, customs and rice exporters', body: 'Karachi is the main port city for logistics companies, freight forwarders, customs clearing agents and rice exporters in Pakistan. Compare the routes and cargo types each firm handles, and confirm the contact number and office address before you hand over documents or goods.', links: [{ label: 'Logistics in Karachi', href: '/city/karachi/logistics' }, { label: 'Manufacturing in Karachi', href: '/city/karachi/manufacturing' }, { label: 'Agriculture in Karachi', href: '/city/karachi/agriculture' }] },
+  lahore: { heading: 'Lahore suppliers: chemical, printing, packaging and garments', body: 'Lahore has a deep base of chemical suppliers, printing press and packaging companies, and garment factories. For wholesale orders, ask about main products, minimum order, sample policy and delivery time, and start with a small first order.', links: [{ label: 'Manufacturing in Lahore', href: '/city/lahore/manufacturing' }, { label: 'Printing in Lahore', href: '/city/lahore/printing' }, { label: 'Retail in Lahore', href: '/city/lahore/retail' }] },
+  faisalabad: { heading: 'Faisalabad textile and fabric manufacturers', body: 'Faisalabad is the textile centre for fabric manufacturers and garment production in Pakistan. Buyers should compare fabric types, widths, finishes and minimum quantities, and confirm whether prices are per metre, per kilogram or per piece.', links: [{ label: 'Manufacturing in Faisalabad', href: '/city/faisalabad/manufacturing' }, { label: 'Retail in Faisalabad', href: '/city/faisalabad/retail' }] },
+  islamabad: { heading: 'Islamabad solar suppliers and logistics companies', body: 'Islamabad buyers search for solar panel suppliers and logistics companies serving the capital and Rawalpindi. For solar, compare panel and inverter brands, warranty terms given by the supplier, and after sales support before you pay.', links: [{ label: 'Solar in Islamabad', href: '/city/islamabad/solar-energy' }, { label: 'Logistics in Islamabad', href: '/city/islamabad/logistics' }] },
+}
+
 export default async function CityPage(props: {
   params: Promise<{ slug: string }>
 }) {
@@ -254,7 +263,7 @@ export default async function CityPage(props: {
               </h3>
               <p className="text-sm text-slate-500 max-w-md mx-auto">
                 This page is ready for its first {city} listing. If you run a business here,
-                add it for a one-time fee from PKR 99 and, once approved, your profile will appear here at the next weekly release.
+                add it for a one-time fee from PKR 99 and, once approved, your profile will appear here once approved.
               </p>
               <Link
                 href="/add-business"
@@ -303,6 +312,23 @@ export default async function CityPage(props: {
           )}
         </section>
 
+
+        {TRADE_SECTIONS[slug] && (
+          <section className="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div className="bg-white rounded-3xl border border-slate-200 p-8">
+              <h2 className="text-2xl font-extrabold text-slate-900">{TRADE_SECTIONS[slug].heading}</h2>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600 max-w-3xl">{TRADE_SECTIONS[slug].body}</p>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600 max-w-3xl">On every listing, check the main products and the contact number before you call or WhatsApp. If a price is not shown, ask the supplier for the latest wholesale price. PakListings does not invent prices or call a business verified without a real check.</p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {TRADE_SECTIONS[slug].links.map((l) => (
+                  <Link key={l.href} href={l.href} prefetch={false} className="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold hover:border-brand-500">{l.label}</Link>
+                ))}
+                <Link href="/blog/how-to-find-wholesale-suppliers-in-pakistan" prefetch={false} className="px-3.5 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">How to find wholesale suppliers in Pakistan</Link>
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* City guide */}
         <section className="bg-white py-14 px-4 sm:px-6 lg:px-8 border-y border-slate-200/80">
           <div className="max-w-4xl mx-auto">
@@ -350,7 +376,7 @@ export default async function CityPage(props: {
 
         <OwnerCtaBand
           title={`Run a business in ${city}? Get listed.`}
-          text={`Join the ${city} directory: create an account, complete the eight-step form, and once approved, your profile appears at the next weekly release — then on this page, in your category and in search. Listing costs a one-time fee from PKR 99.`}
+          text={`Join the ${city} directory: create an account, complete the eight-step form, and once approved, your profile appears once approved — then on this page, in your category and in search. Listing costs a one-time fee from PKR 99.`}
           links={[
             { label: `All businesses in ${city}`, href: '/businesses' },
             { label: 'Browse categories', href: '/categories' },

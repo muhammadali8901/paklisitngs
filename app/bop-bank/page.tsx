@@ -1,6 +1,7 @@
 // DRAFT — Bank of Punjab (BOP) static contact page for PakListings (not yet placed).
 // Place at: ~/workspace/paklisitngs-live/app/bop-bank/page.tsx
 // BEFORE placing, diff the layout/imports against
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // ~/workspace/paklisitngs-live/app/hbl-bank/page.tsx (live, Yelp red)
 // and match that file's component usage and red palette (#D32323 / #A91D1D).
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -480,6 +481,7 @@ export default function BopBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="Bank of Punjab" phone="111-267-200" email="complaints@bop.com.pk" currentHref="/bop-bank" />
       </main>
       <Footer />
     </>

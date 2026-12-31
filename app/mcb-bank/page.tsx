@@ -1,6 +1,7 @@
 // DRAFT - MCB Bank static contact page for PakListings (not yet placed).
 // Place at: app/mcb-bank/page.tsx in the PakListings repo
 // BEFORE placing, diff the layout/imports against the live PakListings bank
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // pages (Yelp red) and match that component usage and red palette
 // (#D32323 / #A91D1D), as with the Askari Bank PakListings draft.
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -500,6 +501,7 @@ export default function McbBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="MCB Bank" phone="111-000-622" email="info@mcb.com.pk" currentHref="/mcb-bank" />
       </main>
       <Footer />
     </>

@@ -59,7 +59,7 @@ const FAQS = [
   },
   {
     question: 'I run a business. How does my listing go live?',
-    answer: 'Create an account and complete the Add Business form — eight short steps for your contact details, category, city, hours, services and products — then choose a tier and upload your payment proof. Our team reviews each submission; once approved, it publishes at the next weekly release and appears on your city page, your category page and in search.'
+    answer: 'Create an account and complete the Add Business form — eight short steps for your contact details, category, city, hours, services and products — then choose a tier and upload your payment proof. Our team reviews each submission; once approved, it goes live once approved and appears on your city page, your category page and in search.'
   }
 ]
 
@@ -393,7 +393,7 @@ export default async function HomePage() {
               <div className="bg-[#F8FAFC] p-6 rounded-2xl border border-slate-200/80 space-y-3">
                 <ShieldCheck className="w-8 h-8 text-brand-600" />
                 <h3 className="font-bold text-slate-900 text-base">Reviewed Before It Goes Public</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">Every submission is checked — a genuine name, a working phone number, the right city and category — and approved listings publish at the next weekly release, not instantly.</p>
+                <p className="text-xs text-slate-600 leading-relaxed">Every submission is checked — a genuine name, a working phone number, the right city and category — and approved listings go live once approved.</p>
               </div>
 
               <div className="bg-[#F8FAFC] p-6 rounded-2xl border border-slate-200/80 space-y-3">
@@ -413,7 +413,7 @@ export default async function HomePage() {
               List Your Business — From PKR 99, Once
             </h2>
             <p className="text-slate-500 text-xs sm:text-sm">
-              Create an account and complete the eight-step Add Business form, then choose a tier — Basic PKR 99, Premium PKR 199 or Featured PKR 299, each a one-time fee — and upload your payment proof. Once approved, your listing publishes at the next weekly release.
+              Searching and calling is free. Listing your business is a one-time fee from PKR 99, with no monthly charges and no renewals. Create an account and complete the eight-step Add Business form, then choose a tier — Basic PKR 99, Premium PKR 199 or Featured PKR 299, each a one-time fee — and upload your payment proof. Once approved, your listing goes live once approved.
             </p>
           </div>
 
@@ -537,10 +537,10 @@ export default async function HomePage() {
         <section className="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-8">
           <div className="text-center space-y-2">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-              From Submission to the Next Weekly Release
+              From Submission to Going Live
             </h2>
             <p className="text-sm text-slate-500 max-w-2xl mx-auto">
-              No profile appears here by accident. Every listing is submitted by the business itself, checked by our team, and published in the next weekly release.
+              No profile appears here by accident. Every listing is submitted by the business itself, checked by our team, and published once approved.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -560,9 +560,9 @@ export default async function HomePage() {
             </div>
             <div className="bg-white rounded-3xl border border-slate-200 p-7 space-y-3">
               <MessageCircle className="w-8 h-8 text-brand-700" />
-              <h3 className="font-extrabold text-slate-900">3. It publishes at the weekly release</h3>
+              <h3 className="font-extrabold text-slate-900">3. It goes live once approved</h3>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Approved profiles go live at the next weekly release — in their category, city and search. Customers reach the business by phone or WhatsApp themselves, with no commission taken and nobody in the middle.
+                Approved profiles go live once approved — in their category, city and search. Customers reach the business by phone or WhatsApp themselves, with no commission taken and nobody in the middle.
               </p>
             </div>
           </div>
@@ -584,7 +584,7 @@ export default async function HomePage() {
                 Be the Business They Find — and Can Call
               </h2>
               <p className="text-brand-100 text-xs sm:text-sm leading-relaxed">
-                Create an account, add your business in eight short steps and upload your payment proof. Approved listings publish at the next weekly release — in your category, your city and search.
+                Create an account, add your business in eight short steps and upload your payment proof. Approved listings go live once approved — in your category, your city and search.
               </p>
             </div>
 

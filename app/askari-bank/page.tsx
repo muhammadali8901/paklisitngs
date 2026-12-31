@@ -1,6 +1,7 @@
 // DRAFT - Askari Bank static contact page for PakListings (not yet placed).
 // Place at: ~/workspace/paklisitngs-live/app/askari-bank/page.tsx
 // BEFORE placing, diff the layout/imports against
+import BankComplaintGuide from '@/components/bank-complaint-guide'
 // ~/workspace/paklisitngs-live/app/hbl-bank/page.tsx (live, Yelp red)
 // and match that file's component usage and red palette (#D32323 / #A91D1D).
 // DIFFERENT ANGLE from the LocalePak version (standing rule: same keyword on
@@ -504,6 +505,7 @@ export default function AskariBankPage() {
             </p>
           </div>
         </section>
+        <BankComplaintGuide bank="Askari Bank" phone="111-000-787" email="customerservices@askaribank.com.pk" currentHref="/askari-bank" />
       </main>
       <Footer />
     </>
